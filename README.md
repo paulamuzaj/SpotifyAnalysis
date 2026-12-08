@@ -28,22 +28,22 @@ Wspólne ustawienia (źródło danych, definicja opinii negatywnej) są w `opini
 
 ## Pliki
 
-| Plik | Co robi | Wynik | W pracy |
-|---|---|---|---|
-| `scrape_reviews.py` | pobiera opinie paczkami po 4500, z punktem kontrolnym | `data/raw/spotify_reviews.csv` | 3.3 |
-| `benchmark_batch.py` | jednorazowy test wielkości paczki przed pobraniem | `data/batch_benchmark.csv` | – |
-| `clean_reviews.py` | odrzuca opinie bez treści i nieangielskie (`lingua`) | `data/processed/spotify_reviews_en.csv` | 3.7.2 |
-| `opinion_trends.py` | wspólne ustawienia; okresy wzmożonej reakcji (mediana krocząca, test dwumianowy) | `okresy_wzmozonej_reakcji.png`, `aktualizacje_szacowane.csv` | rys. 4.1, tab. 4.1 |
-| `review_length.py` | długość opinii wg oceny | `dlugosc_recenzji.png` | rys. 3.2 |
-| `topic_discovery.py` | tematy NMF w opiniach negatywnych (TF-IDF + NMF) | `tematy_nmf_25.csv` | 3.9 |
-| `nmf_table.py` | tematy NMF pogrupowane i przypisane do kategorii | `tabela_nmf.tex` | tab. 3.3 |
-| `problem_categories.py` | słownik kategorii; przypisanie, udziały kwartalne, walidacja | `kategorie_problemow_kwartalnie.png`, `walidacja_*_wyniki.csv` | rys. 4.3, tab. 3.5 |
-| `stratified_sampling.py` | próby warstwowe (kwartał × ocena) do ręcznej weryfikacji | `walidacja_kategorie.csv`, `walidacja_kategorie_test.csv` | 3.10 |
-| `pareto.py` | liczba przypisań do kategorii i udział skumulowany | `pareto_kategorie.png` | rys. 4.2 |
-| `categories_over_time.py` | udział kategorii w kolejnych miesiącach | `kategorie_w_czasie.png` | – |
-| `wave_terms.py` | frazy nadreprezentowane w fali (funkcje używane przez `wave_topics.py`) | `fala_*_frazy.csv` | – |
-| `wave_topics.py` | tematy opinii negatywnych w okresach wzmożonej reakcji | `fala_tematy.tex` | tab. 4.2 |
-| `plan_users.py` | rozpoznanie deklaracji planu (`classify`, `mentions`) | `plan_kategorie.csv`, `plan_kwartalnie.csv` | 3.8 |
-| `plan_comparison.py` | rozpoznanie planu (deklaracja + opis funkcji), profil skarg obu grup | `wersje_profil_skarg.png`, `wersje_uslugi.csv` | 3.8, rys. 4.4 |
+| Plik | Co robi | Wynik |
+|---|---|---|
+| `scrape_reviews.py` | pobiera opinie paczkami po 4500, z punktem kontrolnym | `data/raw/spotify_reviews.csv` |
+| `benchmark_batch.py` | jednorazowy test wielkości paczki przed pobraniem | `data/batch_benchmark.csv` |
+| `clean_reviews.py` | odrzuca opinie bez treści i nieangielskie (`lingua`) | `data/processed/spotify_reviews_en.csv` |
+| `opinion_trends.py` | wspólne ustawienia; okresy wzmożonej reakcji (mediana krocząca, test dwumianowy) | `okresy_wzmozonej_reakcji.png`, `aktualizacje_szacowane.csv` |
+| `review_length.py` | długość opinii wg oceny | `dlugosc_recenzji.png` |
+| `topic_discovery.py` | tematy NMF w opiniach negatywnych (TF-IDF + NMF) | `tematy_nmf_25.csv` |
+| `nmf_table.py` | tematy NMF pogrupowane i przypisane do kategorii | `tabela_nmf.tex` |
+| `problem_categories.py` | słownik kategorii; przypisanie, udziały kwartalne, walidacja | `kategorie_problemow_kwartalnie.png`, `walidacja_*_wyniki.csv` |
+| `stratified_sampling.py` | próby warstwowe (kwartał × ocena) do ręcznej weryfikacji | `walidacja_kategorie.csv`, `walidacja_kategorie_test.csv` |
+| `pareto.py` | liczba przypisań do kategorii i udział skumulowany | `pareto_kategorie.png` |
+| `categories_over_time.py` | udział kategorii w kolejnych miesiącach | `kategorie_w_czasie.png` |
+| `wave_terms.py` | frazy nadreprezentowane w fali (funkcje używane przez `wave_topics.py`) | `fala_*_frazy.csv` |
+| `wave_topics.py` | tematy opinii negatywnych w okresach wzmożonej reakcji | `fala_tematy.tex` |
+| `plan_users.py` | rozpoznanie deklaracji planu (`classify`, `mentions`) | `plan_kategorie.csv`, `plan_kwartalnie.csv` |
+| `plan_comparison.py` | rozpoznanie planu (deklaracja + opis funkcji), profil skarg obu grup | `wersje_profil_skarg.png`, `wersje_uslugi.csv` |
 
 Wykresy trafiają do `figures/`, tabele do `data/processed/`.
