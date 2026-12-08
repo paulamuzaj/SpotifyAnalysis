@@ -222,3 +222,4 @@ __marimo__/
 .venv/
 __pycache__/
 data/raw/
+data/processed/spotify_reviews_en.csv

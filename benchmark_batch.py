@@ -1,11 +1,10 @@
 """Test wielkości paczki (count) dla nieoficjalnego endpointu opinii Google Play.
 
 Użycie:  python benchmark_batch.py
-Wynik:   data/batch_benchmark.csv  (jedno zapytanie = jeden wiersz) + podsumowanie w konsoli
+Wynik:   data/batch_benchmark.csv
 
 Dla każdego rozmiaru paczki wykonuje REQUESTS zapytań jedno po drugim (z tokenem
-kontynuacji, jak w prawdziwym pobieraniu). Cały cykl powtarza ROUNDS razy, a kolejność
-rozmiarów jest w każdej rundzie losowa.
+kontynuacji). Cały cykl powtarza ROUNDS razy, a kolejność rozmiarów jest w każdej rundzie losowa.
 """
 import random
 import time

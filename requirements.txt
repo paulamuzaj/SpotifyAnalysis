@@ -7,3 +7,4 @@ matplotlib==3.10.7
 scikit-learn==1.8.0         # TF-IDF + NMF (topic_discovery.py)
 scipy==1.17.0               # test dwumianowy (opinion_trends.py)
 vaderSentiment==3.3.2       # tylko przy VADER_FOR_3 = True (opinion_trends.py)
+lingua-language-detector==2.2.0  # filtr jezyka angielskiego (clean_reviews.py)
