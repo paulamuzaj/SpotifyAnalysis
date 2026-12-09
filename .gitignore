@@ -223,3 +223,6 @@ __marimo__/
 __pycache__/
 data/raw/
 data/processed/spotify_reviews_en.csv
+data/processed/walidacja_*
+data/processed/wersje_walidacja.csv
+data/processed/tematy_nmf_25_opinie.csv

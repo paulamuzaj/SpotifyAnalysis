@@ -79,20 +79,6 @@ def fetch_country(
     resume_before: datetime | None = None,
     token: _ContinuationToken | None = None,
 ) -> None:
-    """Pobiera recenzje dla jednego kraju, dopisując je na bieżąco do all_rows
-    i zapisując checkpoint co CHECKPOINT_EVERY paczek.
-
-    progress: słownik na zewnątrz funkcji ("oldest" - najstarsza zeskanowana data,
-    "token" - pozycja po ostatniej paczce), żeby main() znał je też po przerwaniu.
-
-    token: zapisany token z poprzedniego uruchomienia - pobieranie rusza od razu od
-    miejsca przerwania. Jeśli Google go nie przyjmie (np. wygasł), wracamy do
-    przewijania od najnowszych opinii.
-
-    resume_before: dla tego przewijania - recenzje z datą >= resume_before są pomijane
-    (już je mamy z checkpointu), ale trzeba je przewinąć, bo strumień nie ma dostępu
-    losowego po dacie.
-    """
     resumed = token is not None
     if resumed:
         print(f"  [{country}] wznawiam od zapisanego tokenu")
@@ -155,12 +141,12 @@ def fetch_country(
 
             if resume_before is not None and r["at"] >= resume_before:
                 skipped += 1
-                continue  # to już mamy z poprzedniego uruchomienia (checkpoint)
+                continue  # to już z poprzedniego uruchomienia (checkpoint)
 
             r["country"] = country
             all_rows.append(r)
             country_count += 1
-        progress["token"] = token  # dopiero po dopisaniu paczki - patrz save_checkpoint
+        progress["token"] = token  # dopiero po dopisaniu paczki - save_checkpoint
 
         resume_note = f", pominięto (już w checkpoincie): {skipped}" if resume_before else ""
         print(
@@ -183,9 +169,6 @@ def fetch_country(
 
 
 def load_checkpoint() -> tuple[list[dict], dict[str, datetime]]:
-    """Wczytuje dane z poprzedniego, przerwanego uruchomienia (jeśli jest checkpoint)
-    i wylicza dla każdego kraju najstarszą datę już zebraną - to punkt, od którego
-    trzeba wznowić zbieranie (patrz resume_before w fetch_country)."""
     if not CHECKPOINT.exists():
         return [], {}
 
@@ -197,9 +180,6 @@ def load_checkpoint() -> tuple[list[dict], dict[str, datetime]]:
     resume_points = df.groupby("country")["date"].min().to_dict()
     for c, d in resume_points.items():
         print(f"  [{c}] wznowienie od: {d:%Y-%m-%d}")
-
-    # z powrotem do "surowego" formatu (kolumny jak z google_play_scraper),
-    # żeby dało się je scalić z nowo pobranymi wierszami przez to_df()
     df = df.rename(columns={v: k for k, v in COLUMN_MAP.items()})
     return df.to_dict("records"), resume_points
 
@@ -220,7 +200,6 @@ def main():
             fetch_country(c, cutoff, all_rows, progress,
                           resume_before=resume_points.get(c), token=load_token(c))
     finally:
-        # zawsze zapisz to, co udało się zebrać - także przy Ctrl+C / wyjątku
         EVENTS_OUT.parent.mkdir(parents=True, exist_ok=True)
         pd.DataFrame(EVENTS, columns=["time", "empty_in_row", "outcome"]).to_csv(EVENTS_OUT, index=False)
         rec = [e["empty_in_row"] for e in EVENTS if e["outcome"] == "recovered"]
@@ -230,7 +209,6 @@ def main():
             df = to_df(all_rows)
             OUT.parent.mkdir(parents=True, exist_ok=True)
             df.to_csv(OUT, index=False, encoding="utf-8")
-            # checkpoint zostaje (na razie nie usuwamy) i odpowiada stanowi OUT
             df.to_csv(CHECKPOINT, index=False, encoding="utf-8")
             save_token(progress["country"], progress["token"])
 
@@ -238,7 +216,6 @@ def main():
             print(f"Zapisano {len(df)} opinii ({df.date.min():%Y-%m-%d} – {df.date.max():%Y-%m-%d}) -> {OUT}")
             print(f"  w tym bez tekstu (same gwiazdki): {no_text} ({no_text / len(df):.1%})")
 
-            # zasięg = najstarsza zeskanowana data (także ta poniżej cutoffu, której nie ma w danych)
             oldest = progress["oldest"] if progress["oldest"] is not None else df.date.min()
             reached = oldest <= cutoff
             status = "OK - osiągnięto cutoff" if reached else "UWAGA - NIE osiągnięto cutoffu 3 lat"

@@ -1,0 +1,2967 @@
+term,z,n_wave,n_base,wave_%,base_%,ratio,on_plot
+update,151.44,30135,10258,23.01,4.92,4.7,False
+worst,113.02,27556,17803,21.04,8.54,2.5,True
+new,93.87,15670,8404,11.97,4.03,3.0,False
+new update,93.46,10403,2315,7.94,1.11,7.2,False
+basic,75.98,7507,2415,5.73,1.16,4.9,True
+features,66.73,8627,5022,6.59,2.41,2.7,True
+recent,61.39,4889,1557,3.73,0.75,5.0,False
+basic features,60.51,4362,949,3.33,0.46,7.2,True
+part,59.43,5328,2298,4.07,1.1,3.7,True
+app,58.9,52355,71337,39.98,34.21,1.2,False
+updates,57.32,5119,2315,3.91,1.11,3.5,False
+worst app,53.69,9431,7912,7.2,3.79,1.9,False
+recent update,52.93,3308,621,2.53,0.3,8.4,False
+worst update,50.26,3239,309,2.47,0.15,16.5,False
+ever,49.0,8462,7370,6.46,3.53,1.8,False
+best,48.7,5560,3787,4.25,1.82,2.3,True
+music app,45.48,6507,5340,4.97,2.56,1.9,False
+disappointed,45.2,3725,2035,2.84,0.98,2.9,True
+latest,43.06,2757,1160,2.11,0.56,3.8,False
+bad,42.69,11375,12433,8.69,5.96,1.5,False
+latest update,41.29,2199,687,1.68,0.33,5.1,False
+previous,41.16,2583,1130,1.97,0.54,3.6,True
+uninstall,41.1,3582,2253,2.74,1.08,2.5,True
+specific part,39.94,1975,536,1.51,0.26,5.8,True
+specific,38.25,3267,2142,2.49,1.03,2.4,True
+forward,37.58,2281,1081,1.74,0.52,3.3,True
+new updates,37.07,1648,376,1.26,0.18,7.0,False
+repeat,36.68,2848,1788,2.17,0.86,2.5,True
+favourite,35.69,2570,1547,1.96,0.74,2.6,True
+premium,35.55,30337,44324,23.17,21.25,1.1,False
+removed,35.14,2648,1680,2.02,0.81,2.5,True
+ruined,35.07,2047,1008,1.56,0.48,3.3,True
+app ever,34.19,3632,2957,2.77,1.42,2.0,True
+previous song,34.02,1479,449,1.13,0.22,5.1,True
+everything,34.01,6573,6957,5.02,3.34,1.5,False
+update ever,33.57,1468,132,1.12,0.06,18.7,False
+best music,32.6,1602,688,1.22,0.33,3.7,True
+uninstalling,32.26,2118,1285,1.62,0.62,2.6,True
+made,31.75,3853,3482,2.94,1.67,1.8,False
+parts,31.2,1168,267,0.89,0.13,6.8,True
+worst music,30.94,2784,2182,2.13,1.05,2.0,True
+best app,30.45,1560,778,1.19,0.37,3.2,True
+become,29.02,2727,2270,2.08,1.09,1.9,False
+recent updates,28.41,998,269,0.76,0.13,5.8,False
+update sucks,27.54,910,208,0.69,0.1,6.9,False
+became,26.74,1358,772,1.04,0.37,2.8,True
+users,26.17,4462,4934,3.41,2.37,1.4,False
+useless,26.05,3499,3575,2.67,1.71,1.6,False
+spotify,25.74,23390,35823,17.86,17.18,1.0,False
+wynk,23.66,694,189,0.53,0.09,5.9,True
+rewind,23.6,1183,744,0.9,0.36,2.5,True
+can't,23.16,16742,25260,12.79,12.11,1.1,False
+old,22.99,2383,2312,1.82,1.11,1.6,False
+last update,22.82,995,569,0.76,0.27,2.8,False
+update made,22.26,587,117,0.45,0.06,7.5,False
+old spotify,22.14,1063,680,0.81,0.33,2.5,True
+specific parts,21.99,615,61,0.47,0.03,15.7,True
+worse,21.96,3938,4646,3.01,2.23,1.3,False
+star,21.38,3617,4231,2.76,2.03,1.4,False
+fav,21.32,1040,694,0.79,0.33,2.4,True
+particular,21.27,849,477,0.65,0.23,2.8,True
+disappointing,21.27,1329,1047,1.01,0.5,2.0,True
+bad update,21.24,541,75,0.41,0.04,10.2,False
+loop,21.23,1350,1076,1.03,0.52,2.0,True
+uninstalled,20.78,1631,1465,1.25,0.7,1.8,False
+favourite part,20.73,532,144,0.41,0.07,5.9,True
+features like,20.73,738,377,0.56,0.18,3.1,True
+gonna,20.71,1624,1460,1.24,0.7,1.8,False
+backward,20.65,623,254,0.48,0.12,4.0,True
+worst experience,20.37,1469,1279,1.12,0.61,1.8,False
+back,20.22,5907,7922,4.51,3.8,1.2,False
+heart,20.22,605,252,0.46,0.12,3.8,True
+requires premium,20.13,608,259,0.46,0.12,3.8,True
+basic things,20.05,542,189,0.41,0.09,4.6,True
+disgusting,19.93,1493,1338,1.14,0.64,1.8,False
+new features,19.91,569,225,0.43,0.11,3.9,True
+pathetic,19.81,1139,891,0.87,0.43,2.0,True
+favourite app,19.8,491,139,0.37,0.07,5.3,True
+wrost,19.75,812,502,0.62,0.24,2.6,True
+order,19.36,3125,3707,2.39,1.78,1.3,False
+experience,19.14,5829,7957,4.45,3.82,1.2,False
+requires,19.01,822,546,0.63,0.26,2.4,True
+can't repeat,18.89,470,155,0.36,0.07,5.1,True
+basic feature,18.82,492,183,0.38,0.09,4.2,True
+update ruined,18.75,416,70,0.32,0.03,10.7,False
+totally,18.66,1194,1023,0.91,0.49,1.9,False
+login,18.51,1249,1103,0.95,0.53,1.8,False
+particular part,18.47,404,80,0.31,0.04,7.8,True
+bad experience,17.86,1455,1418,1.11,0.68,1.6,False
+earlier,17.85,749,510,0.57,0.24,2.4,True
+bye,17.57,658,415,0.5,0.2,2.5,True
+take premium,17.52,1013,851,0.77,0.41,1.9,False
+shift,17.46,416,149,0.32,0.07,4.6,True
+basic functions,17.41,409,143,0.31,0.07,4.4,True
+song can't,17.18,526,280,0.4,0.13,3.1,True
+seriously,17.13,1378,1358,1.05,0.65,1.6,False
+wynk music,17.1,348,74,0.27,0.04,6.8,True
+bring,17.0,1379,1368,1.05,0.66,1.6,False
+rating,16.97,1372,1360,1.05,0.65,1.6,False
+replay,16.9,793,604,0.61,0.29,2.1,True
+premium users,16.86,1237,1182,0.94,0.57,1.6,False
+changes,16.81,1267,1226,0.97,0.59,1.6,False
+buy,16.71,4417,6022,3.37,2.89,1.2,False
+favourite music,16.69,407,166,0.31,0.08,3.9,True
+buy premium,16.69,2875,3594,2.2,1.72,1.3,False
+become worst,16.48,331,83,0.25,0.04,6.2,True
+ruined everything,16.47,324,47,0.25,0.02,12.5,True
+deserve,16.42,764,589,0.58,0.28,2.1,True
+delete,16.38,1769,1962,1.35,0.94,1.4,False
+can't play,16.33,2632,3256,2.01,1.56,1.3,False
+update spotify,16.21,387,160,0.3,0.08,3.8,False
+phone number,16.12,399,176,0.3,0.08,3.8,True
+play previous,16.0,332,105,0.25,0.05,5.0,True
+forcing,15.73,1717,1934,1.31,0.93,1.4,False
+waste,15.71,2002,2357,1.53,1.13,1.4,False
+can't forward,15.71,324,106,0.25,0.05,5.0,True
+application,15.69,1464,1571,1.12,0.75,1.5,False
+functions,15.58,622,450,0.48,0.22,2.2,True
+move,15.58,1078,1039,0.82,0.5,1.6,False
+updation,15.5,310,29,0.24,0.01,24.0,True
+getting worst,15.4,391,190,0.3,0.09,3.3,True
+downfall,15.4,411,212,0.31,0.1,3.1,True
+gonna uninstall,15.35,284,67,0.22,0.03,7.3,True
+everyone,15.2,1213,1247,0.93,0.6,1.6,False
+needs premium,15.17,561,392,0.43,0.19,2.3,True
+earn,15.13,424,235,0.32,0.11,2.9,True
+spotify back,15.11,338,141,0.26,0.07,3.7,True
+seek,15.09,353,158,0.27,0.08,3.4,True
+every thing,15.07,442,257,0.34,0.12,2.8,True
+music player,14.99,656,515,0.5,0.25,2.0,True
+app worst,14.96,394,207,0.3,0.1,3.0,True
+couldn't load,14.95,291,93,0.22,0.04,5.5,True
+available,14.89,1600,1823,1.22,0.87,1.4,False
+everything requires,14.85,310,118,0.24,0.06,4.0,True
+favorite part,14.83,260,49,0.2,0.02,10.0,True
+every basic,14.79,295,103,0.23,0.05,4.6,True
+updated version,14.77,258,49,0.2,0.02,10.0,False
+asking,14.77,1608,1843,1.23,0.88,1.4,False
+uninstall spotify,14.62,313,128,0.24,0.06,4.0,True
+premium membership,14.54,846,780,0.65,0.37,1.8,False
+new version,14.52,313,131,0.24,0.06,4.0,False
+became worst,14.4,247,53,0.19,0.03,6.3,True
+jio,14.32,523,377,0.4,0.18,2.2,True
+ratings,14.28,325,151,0.25,0.07,3.6,True
+loved,14.25,896,861,0.68,0.41,1.7,False
+us,14.23,3242,4428,2.48,2.12,1.2,False
+like seriously,14.1,313,143,0.24,0.07,3.4,True
+not able,14.04,889,862,0.68,0.41,1.7,False
+fav part,14.01,244,67,0.19,0.03,6.3,True
+removed basic,14.01,265,21,0.2,0.01,20.0,True
+removing,13.95,773,710,0.59,0.34,1.7,False
+last,13.93,2225,2847,1.7,1.37,1.2,False
+number,13.93,1048,1088,0.8,0.52,1.5,False
+change,13.84,3381,4696,2.58,2.25,1.1,False
+guys,13.84,2004,2512,1.53,1.2,1.3,False
+bad app,13.76,1469,1708,1.12,0.82,1.4,False
+worst ever,13.65,317,160,0.24,0.08,3.0,True
+shifted,13.64,271,110,0.21,0.05,4.2,True
+aap,13.63,930,939,0.71,0.45,1.6,False
+can't go,13.6,489,361,0.37,0.17,2.2,True
+old version,13.58,381,234,0.29,0.11,2.6,True
+update can't,13.44,216,48,0.16,0.02,8.0,False
+bring back,13.42,863,857,0.66,0.41,1.6,False
+like button,13.38,227,67,0.17,0.03,5.7,True
+literally,13.38,2690,3632,2.05,1.74,1.2,False
+need premium,13.35,1241,1399,0.95,0.67,1.4,False
+using,13.3,4486,6581,3.43,3.16,1.1,False
+hope,13.3,1286,1468,0.98,0.7,1.4,False
+worse day,13.25,388,252,0.3,0.12,2.5,True
+decision,13.25,362,222,0.28,0.11,2.5,True
+latest updates,13.18,231,78,0.18,0.04,4.5,False
+used,13.15,5099,7629,3.89,3.66,1.1,False
+bye spotify,13.12,282,136,0.22,0.07,3.1,True
+bye bye,13.06,267,121,0.2,0.06,3.3,True
+worst updates,13.03,205,49,0.16,0.02,8.0,False
+forwarding,13.02,235,87,0.18,0.04,4.5,True
+deleting,12.78,983,1059,0.75,0.51,1.5,False
+things,12.7,2166,2863,1.65,1.37,1.2,False
+worst day,12.69,280,145,0.21,0.07,3.0,True
+loose,12.62,252,116,0.19,0.06,3.2,True
+favorite app,12.6,237,100,0.18,0.05,3.6,True
+new changes,12.57,189,42,0.14,0.02,7.0,True
+sucks,12.55,2470,3361,1.89,1.61,1.2,False
+update everything,12.54,186,36,0.14,0.02,7.0,False
+take,12.51,2340,3157,1.79,1.51,1.2,False
+boycott,12.47,359,241,0.27,0.12,2.3,True
+listen specific,12.44,184,28,0.14,0.01,14.0,True
+useless app,12.38,838,874,0.64,0.42,1.5,False
+policy,12.32,307,185,0.23,0.09,2.6,True
+shifting,12.25,239,111,0.18,0.05,3.6,True
+destroyed,12.24,256,130,0.2,0.06,3.3,True
+since years,12.24,186,51,0.14,0.02,7.0,True
+play back,12.24,235,107,0.18,0.05,3.6,True
+app since,12.22,309,190,0.24,0.09,2.7,True
+cheap,12.2,541,477,0.41,0.23,1.8,False
+till,12.18,616,577,0.47,0.28,1.7,False
+not good,12.17,1276,1526,0.97,0.73,1.3,False
+seen,12.13,1163,1359,0.89,0.65,1.4,False
+primium,12.11,605,565,0.46,0.27,1.7,False
+play specific,11.98,285,169,0.22,0.08,2.8,True
+new premium,11.92,184,58,0.14,0.03,4.7,True
+basic music,11.89,192,68,0.15,0.03,5.0,True
+membership,11.88,1115,1303,0.85,0.62,1.4,False
+fav app,11.8,175,50,0.13,0.02,6.5,True
+using spotify,11.78,1157,1372,0.88,0.66,1.3,False
+cannot,11.76,2325,3202,1.78,1.54,1.2,False
+no lyrics,11.73,411,327,0.31,0.16,1.9,False
+ever seen,11.73,759,794,0.58,0.38,1.5,False
+restrictions,11.69,869,953,0.66,0.46,1.4,False
+team,11.67,711,729,0.54,0.35,1.5,False
+expected,11.66,335,236,0.26,0.11,2.4,True
+gonna delete,11.63,181,62,0.14,0.03,4.7,True
+don't download,11.57,780,831,0.6,0.4,1.5,False
+sweden,11.53,165,45,0.13,0.02,6.5,True
+repeat songs,11.53,227,115,0.17,0.06,2.8,True
+everything needs,11.42,337,245,0.26,0.12,2.2,True
+earn money,11.41,207,96,0.16,0.05,3.2,True
+listening music,11.37,548,518,0.42,0.25,1.7,False
+can't skip,11.37,1236,1517,0.94,0.73,1.3,False
+music apps,11.35,612,606,0.47,0.29,1.6,False
+forcing us,11.35,446,384,0.34,0.18,1.9,False
+getting worse,11.34,1026,1202,0.78,0.58,1.3,False
+removing basic,11.34,152,29,0.12,0.01,12.0,True
+mobile number,11.32,169,56,0.13,0.03,4.3,True
+lyrics,11.32,4813,7408,3.68,3.55,1.0,False
+listen music,11.26,665,683,0.51,0.33,1.5,False
+single star,11.24,228,123,0.17,0.06,2.8,True
+want money,11.22,355,273,0.27,0.13,2.1,True
+spotify team,11.2,353,271,0.27,0.13,2.1,True
+certain part,11.18,167,57,0.13,0.03,4.3,True
+favorite,11.14,1255,1561,0.96,0.75,1.3,False
+updated,11.13,1019,1204,0.78,0.58,1.3,False
+listening app,11.1,349,269,0.27,0.13,2.1,True
+want old,11.05,152,42,0.12,0.02,6.0,True
+apps,10.97,2528,3609,1.93,1.73,1.1,False
+basics,10.89,169,66,0.13,0.03,4.3,True
+previous track,10.86,142,33,0.11,0.02,5.5,True
+sequence,10.82,263,173,0.2,0.08,2.5,True
+good bye,10.82,165,63,0.13,0.03,4.3,True
+india,10.81,331,255,0.25,0.12,2.1,True
+purchase premium,10.78,381,319,0.29,0.15,1.9,False
+require premium,10.77,173,73,0.13,0.04,3.2,True
+previous songs,10.75,189,91,0.14,0.04,3.5,True
+everything premium,10.72,254,165,0.19,0.08,2.4,True
+think,10.72,2093,2922,1.6,1.4,1.1,False
+go back,10.71,1087,1331,0.83,0.64,1.3,False
+repeat song,10.71,148,46,0.11,0.02,5.5,True
+request,10.7,559,559,0.43,0.27,1.6,False
+totally disappointed,10.65,150,50,0.11,0.02,5.5,True
+listen songs,10.62,532,525,0.41,0.25,1.6,False
+deserve star,10.61,199,105,0.15,0.05,3.0,True
+load lyrics,10.54,154,57,0.12,0.03,4.0,True
+update make,10.53,131,23,0.1,0.01,10.0,False
+facilities,10.52,180,86,0.14,0.04,3.5,True
+hating,10.47,207,117,0.16,0.06,2.7,True
+premium members,10.44,250,167,0.19,0.08,2.4,True
+install,10.43,1209,1536,0.92,0.74,1.2,False
+premium subscription,10.42,1114,1390,0.85,0.67,1.3,False
+queue,10.41,1588,2134,1.21,1.02,1.2,False
+going,10.36,3009,4472,2.3,2.14,1.1,False
+updates made,10.35,129,30,0.1,0.01,10.0,False
+horrible update,10.32,126,24,0.1,0.01,10.0,False
+asking premium,10.29,241,160,0.18,0.08,2.2,True
+option,10.27,2869,4248,2.19,2.04,1.1,False
+like playing,10.26,186,98,0.14,0.05,2.8,True
+update worst,10.25,143,11,0.11,0.01,11.0,False
+reverse,10.25,209,124,0.16,0.06,2.7,True
+wrost app,10.23,336,278,0.26,0.13,2.0,True
+making,10.2,2038,2878,1.56,1.38,1.1,False
+disappointment,10.19,269,196,0.21,0.09,2.3,True
+basic options,10.17,125,30,0.1,0.01,10.0,True
+premium update,10.17,124,28,0.09,0.01,9.0,False
+minded,10.16,215,133,0.16,0.06,2.7,True
+remove,10.14,2044,2893,1.56,1.39,1.1,False
+forcing people,10.12,223,143,0.17,0.07,2.4,True
+horrible,10.08,1853,2587,1.42,1.24,1.1,False
+music listening,10.06,472,464,0.36,0.22,1.6,False
+soon,10.0,1075,1356,0.82,0.65,1.3,False
+becoming worst,9.99,171,87,0.13,0.04,3.2,True
+last years,9.98,209,130,0.16,0.06,2.7,True
+fast forward,9.96,311,254,0.24,0.12,2.0,True
+normal,9.96,778,907,0.59,0.43,1.4,False
+update like,9.96,129,41,0.1,0.02,5.0,False
+feature,9.91,3019,4539,2.31,2.18,1.1,False
+update not,9.91,121,32,0.09,0.02,4.5,False
+uninstalling spotify,9.9,151,67,0.12,0.03,4.0,True
+can't rewind,9.89,248,178,0.19,0.09,2.1,True
+strategy,9.87,218,143,0.17,0.07,2.4,True
+use basic,9.85,132,47,0.1,0.02,5.0,True
+stupid update,9.81,122,36,0.09,0.02,4.5,False
+purchase,9.81,762,891,0.58,0.43,1.3,False
+zero star,9.8,232,161,0.18,0.08,2.2,True
+single thing,9.73,217,145,0.17,0.07,2.4,True
+not anymore,9.71,241,174,0.18,0.08,2.2,True
+etc,9.7,880,1074,0.67,0.51,1.3,False
+recent changes,9.7,162,83,0.12,0.04,3.0,True
+app become,9.67,127,45,0.1,0.02,5.0,True
+plz,9.66,447,444,0.34,0.21,1.6,False
+next update,9.66,182,106,0.14,0.05,2.8,False
+profit,9.64,273,215,0.21,0.1,2.1,True
+money minded,9.63,192,118,0.15,0.06,2.5,True
+old features,9.62,116,33,0.09,0.02,4.5,True
+every feature,9.58,263,204,0.2,0.1,2.0,True
+require,9.58,249,187,0.19,0.09,2.1,True
+resso,9.57,148,70,0.11,0.03,3.7,True
+taken away,9.56,173,98,0.13,0.05,2.6,True
+player,9.56,884,1088,0.68,0.52,1.3,False
+please change,9.55,283,230,0.22,0.11,2.0,True
+didn't expect,9.55,118,37,0.09,0.02,4.5,True
+basic thing,9.55,123,43,0.09,0.02,4.5,True
+star rating,9.52,370,344,0.28,0.16,1.8,False
+app anymore,9.51,332,294,0.25,0.14,1.8,False
+useless update,9.51,107,21,0.08,0.01,8.0,False
+can't shuffle,9.5,216,149,0.16,0.07,2.3,True
+not expected,9.49,110,28,0.08,0.01,8.0,True
+back button,9.45,133,56,0.1,0.03,3.3,True
+hell,9.42,1239,1650,0.95,0.79,1.2,False
+new feature,9.42,236,175,0.18,0.08,2.2,True
+past years,9.41,157,83,0.12,0.04,3.0,True
+worst thing,9.39,290,243,0.22,0.12,1.8,False
+becoming,9.38,799,968,0.61,0.46,1.3,False
+don't install,9.38,470,486,0.36,0.23,1.6,False
+give star,9.37,277,227,0.21,0.11,1.9,False
+members,9.34,371,351,0.28,0.17,1.6,False
+waste app,9.34,396,385,0.3,0.18,1.7,False
+become useless,9.33,121,45,0.09,0.02,4.5,True
+saavn,9.28,168,98,0.13,0.05,2.6,True
+prime,9.23,288,245,0.22,0.12,1.8,False
+lose,9.23,476,500,0.36,0.24,1.5,False
+can't listen,9.22,1615,2270,1.23,1.09,1.1,False
+rights,9.22,214,153,0.16,0.07,2.3,True
+app like,9.18,365,348,0.28,0.17,1.6,False
+gaana,9.17,209,148,0.16,0.07,2.3,True
+worse app,9.15,201,139,0.15,0.07,2.1,True
+thing,9.14,3030,4645,2.31,2.23,1.0,False
+song nor,9.12,107,33,0.08,0.02,4.0,True
+heart button,9.1,102,27,0.08,0.01,8.0,True
+away basic,9.1,100,24,0.08,0.01,8.0,True
+worst can't,9.08,101,26,0.08,0.01,8.0,True
+song etc,9.08,115,43,0.09,0.02,4.5,True
+worst decision,9.06,97,17,0.07,0.01,7.0,True
+disgusting app,9.05,285,246,0.22,0.12,1.8,False
+current update,9.04,101,27,0.08,0.01,8.0,False
+coz,9.04,204,145,0.16,0.07,2.3,True
+rewinding,9.03,136,67,0.1,0.03,3.3,True
+song forward,9.03,108,36,0.08,0.02,4.0,True
+no use,9.03,251,203,0.19,0.1,1.9,False
+play store,9.03,357,342,0.27,0.16,1.7,False
+experience ever,8.99,296,262,0.23,0.13,1.8,False
+updating,8.95,498,542,0.38,0.26,1.5,False
+made everything,8.94,118,49,0.09,0.02,4.5,True
+new updation,8.94,102,10,0.08,0.0,,True
+trash,8.94,1977,2890,1.51,1.39,1.1,False
+can't replay,8.89,188,129,0.14,0.06,2.3,True
+new policy,8.88,94,20,0.07,0.01,7.0,True
+repeat mode,8.86,100,30,0.08,0.01,8.0,True
+required,8.86,264,224,0.2,0.11,1.8,False
+neither,8.83,247,203,0.19,0.1,1.9,False
+music application,8.79,150,87,0.11,0.04,2.8,True
+remove basic,8.76,100,9,0.08,0.0,,True
+app right,8.76,153,91,0.12,0.04,3.0,True
+made premium,8.65,94,27,0.07,0.01,7.0,True
+soo,8.63,523,591,0.4,0.28,1.4,False
+another app,8.61,568,658,0.43,0.32,1.3,False
+can't login,8.59,247,209,0.19,0.1,1.9,False
+audience,8.59,144,84,0.11,0.04,2.8,True
+update please,8.58,115,52,0.09,0.02,4.5,False
+not available,8.55,459,501,0.35,0.24,1.5,False
+cannot play,8.54,425,453,0.32,0.22,1.5,False
+spoiled,8.53,97,33,0.07,0.02,3.5,True
+hate,8.52,3258,5107,2.49,2.45,1.0,False
+previous version,8.51,112,50,0.09,0.02,4.5,True
+features back,8.48,98,35,0.07,0.02,3.5,True
+according,8.46,419,447,0.32,0.21,1.5,False
+app used,8.46,382,395,0.29,0.19,1.5,False
+premium worst,8.37,187,139,0.14,0.07,2.0,True
+forward song,8.37,92,30,0.07,0.01,7.0,True
+savan,8.36,161,108,0.12,0.05,2.4,True
+app useless,8.35,125,67,0.1,0.03,3.3,True
+update removed,8.35,86,23,0.07,0.01,7.0,False
+update version,8.34,83,12,0.06,0.01,6.0,False
+zee,8.31,87,9,0.07,0.0,,True
+line,8.3,349,354,0.27,0.17,1.6,False
+worst worst,8.29,147,93,0.11,0.04,2.8,True
+basic facilities,8.28,84,10,0.06,0.0,,True
+cannot repeat,8.28,81,15,0.06,0.01,6.0,True
+go,8.26,3805,6087,2.91,2.92,1.0,False
+lovers,8.26,156,104,0.12,0.05,2.4,True
+repeating,8.25,368,382,0.28,0.18,1.6,False
+cannot go,8.25,86,25,0.07,0.01,7.0,True
+streaming app,8.24,444,491,0.34,0.24,1.4,False
+features premium,8.23,88,28,0.07,0.01,7.0,True
+future,8.21,273,253,0.21,0.12,1.8,False
+given,8.2,587,704,0.45,0.34,1.3,False
+please bring,8.19,286,271,0.22,0.13,1.7,False
+jio saavn,8.16,138,85,0.11,0.04,2.8,True
+yrs,8.15,166,118,0.13,0.06,2.2,True
+highly disappointed,8.15,92,34,0.07,0.02,3.5,True
+dissapointed,8.14,121,66,0.09,0.03,3.0,True
+user,8.13,2639,4087,2.02,1.96,1.0,False
+like shuffle,8.11,116,61,0.09,0.03,3.0,True
+seeking,8.09,113,58,0.09,0.03,3.0,True
+lyrics aren't,8.09,112,57,0.09,0.03,3.0,True
+app became,8.07,134,82,0.1,0.04,2.5,True
+suffle,8.07,134,82,0.1,0.04,2.5,True
+drag,8.06,140,89,0.11,0.04,2.8,True
+song,8.06,21333,37799,16.29,18.12,0.9,False
+journey,8.04,86,29,0.07,0.01,7.0,True
+songs can't,8.02,246,222,0.19,0.11,1.7,False
+people,7.99,3171,5020,2.42,2.41,1.0,False
+skip,7.99,4546,7422,3.47,3.56,1.0,False
+bhi,7.99,314,315,0.24,0.15,1.6,False
+want us,7.98,233,206,0.18,0.1,1.8,False
+music streaming,7.98,648,807,0.49,0.39,1.3,False
+can't able,7.95,151,104,0.12,0.05,2.4,True
+grave,7.95,82,26,0.06,0.01,6.0,True
+switch,7.93,1442,2085,1.1,1.0,1.1,False
+update doesn't,7.93,86,31,0.07,0.01,7.0,False
+never expected,7.92,85,30,0.06,0.01,6.0,True
+jio savan,7.92,148,101,0.11,0.05,2.2,True
+bad spotify,7.86,142,95,0.11,0.05,2.2,True
+changed everything,7.85,74,17,0.06,0.01,6.0,True
+uninstalled spotify,7.81,97,45,0.07,0.02,3.5,True
+become worse,7.81,124,75,0.09,0.04,2.2,True
+functionalities,7.75,87,35,0.07,0.02,3.5,True
+nor,7.74,413,464,0.32,0.22,1.5,False
+loyal,7.74,248,232,0.19,0.11,1.7,False
+basic functionality,7.69,123,76,0.09,0.04,2.2,True
+favourite parts,7.69,70,13,0.05,0.01,5.0,True
+new updated,7.68,70,14,0.05,0.01,5.0,False
+paid app,7.66,289,290,0.22,0.14,1.6,False
+says couldn't,7.66,70,15,0.05,0.01,5.0,True
+back old,7.65,103,54,0.08,0.03,2.7,True
+basic functionalities,7.64,69,13,0.05,0.01,5.0,True
+zero,7.63,720,936,0.55,0.45,1.2,False
+totally useless,7.63,123,77,0.09,0.04,2.2,True
+dikha,7.63,69,11,0.05,0.01,5.0,True
+tha,7.62,194,164,0.15,0.08,1.9,False
+amazon music,7.61,335,356,0.26,0.17,1.5,False
+song cannot,7.59,82,32,0.06,0.02,3.0,True
+indian,7.59,147,106,0.11,0.05,2.2,True
+worst like,7.58,74,23,0.06,0.01,6.0,True
+taken,7.57,427,491,0.33,0.24,1.4,False
+repeating songs,7.56,89,40,0.07,0.02,3.5,True
+previous music,7.56,70,18,0.05,0.01,5.0,True
+delete spotify,7.55,153,114,0.12,0.05,2.4,True
+worse update,7.53,67,12,0.05,0.01,5.0,False
+hearts,7.53,83,34,0.06,0.02,3.0,True
+updates ruined,7.52,67,13,0.05,0.01,5.0,False
+like repeat,7.52,67,13,0.05,0.01,5.0,True
+premium features,7.51,318,335,0.24,0.16,1.5,False
+hope spotify,7.5,157,120,0.12,0.06,2.0,True
+market,7.49,226,209,0.17,0.1,1.7,False
+playstore,7.47,200,175,0.15,0.08,1.9,False
+premium like,7.46,460,544,0.35,0.26,1.3,False
+app new,7.45,66,14,0.05,0.01,5.0,True
+shame,7.44,434,506,0.33,0.24,1.4,False
+becomes worst,7.42,65,12,0.05,0.01,5.0,True
+free users,7.41,1083,1531,0.83,0.73,1.1,False
+music lovers,7.4,129,88,0.1,0.04,2.5,True
+queue can't,7.4,74,26,0.06,0.01,6.0,True
+congratulations,7.36,106,62,0.08,0.03,2.7,True
+listen song,7.35,274,278,0.21,0.13,1.6,False
+app till,7.35,97,52,0.07,0.02,3.5,True
+worst application,7.35,216,199,0.16,0.1,1.6,False
+makers,7.35,97,52,0.07,0.02,3.5,True
+worsened,7.35,77,30,0.06,0.01,6.0,True
+order can't,7.31,80,34,0.06,0.02,3.0,True
+pathetic update,7.3,65,8,0.05,0.0,,False
+store,7.3,407,471,0.31,0.23,1.3,False
+app features,7.3,71,24,0.05,0.01,5.0,True
+islam,7.29,66,18,0.05,0.01,5.0,True
+satisfied,7.28,226,214,0.17,0.1,1.7,False
+goodbye,7.28,205,186,0.16,0.09,1.8,False
+cannot listen,7.28,261,262,0.2,0.13,1.5,False
+changed,7.27,932,1294,0.71,0.62,1.1,False
+certain parts,7.26,67,20,0.05,0.01,5.0,True
+basic human,7.24,71,25,0.05,0.01,5.0,True
+everyone can,7.24,179,153,0.14,0.07,2.0,True
+bad updates,7.24,71,25,0.05,0.01,5.0,False
+spotify update,7.22,97,54,0.07,0.03,2.3,False
+lost,7.21,599,767,0.46,0.37,1.2,False
+like repeating,7.21,65,7,0.05,0.0,,True
+amazon,7.21,447,534,0.34,0.26,1.3,False
+can't move,7.21,111,70,0.08,0.03,2.7,True
+timeline,7.21,87,43,0.07,0.02,3.5,True
+cannot skip,7.2,186,163,0.14,0.08,1.8,False
+made spotify,7.2,95,52,0.07,0.02,3.5,True
+wrost update,7.18,83,4,0.06,0.0,,False
+worst aap,7.18,160,130,0.12,0.06,2.0,True
+surely,7.17,134,98,0.1,0.05,2.0,True
+listeners,7.17,405,473,0.31,0.23,1.3,False
+things like,7.17,232,225,0.18,0.11,1.6,False
+zee music,7.17,67,6,0.05,0.0,,True
+song option,7.15,68,23,0.05,0.01,5.0,True
+forcing users,7.15,111,71,0.08,0.03,2.7,True
+wanna give,7.15,88,45,0.07,0.02,3.5,True
+no basic,7.13,61,14,0.05,0.01,5.0,True
+ab,7.13,167,140,0.13,0.07,1.9,False
+shuffle repeat,7.12,60,10,0.05,0.0,,True
+lastest,7.12,73,29,0.06,0.01,6.0,True
+update literally,7.12,60,10,0.05,0.0,,False
+options,7.1,898,1249,0.69,0.6,1.2,False
+playing previous,7.1,60,9,0.05,0.0,,True
+last updated,7.09,61,15,0.05,0.01,5.0,False
+playing specific,7.09,60,13,0.05,0.01,5.0,True
+trash update,7.06,59,11,0.05,0.01,5.0,False
+can't load,7.06,101,61,0.08,0.03,2.7,True
+update makes,7.05,165,139,0.13,0.07,1.9,False
+normal users,7.04,99,59,0.08,0.03,2.7,True
+previous button,7.04,64,20,0.05,0.01,5.0,True
+spotify worst,7.04,91,50,0.07,0.02,3.5,True
+can not,7.02,535,676,0.41,0.32,1.3,False
+gonna lose,7.0,66,23,0.05,0.01,5.0,True
+loss,6.98,132,99,0.1,0.05,2.0,True
+normal features,6.98,73,31,0.06,0.01,6.0,True
+app everything,6.98,145,115,0.11,0.06,1.8,False
+cannot forward,6.97,60,16,0.05,0.01,5.0,True
+disappoint,6.97,105,67,0.08,0.03,2.7,True
+no previous,6.96,58,13,0.04,0.01,4.0,True
+required premium,6.96,70,28,0.05,0.01,5.0,True
+listen previous,6.94,57,11,0.04,0.01,4.0,True
+wink,6.94,61,18,0.05,0.01,5.0,True
+like new,6.94,61,18,0.05,0.01,5.0,True
+worst spotify,6.93,86,46,0.07,0.02,3.5,True
+update no,6.92,74,33,0.06,0.02,3.0,False
+update came,6.91,84,44,0.06,0.02,3.0,False
+can't add,6.9,187,171,0.14,0.08,1.8,False
+basic rights,6.9,63,21,0.05,0.01,5.0,True
+favourite songs,6.89,339,385,0.26,0.18,1.4,False
+like play,6.88,80,40,0.06,0.02,3.0,True
+irritating,6.88,1421,2130,1.09,1.02,1.1,False
+basic needs,6.88,69,28,0.05,0.01,5.0,True
+need old,6.85,59,17,0.05,0.01,5.0,True
+saavan,6.85,100,63,0.08,0.03,2.7,True
+app earlier,6.84,73,33,0.06,0.02,3.0,True
+need,6.84,4515,7533,3.45,3.61,1.0,False
+becoming worse,6.84,130,99,0.1,0.05,2.0,True
+forward backward,6.84,64,23,0.05,0.01,5.0,True
+used app,6.83,58,16,0.04,0.01,4.0,True
+deserves,6.83,203,194,0.16,0.09,1.8,False
+queue option,6.82,90,52,0.07,0.02,3.5,True
+sorry,6.82,499,629,0.38,0.3,1.3,False
+previous update,6.81,57,15,0.04,0.01,4.0,False
+rip spotify,6.81,61,20,0.05,0.01,5.0,True
+bad decision,6.79,55,12,0.04,0.01,4.0,True
+spotify since,6.79,214,210,0.16,0.1,1.6,False
+bcoz,6.78,111,77,0.08,0.04,2.0,True
+neither can,6.78,65,25,0.05,0.01,5.0,True
+away,6.77,1070,1551,0.82,0.74,1.1,False
+successfully,6.74,113,80,0.09,0.04,2.2,True
+worst new,6.74,57,6,0.04,0.0,,True
+possible,6.74,739,1012,0.56,0.49,1.1,False
+not satisfied,6.73,149,125,0.11,0.06,1.8,False
+killed,6.72,100,65,0.08,0.03,2.7,True
+jiosaavn,6.72,106,72,0.08,0.03,2.7,True
+app worse,6.71,195,186,0.15,0.09,1.7,False
+forward songs,6.7,74,36,0.06,0.02,3.0,True
+gonna use,6.7,114,82,0.09,0.04,2.2,True
+providing,6.7,180,166,0.14,0.08,1.8,False
+ne,6.7,91,55,0.07,0.03,2.3,True
+prime music,6.69,73,35,0.06,0.02,3.0,True
+disgusting update,6.69,66,4,0.05,0.0,,False
+boycott sweden,6.69,57,17,0.04,0.01,4.0,True
+undo,6.67,80,43,0.06,0.02,3.0,True
+lastest update,6.66,55,15,0.04,0.01,4.0,False
+aukat,6.63,52,9,0.04,0.0,,True
+don't deserve,6.61,96,62,0.07,0.03,2.3,True
+premium pack,6.61,121,92,0.09,0.04,2.2,True
+degraded,6.61,112,81,0.09,0.04,2.2,True
+ea,6.61,82,46,0.06,0.02,3.0,True
+became worse,6.6,71,34,0.05,0.02,2.5,True
+seriously spotify,6.58,86,51,0.07,0.02,3.5,True
+pathetic experience,6.58,78,42,0.06,0.02,3.0,True
+pls change,6.57,67,30,0.05,0.01,5.0,True
+literally removed,6.57,51,9,0.04,0.0,,True
+human rights,6.56,66,29,0.05,0.01,5.0,True
+perticular,6.55,56,18,0.04,0.01,4.0,True
+use wynk,6.54,51,11,0.04,0.01,4.0,True
+literally everything,6.54,181,171,0.14,0.08,1.8,False
+liye,6.52,168,154,0.13,0.07,1.9,False
+song button,6.52,70,34,0.05,0.02,2.5,True
+desperate,6.51,311,356,0.24,0.17,1.4,False
+di,6.5,77,42,0.06,0.02,3.0,True
+loyal user,6.5,68,32,0.05,0.02,2.5,True
+dissatisfied,6.49,140,118,0.11,0.06,1.8,False
+mankind,6.49,66,30,0.05,0.01,5.0,True
+bad move,6.47,50,11,0.04,0.01,4.0,True
+never thought,6.45,80,46,0.06,0.02,3.0,True
+old update,6.44,53,16,0.04,0.01,4.0,False
+ever spotify,6.44,60,24,0.05,0.01,5.0,True
+song worst,6.43,112,84,0.09,0.04,2.2,True
+move forward,6.43,68,33,0.05,0.02,2.5,True
+facility,6.43,58,22,0.04,0.01,4.0,True
+song shuffle,6.41,66,31,0.05,0.01,5.0,True
+become premium,6.4,65,30,0.05,0.01,5.0,True
+thinking,6.39,387,474,0.3,0.23,1.3,False
+functions like,6.38,72,38,0.05,0.02,2.5,True
+quran,6.38,53,17,0.04,0.01,4.0,True
+shuffle play,6.37,211,216,0.16,0.1,1.6,False
+another music,6.36,258,283,0.2,0.14,1.4,False
+song repeat,6.36,59,24,0.05,0.01,5.0,True
+worse like,6.36,59,24,0.05,0.01,5.0,True
+small things,6.36,78,45,0.06,0.02,3.0,True
+atleast,6.35,657,900,0.5,0.43,1.2,False
+humble request,6.35,77,44,0.06,0.02,3.0,True
+tricks,6.34,90,59,0.07,0.03,2.3,True
+developers,6.34,445,565,0.34,0.27,1.3,False
+poor,6.32,1260,1900,0.96,0.91,1.1,False
+need money,6.31,189,187,0.14,0.09,1.6,False
+shuffle can't,6.3,80,48,0.06,0.02,3.0,True
+thankyou,6.3,80,48,0.06,0.02,3.0,True
+no repeat,6.3,86,55,0.07,0.03,2.3,True
+can't seek,6.3,62,28,0.05,0.01,5.0,True
+resent,6.29,52,17,0.04,0.01,4.0,True
+app update,6.29,119,95,0.09,0.05,1.8,False
+update totally,6.28,50,5,0.04,0.0,,False
+every small,6.28,59,25,0.05,0.01,5.0,True
+bad new,6.28,50,5,0.04,0.0,,True
+humble,6.26,83,52,0.06,0.02,3.0,True
+disaster,6.26,113,88,0.09,0.04,2.2,True
+want premium,6.26,199,202,0.15,0.1,1.5,False
+premium plan,6.25,473,612,0.36,0.29,1.2,False
+reputation,6.25,65,32,0.05,0.02,2.5,True
+till date,6.24,54,20,0.04,0.01,4.0,True
+customers,6.24,516,680,0.39,0.33,1.2,False
+back song,6.23,53,19,0.04,0.01,4.0,True
+essential,6.22,101,74,0.08,0.04,2.0,True
+every option,6.2,50,16,0.04,0.01,4.0,True
+earning,6.19,116,93,0.09,0.04,2.2,True
+specific time,6.17,66,34,0.05,0.02,2.5,True
+spotify new,6.17,55,22,0.04,0.01,4.0,True
+idea,6.17,460,595,0.35,0.29,1.2,False
+crossed,6.17,87,58,0.07,0.03,2.3,True
+never gonna,6.16,86,57,0.07,0.03,2.3,True
+loop option,6.16,64,32,0.05,0.02,2.5,True
+boycott spotify,6.15,91,63,0.07,0.03,2.3,True
+compulsory,6.15,79,49,0.06,0.02,3.0,True
+appp,6.14,141,126,0.11,0.06,1.8,False
+app uninstalling,6.13,60,28,0.05,0.01,5.0,True
+song back,6.13,84,55,0.06,0.03,2.0,True
+necessary,6.1,179,178,0.14,0.09,1.6,False
+player app,6.09,92,65,0.07,0.03,2.3,True
+worsted,6.07,63,32,0.05,0.02,2.5,True
+indians,6.07,53,21,0.04,0.01,4.0,True
+giving star,6.07,100,75,0.08,0.04,2.0,True
+part can't,6.06,52,20,0.04,0.01,4.0,True
+app totally,6.06,62,31,0.05,0.01,5.0,True
+gold,6.06,99,74,0.08,0.04,2.0,True
+becoz,6.06,62,31,0.05,0.01,5.0,True
+taking away,6.05,168,164,0.13,0.08,1.6,False
+diya,6.05,61,30,0.05,0.01,5.0,True
+money,6.03,6365,10984,4.86,5.27,0.9,False
+not happy,6.03,212,226,0.16,0.11,1.5,False
+no star,6.03,68,38,0.05,0.02,2.5,True
+spotify user,6.03,175,174,0.13,0.08,1.6,False
+button,6.02,1348,2072,1.03,0.99,1.0,False
+took away,6.02,177,177,0.14,0.08,1.8,False
+ur,6.01,699,985,0.53,0.47,1.1,False
+go premium,6.0,191,197,0.15,0.09,1.7,False
+not useful,6.0,79,51,0.06,0.02,3.0,True
+almost everything,5.98,267,307,0.2,0.15,1.3,False
+older version,5.98,102,79,0.08,0.04,2.0,True
+kya,5.97,106,84,0.08,0.04,2.0,True
+business,5.97,425,548,0.32,0.26,1.2,False
+bhikari,5.96,69,40,0.05,0.02,2.5,True
+pack,5.95,162,158,0.12,0.08,1.5,False
+amazon prime,5.95,68,39,0.05,0.02,2.5,True
+free features,5.95,126,110,0.1,0.05,2.0,True
+team spotify,5.94,80,53,0.06,0.03,2.0,True
+restricting,5.93,158,153,0.12,0.07,1.7,False
+aap ever,5.92,64,35,0.05,0.02,2.5,True
+common,5.92,184,189,0.14,0.09,1.6,False
+no internet,5.92,208,223,0.16,0.11,1.5,False
+repeat option,5.92,64,35,0.05,0.02,2.5,True
+new app,5.92,131,117,0.1,0.06,1.7,False
+not everyone,5.92,242,272,0.18,0.13,1.4,False
+worstest,5.91,53,23,0.04,0.01,4.0,True
+marketing,5.91,188,195,0.14,0.09,1.6,False
+good earlier,5.91,63,34,0.05,0.02,2.5,True
+asking money,5.91,124,108,0.09,0.05,1.8,False
+showing lyrics,5.91,106,85,0.08,0.04,2.0,True
+version back,5.89,61,32,0.05,0.02,2.5,True
+features available,5.88,50,20,0.04,0.01,4.0,True
+done,5.88,1027,1537,0.78,0.74,1.1,False
+making everything,5.87,107,87,0.08,0.04,2.0,True
+fast,5.86,466,617,0.36,0.3,1.2,False
+beggars,5.86,114,96,0.09,0.05,1.8,False
+wrost music,5.86,67,39,0.05,0.02,2.5,True
+like,5.85,12199,21669,9.32,10.39,0.9,False
+disappointed spotify,5.85,56,27,0.04,0.01,4.0,True
+ko,5.84,153,148,0.12,0.07,1.7,False
+nor can,5.83,92,69,0.07,0.03,2.3,True
+not acceptable,5.83,71,44,0.05,0.02,2.5,True
+app don't,5.83,348,434,0.27,0.21,1.3,False
+asks,5.82,439,576,0.34,0.28,1.2,False
+done spotify,5.81,61,33,0.05,0.02,2.5,True
+worsen,5.81,62,34,0.05,0.02,2.5,True
+well done,5.8,68,41,0.05,0.02,2.5,True
+iam,5.8,187,196,0.14,0.09,1.6,False
+heck,5.79,276,326,0.21,0.16,1.3,False
+nowadays,5.79,475,634,0.36,0.3,1.2,False
+due,5.78,750,1081,0.57,0.52,1.1,False
+fav music,5.78,109,91,0.08,0.04,2.0,True
+hai,5.77,402,520,0.31,0.25,1.2,False
+negative,5.77,281,334,0.21,0.16,1.3,False
+revert,5.76,125,112,0.1,0.05,2.0,True
+spotify became,5.76,83,59,0.06,0.03,2.0,True
+song without,5.75,579,803,0.44,0.39,1.1,False
+please don't,5.75,354,446,0.27,0.21,1.3,False
+app soon,5.75,77,52,0.06,0.02,3.0,True
+liking,5.75,179,186,0.14,0.09,1.6,False
+ever can't,5.75,71,45,0.05,0.02,2.5,True
+useless updates,5.75,55,27,0.04,0.01,4.0,False
+soo good,5.73,62,35,0.05,0.02,2.5,True
+app asking,5.73,62,35,0.05,0.02,2.5,True
+gain,5.72,80,56,0.06,0.03,2.0,True
+ever used,5.72,376,481,0.29,0.23,1.3,False
+portion,5.72,85,62,0.06,0.03,2.0,True
+worst features,5.72,51,23,0.04,0.01,4.0,True
+premier,5.72,61,34,0.05,0.02,2.5,True
+shuffle songs,5.7,115,100,0.09,0.05,1.8,False
+mandatory,5.7,88,66,0.07,0.03,2.3,True
+replaying,5.69,107,90,0.08,0.04,2.0,True
+literally forcing,5.68,99,80,0.08,0.04,2.0,True
+requirements,5.67,55,28,0.04,0.01,4.0,True
+no features,5.66,81,58,0.06,0.03,2.0,True
+previously,5.66,284,342,0.22,0.16,1.4,False
+goodbye spotify,5.66,81,58,0.06,0.03,2.0,True
+terrible update,5.65,53,26,0.04,0.01,4.0,False
+kar,5.65,131,122,0.1,0.06,1.7,False
+premium uninstalling,5.64,52,25,0.04,0.01,4.0,True
+completely ruined,5.63,96,77,0.07,0.04,1.8,False
+can't hear,5.62,198,216,0.15,0.1,1.5,False
+behaviour,5.62,120,108,0.09,0.05,1.8,False
+totally worst,5.6,57,31,0.04,0.01,4.0,True
+like literally,5.59,94,75,0.07,0.04,1.8,False
+single feature,5.57,69,45,0.05,0.02,2.5,True
+begger,5.53,94,76,0.07,0.04,1.8,False
+users can,5.53,94,76,0.07,0.04,1.8,False
+unistalling,5.52,58,33,0.04,0.02,2.0,True
+listening songs,5.52,260,310,0.2,0.15,1.3,False
+give zero,5.52,146,145,0.11,0.07,1.6,False
+launched,5.51,89,70,0.07,0.03,2.3,True
+soo bad,5.51,85,65,0.06,0.03,2.0,True
+leave spotify,5.5,63,39,0.05,0.02,2.5,True
+class,5.5,307,382,0.23,0.18,1.3,False
+no queue,5.5,56,31,0.04,0.01,4.0,True
+favourite song,5.49,361,466,0.28,0.22,1.3,False
+don't update,5.49,55,30,0.04,0.01,4.0,False
+experience worst,5.48,54,29,0.04,0.01,4.0,True
+no words,5.47,73,51,0.06,0.02,3.0,True
+bad like,5.47,73,51,0.06,0.02,3.0,True
+login problem,5.44,50,25,0.04,0.01,4.0,True
+premium premium,5.44,116,106,0.09,0.05,1.8,False
+thank,5.43,618,882,0.47,0.42,1.1,False
+rated,5.41,195,217,0.15,0.1,1.5,False
+ever made,5.41,105,92,0.08,0.04,2.0,True
+right away,5.4,117,108,0.09,0.05,1.8,False
+jio saavan,5.4,78,58,0.06,0.03,2.0,True
+song app,5.38,178,193,0.14,0.09,1.6,False
+unexpected,5.36,51,27,0.04,0.01,4.0,True
+happy,5.36,523,730,0.4,0.35,1.1,False
+digging,5.36,59,36,0.05,0.02,2.5,True
+subscribe premium,5.36,59,36,0.05,0.02,2.5,True
+like old,5.34,57,34,0.04,0.02,2.0,True
+application ever,5.34,69,48,0.05,0.02,2.5,True
+sab,5.34,57,34,0.04,0.02,2.0,True
+deleting spotify,5.33,78,59,0.06,0.03,2.0,True
+shittiest,5.32,73,53,0.06,0.03,2.0,True
+play song,5.31,564,799,0.43,0.38,1.1,False
+basic function,5.3,54,31,0.04,0.01,4.0,True
+remove premium,5.3,76,57,0.06,0.03,2.0,True
+lines,5.29,102,90,0.08,0.04,2.0,True
+update every,5.29,53,30,0.04,0.01,4.0,False
+ho,5.27,165,177,0.13,0.08,1.6,False
+spotify like,5.26,90,75,0.07,0.04,1.8,False
+song listening,5.26,74,55,0.06,0.03,2.0,True
+hv,5.26,64,43,0.05,0.02,2.5,True
+pls,5.24,799,1193,0.61,0.57,1.1,False
+rules,5.23,117,111,0.09,0.05,1.8,False
+enhance,5.23,67,47,0.05,0.02,2.5,True
+version,5.23,3429,5813,2.62,2.79,0.9,False
+loosing,5.23,72,53,0.05,0.03,1.7,False
+can't change,5.22,312,399,0.24,0.19,1.3,False
+minus,5.21,135,136,0.1,0.07,1.4,False
+music aap,5.21,71,52,0.05,0.02,2.5,True
+many users,5.2,75,57,0.06,0.03,2.0,True
+hated,5.19,139,142,0.11,0.07,1.6,False
+app thank,5.17,50,28,0.04,0.01,4.0,True
+ke,5.17,242,293,0.18,0.14,1.3,False
+untill,5.16,122,119,0.09,0.06,1.5,False
+bhai,5.15,113,107,0.09,0.05,1.8,False
+money money,5.15,76,59,0.06,0.03,2.0,True
+not gonna,5.14,192,219,0.15,0.11,1.4,False
+sake,5.13,136,139,0.1,0.07,1.4,False
+fav song,5.1,183,207,0.14,0.1,1.4,False
+what's wrong,5.1,170,188,0.13,0.09,1.4,False
+ever app,5.09,63,44,0.05,0.02,2.5,True
+like skipping,5.07,87,74,0.07,0.04,1.8,False
+people buy,5.06,83,69,0.06,0.03,2.0,True
+lyrics can't,5.06,93,82,0.07,0.04,1.8,False
+provide,5.06,420,576,0.32,0.28,1.1,False
+use less,5.04,74,58,0.06,0.03,2.0,True
+can afford,5.03,184,210,0.14,0.1,1.4,False
+disabled,5.03,261,326,0.2,0.16,1.2,False
+worsening,5.02,53,33,0.04,0.02,2.0,True
+comfort,5.02,53,33,0.04,0.02,2.0,True
+doesn't deserve,5.01,80,66,0.06,0.03,2.0,True
+digger,5.01,52,32,0.04,0.02,2.0,True
+dear,5.01,172,193,0.13,0.09,1.4,False
+becomes,5.0,299,386,0.23,0.19,1.2,False
+ever don't,5.0,63,45,0.05,0.02,2.5,True
+reviews,4.99,290,372,0.22,0.18,1.2,False
+extremely disappointed,4.99,83,70,0.06,0.03,2.0,True
+feeling,4.98,136,142,0.1,0.07,1.4,False
+step,4.98,162,179,0.12,0.09,1.3,False
+adjust,4.97,150,162,0.11,0.08,1.4,False
+app literally,4.97,107,102,0.08,0.05,1.6,False
+not showing,4.96,248,308,0.19,0.15,1.3,False
+whole song,4.96,112,109,0.09,0.05,1.8,False
+worst user,4.95,54,35,0.04,0.02,2.0,True
+last song,4.95,103,97,0.08,0.05,1.6,False
+options like,4.94,64,47,0.05,0.02,2.5,True
+plz don't,4.94,59,41,0.05,0.02,2.5,True
+man,4.94,478,675,0.37,0.32,1.2,False
+lover,4.93,90,80,0.07,0.04,1.8,False
+spotify become,4.92,58,40,0.04,0.02,2.0,True
+song according,4.91,82,70,0.06,0.03,2.0,True
+left,4.89,464,654,0.35,0.31,1.1,False
+essential features,4.89,50,31,0.04,0.01,4.0,True
+october,4.88,55,37,0.04,0.02,2.0,True
+doesn't allow,4.84,258,327,0.2,0.16,1.2,False
+premium not,4.84,185,216,0.14,0.1,1.4,False
+update app,4.83,71,57,0.05,0.03,1.7,False
+nd,4.83,224,275,0.17,0.13,1.3,False
+upgrade,4.81,414,576,0.32,0.28,1.1,False
+buy subscription,4.81,133,141,0.1,0.07,1.4,False
+bhi premium,4.81,51,33,0.04,0.02,2.0,True
+liye bhi,4.81,51,33,0.04,0.02,2.0,True
+premium plans,4.81,128,134,0.1,0.06,1.7,False
+restore,4.8,65,50,0.05,0.02,2.5,True
+put premium,4.8,50,32,0.04,0.02,2.0,True
+particular song,4.78,165,188,0.13,0.09,1.4,False
+plzz,4.76,67,53,0.05,0.03,1.7,False
+music lover,4.76,67,53,0.05,0.03,1.7,False
+pls don't,4.76,78,67,0.06,0.03,2.0,True
+extent,4.76,63,48,0.05,0.02,2.5,True
+ke liye,4.75,102,99,0.08,0.05,1.6,False
+rn,4.75,174,202,0.13,0.1,1.3,False
+app rather,4.75,53,36,0.04,0.02,2.0,True
+money making,4.75,74,62,0.06,0.03,2.0,True
+music platform,4.73,226,281,0.17,0.13,1.3,False
+nonsense,4.72,366,502,0.28,0.24,1.2,False
+since last,4.71,126,133,0.1,0.06,1.7,False
+not skip,4.7,85,77,0.06,0.04,1.5,False
+star option,4.7,55,39,0.04,0.02,2.0,True
+sportify,4.68,107,107,0.08,0.05,1.6,False
+app due,4.67,74,63,0.06,0.03,2.0,True
+policies,4.67,87,80,0.07,0.04,1.8,False
+wants premium,4.66,62,48,0.05,0.02,2.5,True
+ruined spotify,4.65,52,36,0.04,0.02,2.0,True
+whoever,4.64,150,169,0.11,0.08,1.4,False
+nhi,4.63,158,181,0.12,0.09,1.3,False
+gaana app,4.63,51,35,0.04,0.02,2.0,True
+best part,4.62,75,65,0.06,0.03,2.0,True
+upadate,4.62,55,1,0.04,0.0,,True
+song everything,4.61,50,34,0.04,0.02,2.0,True
+destroy,4.59,77,68,0.06,0.03,2.0,True
+features without,4.58,62,49,0.05,0.02,2.5,True
+dikha di,4.58,53,1,0.04,0.0,,True
+fully paid,4.58,53,38,0.04,0.02,2.0,True
+management,4.58,120,127,0.09,0.06,1.5,False
+thing like,4.55,56,42,0.04,0.02,2.0,True
+user's,4.54,84,78,0.06,0.04,1.5,False
+can't queue,4.54,51,36,0.04,0.02,2.0,True
+read lyrics,4.53,74,65,0.06,0.03,2.0,True
+bakwas,4.52,86,81,0.07,0.04,1.8,False
+apni,4.52,50,35,0.04,0.02,2.0,True
+songs according,4.51,112,117,0.09,0.06,1.5,False
+please remove,4.51,284,378,0.22,0.18,1.2,False
+among,4.5,76,68,0.06,0.03,2.0,True
+app can't,4.5,218,275,0.17,0.13,1.3,False
+world,4.5,424,605,0.32,0.29,1.1,False
+latest version,4.48,120,129,0.09,0.06,1.5,False
+etc etc,4.48,61,49,0.05,0.02,2.5,True
+app please,4.48,215,271,0.16,0.13,1.2,False
+badd,4.47,68,58,0.05,0.03,1.7,False
+non premium,4.47,712,1089,0.54,0.52,1.0,False
+every step,4.47,52,38,0.04,0.02,2.0,True
+ever exist,4.46,64,53,0.05,0.03,1.7,False
+class app,4.46,124,135,0.09,0.06,1.5,False
+like can't,4.46,56,43,0.04,0.02,2.0,True
+song twice,4.45,130,144,0.1,0.07,1.4,False
+no loop,4.45,51,37,0.04,0.02,2.0,True
+bad music,4.44,104,107,0.08,0.05,1.6,False
+cant go,4.44,59,47,0.05,0.02,2.5,True
+wht,4.43,50,36,0.04,0.02,2.0,True
+many features,4.43,138,156,0.11,0.07,1.6,False
+can't loop,4.42,108,113,0.08,0.05,1.6,False
+taking premium,4.42,108,113,0.08,0.05,1.6,False
+app getting,4.42,58,46,0.04,0.02,2.0,True
+fk,4.42,54,41,0.04,0.02,2.0,True
+need subscription,4.41,75,68,0.06,0.03,2.0,True
+headache,4.41,100,102,0.08,0.05,1.6,False
+bad please,4.4,53,40,0.04,0.02,2.0,True
+spotify ever,4.4,53,40,0.04,0.02,2.0,True
+kindly,4.4,213,270,0.16,0.13,1.2,False
+app paid,4.4,92,91,0.07,0.04,1.8,False
+bcz,4.39,151,176,0.12,0.08,1.5,False
+switching,4.39,817,1273,0.62,0.61,1.0,False
+change song,4.39,165,197,0.13,0.09,1.4,False
+didn't like,4.39,149,173,0.11,0.08,1.4,False
+paise,4.38,77,71,0.06,0.03,2.0,True
+condition,4.37,67,58,0.05,0.03,1.7,False
+rich,4.35,223,287,0.17,0.14,1.2,False
+unable,4.35,694,1065,0.53,0.51,1.0,False
+pe,4.34,78,73,0.06,0.04,1.5,False
+good job,4.34,84,81,0.06,0.04,1.5,False
+degrading,4.34,69,61,0.05,0.03,1.7,False
+dude,4.33,231,300,0.18,0.14,1.3,False
+whole app,4.33,191,238,0.15,0.11,1.4,False
+app star,4.33,65,56,0.05,0.03,1.7,False
+spotify users,4.33,65,56,0.05,0.03,1.7,False
+make people,4.32,120,132,0.09,0.06,1.5,False
+everybody,4.32,91,91,0.07,0.04,1.8,False
+give stars,4.31,196,246,0.15,0.12,1.2,False
+request spotify,4.31,57,46,0.04,0.02,2.0,True
+couldn't,4.29,654,1000,0.5,0.48,1.0,False
+premium seriously,4.27,55,44,0.04,0.02,2.0,True
+satisfaction,4.27,81,78,0.06,0.04,1.5,False
+restrict,4.26,86,85,0.07,0.04,1.8,False
+song cant,4.25,58,48,0.04,0.02,2.0,True
+many people,4.25,128,145,0.1,0.07,1.4,False
+highly,4.24,216,279,0.16,0.13,1.2,False
+messed,4.22,215,278,0.16,0.13,1.2,False
+gonna buy,4.21,56,46,0.04,0.02,2.0,True
+applications,4.21,81,79,0.06,0.04,1.5,False
+came,4.21,474,700,0.36,0.34,1.1,False
+gonna switch,4.21,56,46,0.04,0.02,2.0,True
+everyone's,4.2,52,41,0.04,0.02,2.0,True
+peoples,4.2,69,63,0.05,0.03,1.7,False
+songs lyrics,4.2,63,55,0.05,0.03,1.7,False
+force people,4.2,108,117,0.08,0.06,1.3,False
+new spotify,4.2,75,71,0.06,0.03,2.0,True
+utterly,4.2,126,143,0.1,0.07,1.4,False
+one's,4.2,52,41,0.04,0.02,2.0,True
+wise,4.18,123,139,0.09,0.07,1.3,False
+forcefully,4.17,100,106,0.08,0.05,1.6,False
+best apps,4.17,68,62,0.05,0.03,1.7,False
+lyrics don't,4.17,74,70,0.06,0.03,2.0,True
+favorite music,4.16,170,210,0.13,0.1,1.3,False
+acceptable,4.15,128,147,0.1,0.07,1.4,False
+looting,4.12,52,42,0.04,0.02,2.0,True
+ask premium,4.12,69,64,0.05,0.03,1.7,False
+fr,4.12,203,262,0.16,0.13,1.2,False
+tactics,4.1,87,89,0.07,0.04,1.8,False
+restricted,4.1,240,321,0.18,0.15,1.2,False
+sell,4.1,173,216,0.13,0.1,1.3,False
+can't fast,4.1,62,55,0.05,0.03,1.7,False
+far better,4.1,156,190,0.12,0.09,1.3,False
+feature like,4.09,79,78,0.06,0.04,1.5,False
+hell spotify,4.09,58,50,0.04,0.02,2.0,True
+words,4.08,234,312,0.18,0.15,1.2,False
+app instead,4.07,114,128,0.09,0.06,1.5,False
+many restrictions,4.07,213,279,0.16,0.13,1.2,False
+dirty,4.07,86,88,0.07,0.04,1.8,False
+current,4.07,333,472,0.25,0.23,1.1,False
+itna,4.07,54,45,0.04,0.02,2.0,True
+toh,4.05,95,101,0.07,0.05,1.4,False
+rewind songs,4.05,69,65,0.05,0.03,1.7,False
+platform,4.05,1174,1917,0.9,0.92,1.0,False
+worser,4.05,53,44,0.04,0.02,2.0,True
+song premium,4.05,60,53,0.05,0.03,1.7,False
+hence,4.04,77,76,0.06,0.04,1.5,False
+don't think,4.03,190,244,0.15,0.12,1.2,False
+destroying,4.03,74,72,0.06,0.03,2.0,True
+poor app,4.03,151,184,0.12,0.09,1.3,False
+aur,4.01,98,106,0.07,0.05,1.4,False
+wrong,4.0,1197,1961,0.91,0.94,1.0,False
+fall,4.0,138,165,0.11,0.08,1.4,False
+took,4.0,497,748,0.38,0.36,1.1,False
+third class,3.98,129,152,0.1,0.07,1.4,False
+make everything,3.96,74,73,0.06,0.04,1.5,False
+mistake,3.95,134,160,0.1,0.08,1.2,False
+show lyrics,3.95,140,169,0.11,0.08,1.4,False
+track,3.95,501,757,0.38,0.36,1.1,False
+hilarious,3.94,52,44,0.04,0.02,2.0,True
+moved,3.93,189,245,0.14,0.12,1.2,False
+premium can't,3.93,169,214,0.13,0.1,1.3,False
+indirectly,3.93,55,48,0.04,0.02,2.0,True
+facing,3.92,192,250,0.15,0.12,1.2,False
+ganna,3.9,60,55,0.05,0.03,1.7,False
+bad aap,3.9,89,95,0.07,0.05,1.4,False
+make us,3.89,160,201,0.12,0.1,1.2,False
+making money,3.88,81,84,0.06,0.04,1.5,False
+losing,3.88,176,226,0.13,0.11,1.2,False
+app spotify,3.88,192,251,0.15,0.12,1.2,False
+brought,3.87,108,123,0.08,0.06,1.3,False
+songs etc,3.87,56,50,0.04,0.02,2.0,True
+premium please,3.86,134,162,0.1,0.08,1.2,False
+pathetic app,3.86,120,141,0.09,0.07,1.3,False
+like forcing,3.85,52,45,0.04,0.02,2.0,True
+bad application,3.84,96,106,0.07,0.05,1.4,False
+everything like,3.83,91,99,0.07,0.05,1.4,False
+dear spotify,3.83,117,137,0.09,0.07,1.3,False
+installing,3.82,228,310,0.17,0.15,1.1,False
+otherwise,3.82,631,985,0.48,0.47,1.0,False
+selfish,3.82,93,102,0.07,0.05,1.4,False
+ruining,3.82,286,404,0.22,0.19,1.2,False
+doesn't change,3.82,66,64,0.05,0.03,1.7,False
+important,3.8,169,217,0.13,0.1,1.3,False
+whole experience,3.8,50,43,0.04,0.02,2.0,True
+force us,3.79,133,162,0.1,0.08,1.2,False
+spotify spotify,3.79,62,59,0.05,0.03,1.7,False
+le,3.79,56,51,0.04,0.02,2.0,True
+music according,3.79,53,47,0.04,0.02,2.0,True
+rich people,3.78,67,66,0.05,0.03,1.7,False
+desired,3.77,140,173,0.11,0.08,1.4,False
+music can't,3.77,72,73,0.05,0.04,1.2,False
+needs,3.76,1311,2181,1.0,1.05,1.0,False
+ur app,3.76,86,93,0.07,0.04,1.8,False
+sh,3.76,55,50,0.04,0.02,2.0,True
+can't see,3.74,363,534,0.28,0.26,1.1,False
+play songs,3.74,1245,2065,0.95,0.99,1.0,False
+enhanced,3.74,51,45,0.04,0.02,2.0,True
+simple features,3.72,50,44,0.04,0.02,2.0,True
+karne,3.72,65,64,0.05,0.03,1.7,False
+kuch,3.72,65,64,0.05,0.03,1.7,False
+ki,3.72,151,191,0.12,0.09,1.3,False
+song skip,3.71,67,67,0.05,0.03,1.7,False
+looping,3.71,102,117,0.08,0.06,1.3,False
+listener,3.7,170,221,0.13,0.11,1.2,False
+play next,3.69,238,330,0.18,0.16,1.1,False
+skip song,3.67,216,295,0.16,0.14,1.1,False
+can say,3.67,83,90,0.06,0.04,1.5,False
+removal,3.66,73,76,0.06,0.04,1.5,False
+ye,3.65,135,168,0.1,0.08,1.2,False
+mean,3.65,940,1533,0.72,0.74,1.0,False
+officially,3.62,64,64,0.05,0.03,1.7,False
+subscribers,3.62,145,184,0.11,0.09,1.2,False
+sorry spotify,3.61,61,60,0.05,0.03,1.7,False
+asap,3.59,273,390,0.21,0.19,1.1,False
+give money,3.59,68,70,0.05,0.03,1.7,False
+users like,3.58,95,109,0.07,0.05,1.4,False
+removes,3.58,115,139,0.09,0.07,1.3,False
+every little,3.57,54,51,0.04,0.02,2.0,True
+lyrics not,3.56,92,105,0.07,0.05,1.4,False
+fav songs,3.55,142,181,0.11,0.09,1.2,False
+song no,3.55,116,141,0.09,0.07,1.3,False
+shuffle thing,3.54,53,50,0.04,0.02,2.0,True
+famous,3.53,58,57,0.04,0.03,1.3,False
+jump,3.53,152,197,0.12,0.09,1.3,False
+playing song,3.52,141,180,0.11,0.09,1.2,False
+repeat button,3.52,68,71,0.05,0.03,1.7,False
+past,3.52,681,1088,0.52,0.52,1.0,False
+not possible,3.5,112,136,0.09,0.07,1.3,False
+ahead,3.5,118,145,0.09,0.07,1.3,False
+almost years,3.5,90,103,0.07,0.05,1.4,False
+charging,3.49,254,362,0.19,0.17,1.1,False
+add songs,3.49,294,428,0.22,0.21,1.0,False
+everything need,3.48,59,59,0.05,0.03,1.7,False
+allow us,3.48,141,181,0.11,0.09,1.2,False
+conditions,3.47,71,76,0.05,0.04,1.2,False
+focusing,3.47,56,55,0.04,0.03,1.3,False
+utter,3.47,93,108,0.07,0.05,1.4,False
+krne,3.46,50,47,0.04,0.02,2.0,True
+kr,3.46,73,79,0.06,0.04,1.5,False
+aren't available,3.44,55,54,0.04,0.03,1.3,False
+years,3.43,2822,4938,2.16,2.37,0.9,False
+lowest,3.42,57,57,0.04,0.03,1.3,False
+downgrade,3.42,111,136,0.08,0.07,1.1,False
+bed,3.41,95,112,0.07,0.05,1.4,False
+can't log,3.4,157,208,0.12,0.1,1.2,False
+can use,3.35,195,270,0.15,0.13,1.2,False
+idiotic,3.34,62,65,0.05,0.03,1.7,False
+looks like,3.33,128,164,0.1,0.08,1.2,False
+poor experience,3.32,94,112,0.07,0.05,1.4,False
+app premium,3.32,94,112,0.07,0.05,1.4,False
+huh,3.31,107,132,0.08,0.06,1.3,False
+dont download,3.3,89,105,0.07,0.05,1.4,False
+karo,3.28,60,63,0.05,0.03,1.7,False
+good features,3.27,90,107,0.07,0.05,1.4,False
+wants money,3.26,71,79,0.05,0.04,1.2,False
+canvas,3.26,64,69,0.05,0.03,1.7,False
+not fair,3.25,153,205,0.12,0.1,1.2,False
+lead,3.25,59,62,0.05,0.03,1.7,False
+can't control,3.24,79,91,0.06,0.04,1.5,False
+moreover,3.23,72,81,0.05,0.04,1.2,False
+negative rating,3.22,58,61,0.04,0.03,1.3,False
+backwards,3.21,122,157,0.09,0.08,1.1,False
+premium thing,3.21,122,157,0.09,0.08,1.1,False
+app made,3.2,55,57,0.04,0.03,1.3,False
+stupidity,3.2,50,50,0.04,0.02,2.0,True
+shuffling,3.19,371,569,0.28,0.27,1.0,False
+another platform,3.18,79,92,0.06,0.04,1.5,False
+ig,3.18,83,98,0.06,0.05,1.2,False
+app experience,3.15,86,103,0.07,0.05,1.4,False
+can't put,3.15,76,88,0.06,0.04,1.5,False
+nothing else,3.14,121,157,0.09,0.08,1.1,False
+rip,3.13,138,184,0.11,0.09,1.2,False
+prefer,3.13,302,454,0.23,0.22,1.0,False
+horrible experience,3.12,146,197,0.11,0.09,1.2,False
+beggar,3.11,111,142,0.08,0.07,1.1,False
+unsatisfied,3.1,52,54,0.04,0.03,1.3,False
+firstly,3.09,90,110,0.07,0.05,1.4,False
+app back,3.09,54,57,0.04,0.03,1.3,False
+loving,3.09,74,86,0.06,0.04,1.5,False
+premium version,3.08,545,874,0.42,0.42,1.0,False
+base,3.07,95,118,0.07,0.06,1.2,False
+que,3.06,181,255,0.14,0.12,1.2,False
+can't give,3.06,89,109,0.07,0.05,1.4,False
+loved spotify,3.05,150,205,0.11,0.1,1.1,False
+replay songs,3.05,53,56,0.04,0.03,1.3,False
+realise,3.03,50,52,0.04,0.02,2.0,True
+bankrupt,3.03,74,87,0.06,0.04,1.5,False
+us buy,3.02,59,65,0.05,0.03,1.7,False
+think spotify,3.02,106,136,0.08,0.07,1.1,False
+koi,3.0,89,110,0.07,0.05,1.4,False
+time waste,2.99,51,54,0.04,0.03,1.3,False
+app wants,2.98,62,70,0.05,0.03,1.7,False
+song play,2.98,160,223,0.12,0.11,1.1,False
+expect,2.97,321,492,0.25,0.24,1.0,False
+without shuffle,2.97,53,57,0.04,0.03,1.3,False
+sooo,2.97,137,186,0.1,0.09,1.1,False
+never download,2.96,74,88,0.06,0.04,1.5,False
+gone,2.96,960,1614,0.73,0.77,0.9,False
+poor service,2.95,59,66,0.05,0.03,1.7,False
+leaving,2.95,221,324,0.17,0.16,1.1,False
+users can't,2.94,83,102,0.06,0.05,1.2,False
+spotify wants,2.93,92,116,0.07,0.06,1.2,False
+can go,2.93,110,144,0.08,0.07,1.1,False
+rd class,2.93,77,93,0.06,0.04,1.5,False
+like everything,2.93,67,78,0.05,0.04,1.2,False
+subscribtion,2.93,65,75,0.05,0.04,1.2,False
+begging,2.92,451,718,0.34,0.34,1.0,False
+middle class,2.92,56,62,0.04,0.03,1.3,False
+premium option,2.91,84,104,0.06,0.05,1.2,False
+hate spotify,2.91,178,254,0.14,0.12,1.2,False
+give negative,2.89,53,58,0.04,0.03,1.3,False
+premium spotify,2.89,233,346,0.18,0.17,1.1,False
+provided,2.89,98,126,0.07,0.06,1.2,False
+anything without,2.89,230,341,0.18,0.16,1.1,False
+no shuffle,2.88,85,106,0.06,0.05,1.2,False
+use another,2.88,96,123,0.07,0.06,1.2,False
+ruin,2.86,220,325,0.17,0.16,1.1,False
+simply,2.86,364,570,0.28,0.27,1.0,False
+listing,2.86,157,221,0.12,0.11,1.1,False
+ban,2.85,126,171,0.1,0.08,1.2,False
+no need,2.84,107,141,0.08,0.07,1.1,False
+can't use,2.84,367,576,0.28,0.28,1.0,False
+decisions,2.83,70,84,0.05,0.04,1.2,False
+towards,2.83,135,186,0.1,0.09,1.1,False
+not recommended,2.82,138,191,0.11,0.09,1.2,False
+dead,2.81,81,101,0.06,0.05,1.2,False
+rubbish,2.81,300,462,0.23,0.22,1.0,False
+history,2.8,271,413,0.21,0.2,1.0,False
+newest update,2.8,95,123,0.07,0.06,1.2,False
+requesting,2.8,57,65,0.04,0.03,1.3,False
+guys don't,2.8,59,68,0.05,0.03,1.7,False
+make spotify,2.79,93,120,0.07,0.06,1.2,False
+worst song,2.79,82,103,0.06,0.05,1.2,False
+letting us,2.77,76,94,0.06,0.05,1.2,False
+needs money,2.76,68,82,0.05,0.04,1.2,False
+ka,2.75,159,227,0.12,0.11,1.1,False
+life,2.74,462,745,0.35,0.36,1.0,False
+slide,2.74,51,57,0.04,0.03,1.3,False
+upset,2.74,143,201,0.11,0.1,1.1,False
+not allowing,2.74,183,267,0.14,0.13,1.1,False
+nothing without,2.73,69,84,0.05,0.04,1.2,False
+describe,2.73,63,75,0.05,0.04,1.2,False
+pls remove,2.69,60,71,0.05,0.03,1.7,False
+action,2.69,122,168,0.09,0.08,1.1,False
+shameful,2.69,64,77,0.05,0.04,1.2,False
+make money,2.69,190,280,0.15,0.13,1.2,False
+regret,2.68,105,141,0.08,0.07,1.1,False
+take subscription,2.67,82,105,0.06,0.05,1.2,False
+turned,2.67,541,887,0.41,0.43,1.0,False
+cant play,2.66,295,459,0.23,0.22,1.0,False
+dont install,2.66,57,67,0.04,0.03,1.3,False
+taking,2.63,641,1066,0.49,0.51,1.0,False
+paid users,2.62,54,63,0.04,0.03,1.3,False
+bt,2.62,62,75,0.05,0.04,1.2,False
+nerves,2.62,77,98,0.06,0.05,1.2,False
+actions,2.62,52,60,0.04,0.03,1.3,False
+friends,2.62,248,380,0.19,0.18,1.1,False
+premium package,2.62,84,109,0.06,0.05,1.2,False
+cant skip,2.6,133,188,0.1,0.09,1.1,False
+song please,2.6,122,170,0.09,0.08,1.1,False
+song lyrics,2.6,99,133,0.08,0.06,1.3,False
+developer,2.59,159,231,0.12,0.11,1.1,False
+bad not,2.58,55,65,0.04,0.03,1.3,False
+instagram,2.58,61,74,0.05,0.04,1.2,False
+profits,2.57,86,113,0.07,0.05,1.4,False
+se,2.56,158,230,0.12,0.11,1.1,False
+mf,2.55,58,70,0.04,0.03,1.3,False
+ask money,2.55,50,58,0.04,0.03,1.3,False
+check,2.54,359,574,0.27,0.28,1.0,False
+tolerable,2.53,69,87,0.05,0.04,1.2,False
+demands,2.52,63,78,0.05,0.04,1.2,False
+spotify used,2.51,300,473,0.23,0.23,1.0,False
+half star,2.51,53,63,0.04,0.03,1.3,False
+understandable,2.51,79,103,0.06,0.05,1.2,False
+spotify app,2.48,412,669,0.31,0.32,1.0,False
+ask,2.48,847,1443,0.65,0.69,0.9,False
+tapping,2.48,80,105,0.06,0.05,1.2,False
+wth,2.47,237,366,0.18,0.18,1.0,False
+give,2.45,3523,6348,2.69,3.04,0.9,False
+streaming platform,2.45,140,203,0.11,0.1,1.1,False
+better option,2.45,63,79,0.05,0.04,1.2,False
+install spotify,2.44,57,70,0.04,0.03,1.3,False
+don't waste,2.44,129,185,0.1,0.09,1.1,False
+stop using,2.43,178,267,0.14,0.13,1.1,False
+app good,2.43,51,61,0.04,0.03,1.3,False
+queue songs,2.43,51,61,0.04,0.03,1.3,False
+playlist can't,2.42,64,81,0.05,0.04,1.2,False
+introduced,2.41,88,119,0.07,0.06,1.2,False
+small,2.4,270,425,0.21,0.2,1.0,False
+ppl,2.4,149,219,0.11,0.11,1.0,False
+fool,2.39,50,60,0.04,0.03,1.3,False
+giving,2.39,1140,1979,0.87,0.95,0.9,False
+wow,2.39,275,434,0.21,0.21,1.0,False
+app better,2.38,92,126,0.07,0.06,1.2,False
+bekar,2.37,59,74,0.05,0.04,1.2,False
+premium customer,2.36,53,65,0.04,0.03,1.3,False
+rubbish app,2.36,55,68,0.04,0.03,1.3,False
+no point,2.36,98,136,0.07,0.07,1.0,False
+peacefully,2.36,200,306,0.15,0.15,1.0,False
+worst part,2.35,104,146,0.08,0.07,1.1,False
+various,2.35,71,93,0.05,0.04,1.2,False
+auto shuffle,2.35,64,82,0.05,0.04,1.2,False
+explore premium,2.32,143,211,0.11,0.1,1.1,False
+songs properly,2.32,54,67,0.04,0.03,1.3,False
+going back,2.29,236,370,0.18,0.18,1.0,False
+basis,2.29,66,86,0.05,0.04,1.2,False
+demanding,2.28,69,91,0.05,0.04,1.2,False
+music experience,2.28,140,207,0.11,0.1,1.1,False
+knows,2.27,147,219,0.11,0.11,1.0,False
+shuffle option,2.26,144,214,0.11,0.1,1.1,False
+suggest,2.24,376,616,0.29,0.3,1.0,False
+app no,2.23,156,235,0.12,0.11,1.1,False
+write,2.23,128,188,0.1,0.09,1.1,False
+moving,2.21,328,533,0.25,0.26,1.0,False
+thing ever,2.21,62,81,0.05,0.04,1.2,False
+decrease,2.2,72,97,0.05,0.05,1.0,False
+we'll,2.2,82,113,0.06,0.05,1.2,False
+song anymore,2.19,75,102,0.06,0.05,1.2,False
+simple,2.18,374,615,0.29,0.29,1.0,False
+ha,2.18,73,99,0.06,0.05,1.2,False
+useful,2.17,285,459,0.22,0.22,1.0,False
+put songs,2.15,57,74,0.04,0.04,1.0,False
+cannot use,2.14,67,90,0.05,0.04,1.2,False
+better apps,2.14,72,98,0.05,0.05,1.0,False
+owners,2.14,55,71,0.04,0.03,1.3,False
+felt,2.13,80,111,0.06,0.05,1.2,False
+playing app,2.13,51,65,0.04,0.03,1.3,False
+functionality,2.13,256,410,0.2,0.2,1.0,False
+not going,2.13,199,311,0.15,0.15,1.0,False
+exclusive,2.13,51,65,0.04,0.03,1.3,False
+stupid app,2.1,244,390,0.19,0.19,1.0,False
+hu,2.1,54,70,0.04,0.03,1.3,False
+without primium,2.09,52,67,0.04,0.03,1.3,False
+free service,2.09,74,102,0.06,0.05,1.2,False
+every update,2.09,342,562,0.26,0.27,1.0,False
+worthy,2.08,50,64,0.04,0.03,1.3,False
+era,2.08,50,64,0.04,0.03,1.3,False
+hear songs,2.07,118,175,0.09,0.08,1.1,False
+c'mon,2.05,51,66,0.04,0.03,1.3,False
+revenue,2.05,145,221,0.11,0.11,1.0,False
+negative stars,2.04,61,82,0.05,0.04,1.2,False
+lmao,2.04,87,124,0.07,0.06,1.2,False
+choice,2.04,1375,2435,1.05,1.17,0.9,False
+form,2.04,117,174,0.09,0.08,1.1,False
+can give,2.03,82,116,0.06,0.06,1.0,False
+na,2.03,130,196,0.1,0.09,1.1,False
+no option,2.02,337,556,0.26,0.27,1.0,False
+shuffle button,2.01,128,193,0.1,0.09,1.1,False
+money not,2.01,57,76,0.04,0.04,1.0,False
+present,2.0,81,115,0.06,0.06,1.0,False
+trashy,1.99,53,70,0.04,0.03,1.3,False
+spoil,1.99,53,70,0.04,0.03,1.3,False
+aa,1.99,53,70,0.04,0.03,1.3,False
+icon,1.99,117,175,0.09,0.08,1.1,False
+irritated,1.99,153,236,0.12,0.11,1.1,False
+disabling,1.98,79,112,0.06,0.05,1.2,False
+song playing,1.97,97,142,0.07,0.07,1.0,False
+premium no,1.97,125,189,0.1,0.09,1.1,False
+app free,1.97,61,83,0.05,0.04,1.2,False
+forth,1.97,56,75,0.04,0.04,1.0,False
+literal,1.97,77,109,0.06,0.05,1.2,False
+bloody,1.96,80,114,0.06,0.05,1.2,False
+freedom,1.96,292,479,0.22,0.23,1.0,False
+able,1.95,2163,3894,1.65,1.87,0.9,False
+sad,1.94,397,666,0.3,0.32,0.9,False
+many years,1.94,158,246,0.12,0.12,1.0,False
+greatest,1.93,50,66,0.04,0.03,1.3,False
+without buying,1.92,91,133,0.07,0.06,1.2,False
+not spotify,1.92,63,87,0.05,0.04,1.2,False
+lo,1.91,77,110,0.06,0.05,1.2,False
+series,1.9,69,97,0.05,0.05,1.0,False
+wish,1.9,981,1725,0.75,0.83,0.9,False
+bruh,1.89,272,446,0.21,0.21,1.0,False
+good luck,1.88,93,137,0.07,0.07,1.0,False
+zero stars,1.87,172,272,0.13,0.13,1.0,False
+looks,1.85,193,309,0.15,0.15,1.0,False
+bad service,1.84,72,103,0.05,0.05,1.0,False
+kind,1.82,477,815,0.36,0.39,0.9,False
+ew,1.82,54,74,0.04,0.04,1.0,False
+music playing,1.82,106,160,0.08,0.08,1.0,False
+lol,1.81,335,561,0.26,0.27,1.0,False
+spotify anymore,1.8,92,137,0.07,0.07,1.0,False
+literally every,1.8,71,102,0.05,0.05,1.0,False
+music peacefully,1.8,68,97,0.05,0.05,1.0,False
+ever use,1.79,63,89,0.05,0.04,1.2,False
+listening song,1.79,77,112,0.06,0.05,1.2,False
+level,1.78,155,245,0.12,0.12,1.0,False
+die,1.77,64,91,0.05,0.04,1.2,False
+worst apps,1.76,76,111,0.06,0.05,1.2,False
+opposite,1.76,70,101,0.05,0.05,1.0,False
+west,1.76,51,70,0.04,0.03,1.3,False
+thought,1.74,548,947,0.42,0.45,0.9,False
+take away,1.73,96,145,0.07,0.07,1.0,False
+name,1.73,339,571,0.26,0.27,1.0,False
+opt,1.73,96,145,0.07,0.07,1.0,False
+app use,1.72,66,95,0.05,0.05,1.0,False
+app never,1.72,78,115,0.06,0.06,1.0,False
+stopped using,1.7,67,97,0.05,0.05,1.0,False
+people can't,1.7,53,74,0.04,0.04,1.0,False
+nahi,1.7,98,149,0.07,0.07,1.0,False
+dumbest,1.69,51,71,0.04,0.03,1.3,False
+premium app,1.68,80,119,0.06,0.06,1.0,False
+older,1.68,157,251,0.12,0.12,1.0,False
+streaming,1.68,1100,1959,0.84,0.94,0.9,False
+never seen,1.67,97,148,0.07,0.07,1.0,False
+app not,1.67,357,606,0.27,0.29,0.9,False
+public,1.66,81,121,0.06,0.06,1.0,False
+rather,1.64,767,1351,0.59,0.65,0.9,False
+spotify don't,1.63,80,120,0.06,0.06,1.0,False
+shown,1.63,147,235,0.11,0.11,1.0,False
+irritating app,1.63,86,130,0.07,0.06,1.2,False
+please make,1.63,207,340,0.16,0.16,1.0,False
+don't show,1.62,87,132,0.07,0.06,1.2,False
+cannot change,1.62,62,90,0.05,0.04,1.2,False
+planning,1.61,81,122,0.06,0.06,1.0,False
+making us,1.6,63,92,0.05,0.04,1.2,False
+can't believe,1.6,105,163,0.08,0.08,1.0,False
+gana,1.6,69,102,0.05,0.05,1.0,False
+special,1.59,82,124,0.06,0.06,1.0,False
+don't use,1.59,388,665,0.3,0.32,0.9,False
+fired,1.58,64,94,0.05,0.05,1.0,False
+can't select,1.56,178,291,0.14,0.14,1.0,False
+kidding,1.56,101,157,0.08,0.08,1.0,False
+premium don't,1.55,78,118,0.06,0.06,1.0,False
+please try,1.54,66,98,0.05,0.05,1.0,False
+people can,1.54,57,83,0.04,0.04,1.0,False
+mark,1.53,89,137,0.07,0.07,1.0,False
+people's,1.53,89,137,0.07,0.07,1.0,False
+desired song,1.52,52,75,0.04,0.04,1.0,False
+guess,1.5,490,854,0.37,0.41,0.9,False
+streaming apps,1.5,68,102,0.05,0.05,1.0,False
+legit,1.49,62,92,0.05,0.04,1.2,False
+anymore,1.49,2075,3779,1.58,1.81,0.9,False
+totally waste,1.47,51,74,0.04,0.04,1.0,False
+skipping,1.47,688,1217,0.53,0.58,0.9,False
+fan,1.46,132,213,0.1,0.1,1.0,False
+exist,1.44,193,321,0.15,0.15,1.0,False
+can't take,1.43,53,78,0.04,0.04,1.0,False
+friendly,1.43,274,466,0.21,0.22,1.0,False
+can buy,1.43,56,83,0.04,0.04,1.0,False
+allow,1.43,880,1572,0.67,0.75,0.9,False
+wants,1.42,667,1181,0.51,0.57,0.9,False
+total,1.41,249,422,0.19,0.2,1.0,False
+unhappy,1.4,54,80,0.04,0.04,1.0,False
+don't fix,1.4,51,75,0.04,0.04,1.0,False
+front,1.39,74,114,0.06,0.05,1.2,False
+allowing,1.38,299,513,0.23,0.25,0.9,False
+upon,1.38,128,208,0.1,0.1,1.0,False
+definitely,1.37,390,678,0.3,0.33,0.9,False
+capitalism,1.36,56,84,0.04,0.04,1.0,False
+playback,1.35,391,681,0.3,0.33,0.9,False
+upto,1.34,54,81,0.04,0.04,1.0,False
+started using,1.33,97,155,0.07,0.07,1.0,False
+make,1.31,4083,7551,3.12,3.62,0.9,False
+can change,1.31,62,95,0.05,0.05,1.0,False
+song like,1.3,176,295,0.13,0.14,0.9,False
+knew,1.3,56,85,0.04,0.04,1.0,False
+not allowed,1.3,95,152,0.07,0.07,1.0,False
+respect,1.29,108,175,0.08,0.08,1.0,False
+anyways,1.29,100,161,0.08,0.08,1.0,False
+user friendly,1.29,210,356,0.16,0.17,0.9,False
+music,1.28,20722,38885,15.83,18.65,0.8,False
+way better,1.28,232,396,0.18,0.19,0.9,False
+included,1.27,126,207,0.1,0.1,1.0,False
+duration,1.27,54,82,0.04,0.04,1.0,False
+since,1.27,1926,3525,1.47,1.69,0.9,False
+without premium,1.27,2103,3855,1.61,1.85,0.9,False
+word,1.27,122,200,0.09,0.1,0.9,False
+seems like,1.26,205,348,0.16,0.17,0.9,False
+cant listen,1.26,182,307,0.14,0.15,0.9,False
+user experience,1.25,343,598,0.26,0.29,0.9,False
+annoying app,1.24,77,122,0.06,0.06,1.0,False
+trash app,1.24,243,417,0.19,0.2,1.0,False
+internet connection,1.23,287,497,0.22,0.24,0.9,False
+suffer,1.22,60,93,0.05,0.04,1.2,False
+ideas,1.22,50,76,0.04,0.04,1.0,False
+skip music,1.22,71,112,0.05,0.05,1.0,False
+beg,1.22,123,203,0.09,0.1,0.9,False
+can't make,1.21,75,119,0.06,0.06,1.0,False
+bringing,1.2,51,78,0.04,0.04,1.0,False
+mod apk,1.2,76,121,0.06,0.06,1.0,False
+solve,1.19,227,390,0.17,0.19,0.9,False
+not buy,1.18,52,80,0.04,0.04,1.0,False
+explore,1.16,216,371,0.16,0.18,0.9,False
+frustrated,1.16,302,527,0.23,0.25,0.9,False
+always asking,1.15,113,187,0.09,0.09,1.0,False
+not fixed,1.15,57,89,0.04,0.04,1.0,False
+initially,1.14,80,129,0.06,0.06,1.0,False
+expecting,1.14,61,96,0.05,0.05,1.0,False
+never ever,1.14,65,103,0.05,0.05,1.0,False
+every music,1.13,69,110,0.05,0.05,1.0,False
+many things,1.13,77,124,0.06,0.06,1.0,False
+premiums,1.12,111,184,0.08,0.09,0.9,False
+absolutely hate,1.12,78,126,0.06,0.06,1.0,False
+download spotify,1.12,82,133,0.06,0.06,1.0,False
+unlock,1.1,71,114,0.05,0.05,1.0,False
+visible,1.1,56,88,0.04,0.04,1.0,False
+miss,1.1,253,440,0.19,0.21,0.9,False
+premium member,1.09,191,328,0.15,0.16,0.9,False
+wasted,1.07,112,187,0.09,0.09,1.0,False
+devs,1.07,149,253,0.11,0.12,0.9,False
+silly,1.06,51,80,0.04,0.04,1.0,False
+song spotify,1.06,99,164,0.08,0.08,1.0,False
+platforms,1.06,256,447,0.2,0.21,1.0,False
+app can,1.05,87,143,0.07,0.07,1.0,False
+afford,1.05,549,985,0.42,0.47,0.9,False
+majority,1.05,67,108,0.05,0.05,1.0,False
+plans,1.04,238,415,0.18,0.2,0.9,False
+us listen,1.04,80,131,0.06,0.06,1.0,False
+please solve,1.03,64,103,0.05,0.05,1.0,False
+non,1.03,1019,1857,0.78,0.89,0.9,False
+bearable,1.02,53,84,0.04,0.04,1.0,False
+truly,1.01,205,356,0.16,0.17,0.9,False
+enjoy music,1.01,138,235,0.11,0.11,1.0,False
+long time,1.0,431,770,0.33,0.37,0.9,False
+money like,1.0,58,93,0.04,0.04,1.0,False
+locking,0.99,71,116,0.05,0.06,0.8,False
+better,0.98,4401,8198,3.36,3.93,0.9,False
+musical,0.98,76,125,0.06,0.06,1.0,False
+not make,0.97,64,104,0.05,0.05,1.0,False
+pay money,0.97,212,370,0.16,0.18,0.9,False
+charges,0.97,99,166,0.08,0.08,1.0,False
+listening ads,0.96,61,99,0.05,0.05,1.0,False
+apps like,0.96,78,129,0.06,0.06,1.0,False
+can make,0.96,78,129,0.06,0.06,1.0,False
+worthless,0.95,156,269,0.12,0.13,0.9,False
+many songs,0.95,296,524,0.23,0.25,0.9,False
+tolerate,0.93,59,96,0.05,0.05,1.0,False
+har,0.93,85,142,0.06,0.07,0.9,False
+day,0.93,2484,4604,1.9,2.21,0.9,False
+unavailable,0.93,123,210,0.09,0.1,0.9,False
+gud,0.93,51,82,0.04,0.04,1.0,False
+listen ads,0.91,87,146,0.07,0.07,1.0,False
+players,0.91,52,84,0.04,0.04,1.0,False
+don't take,0.91,56,91,0.04,0.04,1.0,False
+terrible experience,0.9,74,123,0.06,0.06,1.0,False
+no money,0.89,53,86,0.04,0.04,1.0,False
+afford premium,0.88,194,340,0.15,0.16,0.9,False
+not allow,0.87,136,235,0.1,0.11,0.9,False
+premium feature,0.87,391,702,0.3,0.34,0.9,False
+job,0.85,222,392,0.17,0.19,0.9,False
+order without,0.84,61,101,0.05,0.05,1.0,False
+baad,0.82,81,137,0.06,0.07,0.9,False
+provides,0.82,67,112,0.05,0.05,1.0,False
+not user,0.8,73,123,0.06,0.06,1.0,False
+loaded,0.8,64,107,0.05,0.05,1.0,False
+app completely,0.79,65,109,0.05,0.05,1.0,False
+wonderful,0.78,100,172,0.08,0.08,1.0,False
+low,0.78,386,697,0.29,0.33,0.9,False
+literally can't,0.78,75,127,0.06,0.06,1.0,False
+restriction,0.78,121,210,0.09,0.1,0.9,False
+not download,0.77,190,336,0.15,0.16,0.9,False
+post,0.77,91,156,0.07,0.07,1.0,False
+no skip,0.77,57,95,0.04,0.05,0.8,False
+read,0.76,273,489,0.21,0.23,0.9,False
+queues,0.75,50,83,0.04,0.04,1.0,False
+consumers,0.74,55,92,0.04,0.04,1.0,False
+music play,0.73,51,85,0.04,0.04,1.0,False
+sadly,0.72,91,157,0.07,0.08,0.9,False
+package,0.72,112,195,0.09,0.09,1.0,False
+not listen,0.72,113,197,0.09,0.09,1.0,False
+app's,0.71,119,208,0.09,0.1,0.9,False
+little bit,0.71,62,105,0.05,0.05,1.0,False
+human,0.7,132,232,0.1,0.11,0.9,False
+experienced,0.69,94,163,0.07,0.08,0.9,False
+want people,0.68,64,109,0.05,0.05,1.0,False
+accessible,0.67,86,149,0.07,0.07,1.0,False
+keeping,0.67,137,242,0.1,0.12,0.8,False
+getting premium,0.66,138,244,0.11,0.12,0.9,False
+serious,0.64,154,274,0.12,0.13,0.9,False
+us play,0.63,69,119,0.05,0.06,0.8,False
+always ask,0.63,85,148,0.06,0.07,0.9,False
+alternative,0.63,305,553,0.23,0.27,0.9,False
+rate,0.62,606,1114,0.46,0.53,0.9,False
+without subscription,0.62,175,313,0.13,0.15,0.9,False
+return,0.61,140,249,0.11,0.12,0.9,False
+don't make,0.61,82,143,0.06,0.07,0.9,False
+beginning,0.6,295,536,0.23,0.26,0.9,False
+spotify sucks,0.58,108,191,0.08,0.09,0.9,False
+sun,0.57,54,93,0.04,0.04,1.0,False
+log,0.56,698,1290,0.53,0.62,0.9,False
+not loading,0.55,83,146,0.06,0.07,0.9,False
+luck,0.52,130,233,0.1,0.11,0.9,False
+tf,0.5,207,376,0.16,0.18,0.9,False
+spotify can't,0.49,67,118,0.05,0.06,0.8,False
+better app,0.49,103,184,0.08,0.09,0.9,False
+please give,0.49,91,162,0.07,0.08,0.9,False
+missing,0.48,227,414,0.17,0.2,0.8,False
+like listening,0.48,92,164,0.07,0.08,0.9,False
+soooo,0.48,68,120,0.05,0.06,0.8,False
+existing,0.48,62,109,0.05,0.05,1.0,False
+please spotify,0.47,100,179,0.08,0.09,0.9,False
+resume,0.46,64,113,0.05,0.05,1.0,False
+premium every,0.46,76,135,0.06,0.06,1.0,False
+changing,0.44,560,1038,0.43,0.5,0.9,False
+millions,0.42,81,145,0.06,0.07,0.9,False
+many problems,0.41,57,101,0.04,0.05,0.8,False
+app unusable,0.4,58,103,0.04,0.05,0.8,False
+downgraded,0.4,58,103,0.04,0.05,0.8,False
+bare,0.4,117,212,0.09,0.1,0.9,False
+replace,0.37,55,98,0.04,0.05,0.8,False
+quit,0.34,142,260,0.11,0.12,0.9,False
+not install,0.34,72,130,0.05,0.06,0.8,False
+buying,0.33,437,813,0.33,0.39,0.8,False
+tube,0.33,66,119,0.05,0.06,0.8,False
+others,0.32,352,654,0.27,0.31,0.9,False
+no choice,0.32,61,110,0.05,0.05,1.0,False
+irritate,0.31,90,164,0.07,0.08,0.9,False
+showing,0.31,1000,1874,0.76,0.9,0.8,False
+perfect,0.3,276,512,0.21,0.25,0.8,False
+core,0.29,51,92,0.04,0.04,1.0,False
+good idea,0.29,57,103,0.04,0.05,0.8,False
+streaming music,0.28,66,120,0.05,0.06,0.8,False
+no good,0.27,74,135,0.06,0.06,1.0,False
+purchasing,0.27,104,191,0.08,0.09,0.9,False
+songs please,0.26,68,124,0.05,0.06,0.8,False
+better music,0.26,83,152,0.06,0.07,0.9,False
+spotify please,0.26,222,412,0.17,0.2,0.8,False
+trust,0.26,105,193,0.08,0.09,0.9,False
+full song,0.23,72,132,0.05,0.06,0.8,False
+early,0.22,52,95,0.04,0.05,0.8,False
+buying premium,0.21,222,414,0.17,0.2,0.8,False
+third,0.2,182,339,0.14,0.16,0.9,False
+fun,0.2,216,403,0.16,0.19,0.8,False
+free plan,0.19,210,392,0.16,0.19,0.8,False
+person,0.19,295,552,0.23,0.26,0.9,False
+like spotify,0.19,374,701,0.29,0.34,0.9,False
+agree,0.18,64,118,0.05,0.06,0.8,False
+shuffled,0.17,180,336,0.14,0.16,0.9,False
+don't like,0.16,1220,2301,0.93,1.1,0.8,False
+major,0.16,132,246,0.1,0.12,0.8,False
+newest,0.14,137,256,0.1,0.12,0.8,False
+students,0.12,107,200,0.08,0.1,0.8,False
+omg,0.12,74,138,0.06,0.07,0.9,False
+can hear,0.12,82,153,0.06,0.07,0.9,False
+forgot,0.11,84,157,0.06,0.08,0.8,False
+no freedom,0.09,53,99,0.04,0.05,0.8,False
+soo many,0.07,65,122,0.05,0.06,0.8,False
+apply,0.05,50,94,0.04,0.05,0.8,False
+nice app,0.05,271,512,0.21,0.25,0.8,False
+piece,0.04,97,183,0.07,0.09,0.8,False
+please please,0.04,51,96,0.04,0.05,0.8,False
+ways,0.04,181,342,0.14,0.16,0.9,False
+convenient,0.04,88,166,0.07,0.08,0.9,False
+playlist songs,0.03,62,117,0.05,0.06,0.8,False
+completely useless,0.03,81,153,0.06,0.07,0.9,False
+gave,0.03,423,801,0.32,0.38,0.8,False
+amazing app,0.03,120,227,0.09,0.11,0.8,False
+premium otherwise,0.02,55,104,0.04,0.05,0.8,False
+selling,0.01,56,106,0.04,0.05,0.8,False
+ya,0.01,86,163,0.07,0.08,0.9,False
+bare minimum,-0.01,100,190,0.08,0.09,0.9,False
+continues,-0.03,265,504,0.2,0.24,0.8,False
+log back,-0.04,66,126,0.05,0.06,0.8,False
+app needs,-0.04,77,147,0.06,0.07,0.9,False
+download,-0.04,2876,5461,2.2,2.62,0.8,False
+can enjoy,-0.05,67,128,0.05,0.06,0.8,False
+enjoyed,-0.06,121,231,0.09,0.11,0.8,False
+beautiful,-0.06,60,115,0.05,0.06,0.8,False
+services,-0.07,351,669,0.27,0.32,0.8,False
+monopoly,-0.08,64,123,0.05,0.06,0.8,False
+angry,-0.08,117,224,0.09,0.11,0.8,False
+means,-0.08,294,561,0.22,0.27,0.8,False
+feel,-0.09,654,1246,0.5,0.6,0.8,False
+spotify doesn't,-0.1,155,297,0.12,0.14,0.9,False
+big,-0.12,447,854,0.34,0.41,0.8,False
+correct,-0.12,184,353,0.14,0.17,0.8,False
+song not,-0.13,187,359,0.14,0.17,0.8,False
+interest,-0.13,121,233,0.09,0.11,0.8,False
+blocking,-0.16,58,113,0.04,0.05,0.8,False
+time spotify,-0.17,59,115,0.05,0.06,0.8,False
+right,-0.17,1213,2315,0.93,1.11,0.8,False
+ngl,-0.18,61,119,0.05,0.06,0.8,False
+greedy app,-0.19,150,290,0.11,0.14,0.8,False
+fully,-0.19,232,447,0.18,0.21,0.9,False
+no song,-0.19,64,125,0.05,0.06,0.8,False
+mood,-0.2,372,715,0.28,0.34,0.8,False
+user interface,-0.2,79,154,0.06,0.07,0.9,False
+single,-0.2,1291,2466,0.99,1.18,0.8,False
+steps,-0.21,56,110,0.04,0.05,0.8,False
+fair,-0.21,227,438,0.17,0.21,0.8,False
+preferred,-0.21,56,110,0.04,0.05,0.8,False
+absolutely horrible,-0.22,59,116,0.05,0.06,0.8,False
+owner,-0.24,93,182,0.07,0.09,0.8,False
+fed,-0.24,131,255,0.1,0.12,0.8,False
+app every,-0.25,109,213,0.08,0.1,0.8,False
+saw,-0.25,109,213,0.08,0.1,0.8,False
+doubt,-0.27,56,111,0.04,0.05,0.8,False
+experiences,-0.27,56,111,0.04,0.05,0.8,False
+weren't,-0.29,93,183,0.07,0.09,0.8,False
+badly,-0.3,83,164,0.06,0.08,0.8,False
+alternatives,-0.31,171,334,0.13,0.16,0.8,False
+people like,-0.31,53,106,0.04,0.05,0.8,False
+leave,-0.32,362,701,0.28,0.34,0.8,False
+not premium,-0.32,72,143,0.05,0.07,0.7,False
+don't wanna,-0.33,123,242,0.09,0.12,0.8,False
+like not,-0.33,60,120,0.05,0.06,0.8,False
+nightmare,-0.33,93,184,0.07,0.09,0.8,False
+pure,-0.34,97,192,0.07,0.09,0.8,False
+rather use,-0.36,71,142,0.05,0.07,0.7,False
+believe,-0.36,222,434,0.17,0.21,0.8,False
+needed,-0.37,225,440,0.17,0.21,0.8,False
+act,-0.38,59,119,0.05,0.06,0.8,False
+last month,-0.38,55,111,0.04,0.05,0.8,False
+not giving,-0.4,85,170,0.06,0.08,0.8,False
+minimum,-0.4,169,333,0.13,0.16,0.8,False
+whole,-0.4,975,1879,0.74,0.9,0.8,False
+wonder,-0.4,106,211,0.08,0.1,0.8,False
+subscribe,-0.41,430,836,0.33,0.4,0.8,False
+killing,-0.41,71,143,0.05,0.07,0.7,False
+they'll,-0.41,110,219,0.08,0.11,0.7,False
+writing,-0.42,74,149,0.06,0.07,0.9,False
+huge,-0.42,193,380,0.15,0.18,0.8,False
+call,-0.42,130,258,0.1,0.12,0.8,False
+change music,-0.42,51,104,0.04,0.05,0.8,False
+decide,-0.43,166,328,0.13,0.16,0.8,False
+known,-0.43,101,202,0.08,0.1,0.8,False
+logged,-0.44,260,510,0.2,0.24,0.8,False
+limited songs,-0.45,64,130,0.05,0.06,0.8,False
+songs spotify,-0.46,70,142,0.05,0.07,0.7,False
+called,-0.46,164,325,0.13,0.16,0.8,False
+fantastic,-0.47,76,154,0.06,0.07,0.9,False
+not coming,-0.48,53,109,0.04,0.05,0.8,False
+dumb,-0.48,283,556,0.22,0.27,0.8,False
+won't allow,-0.49,59,121,0.05,0.06,0.8,False
+don't allow,-0.5,64,131,0.05,0.06,0.8,False
+lots,-0.51,496,968,0.38,0.46,0.8,False
+free app,-0.53,134,269,0.1,0.13,0.8,False
+brand,-0.54,54,112,0.04,0.05,0.8,False
+spotify not,-0.54,93,189,0.07,0.09,0.8,False
+app full,-0.54,57,118,0.04,0.06,0.7,False
+lame,-0.55,66,136,0.05,0.07,0.7,False
+hi,-0.57,246,488,0.19,0.23,0.8,False
+model,-0.57,78,160,0.06,0.08,0.8,False
+can't buy,-0.59,56,117,0.04,0.06,0.7,False
+irritating ads,-0.59,53,111,0.04,0.05,0.8,False
+incorrect,-0.6,68,141,0.05,0.07,0.7,False
+password,-0.6,263,522,0.2,0.25,0.8,False
+can't afford,-0.6,245,487,0.19,0.23,0.8,False
+cannot choose,-0.6,62,129,0.05,0.06,0.8,False
+situation,-0.6,63,131,0.05,0.06,0.8,False
+comments,-0.6,68,141,0.05,0.07,0.7,False
+shuffle,-0.63,4584,8796,3.5,4.22,0.8,False
+acting,-0.65,67,140,0.05,0.07,0.7,False
+freaking,-0.65,187,376,0.14,0.18,0.8,False
+spotify lite,-0.65,54,114,0.04,0.05,0.8,False
+regarding,-0.65,57,120,0.04,0.06,0.7,False
+change songs,-0.66,152,308,0.12,0.15,0.8,False
+reading,-0.69,116,238,0.09,0.11,0.8,False
+spotify music,-0.7,52,111,0.04,0.05,0.8,False
+yo,-0.7,78,163,0.06,0.08,0.8,False
+reduced,-0.7,59,125,0.05,0.06,0.8,False
+awesome,-0.71,232,466,0.18,0.22,0.8,False
+favorite song,-0.74,161,328,0.12,0.16,0.8,False
+use premium,-0.74,124,255,0.09,0.12,0.8,False
+earth,-0.75,69,146,0.05,0.07,0.7,False
+messing,-0.75,59,126,0.05,0.06,0.8,False
+collection,-0.76,99,206,0.08,0.1,0.8,False
+use app,-0.76,51,110,0.04,0.05,0.8,False
+par,-0.76,51,110,0.04,0.05,0.8,False
+greed,-0.77,392,780,0.3,0.37,0.8,False
+tbh,-0.78,169,345,0.13,0.17,0.8,False
+friend,-0.79,83,175,0.06,0.08,0.8,False
+switched,-0.8,282,567,0.22,0.27,0.8,False
+song's,-0.8,99,207,0.08,0.1,0.8,False
+self,-0.8,103,215,0.08,0.1,0.8,False
+middle,-0.82,437,870,0.33,0.42,0.8,False
+cant,-0.82,2013,3906,1.54,1.87,0.8,False
+charge,-0.82,326,654,0.25,0.31,0.8,False
+hear music,-0.84,80,170,0.06,0.08,0.8,False
+sometime,-0.84,112,234,0.09,0.11,0.8,False
+don't let,-0.84,81,172,0.06,0.08,0.8,False
+explain,-0.84,89,188,0.07,0.09,0.8,False
+ap,-0.84,67,144,0.05,0.07,0.7,False
+pls fix,-0.85,137,284,0.1,0.14,0.7,False
+app always,-0.85,135,280,0.1,0.13,0.8,False
+hey spotify,-0.85,58,126,0.04,0.06,0.7,False
+horrible app,-0.86,155,320,0.12,0.15,0.8,False
+advice,-0.86,53,116,0.04,0.06,0.7,False
+resolve,-0.88,103,217,0.08,0.1,0.8,False
+never use,-0.88,98,207,0.07,0.1,0.7,False
+terms,-0.88,81,173,0.06,0.08,0.8,False
+permanently,-0.88,104,219,0.08,0.11,0.7,False
+please,-0.88,4800,9250,3.67,4.44,0.8,False
+acc,-0.89,71,153,0.05,0.07,0.7,False
+hr,-0.89,69,149,0.05,0.07,0.7,False
+not like,-0.89,226,461,0.17,0.22,0.8,False
+dropped,-0.89,65,141,0.05,0.07,0.7,False
+no problem,-0.89,71,153,0.05,0.07,0.7,False
+ugly,-0.9,59,129,0.05,0.06,0.8,False
+boring,-0.9,200,410,0.15,0.2,0.7,False
+mad,-0.91,178,367,0.14,0.18,0.8,False
+ads worst,-0.92,53,117,0.04,0.06,0.7,False
+avail,-0.92,50,111,0.04,0.05,0.8,False
+suck,-0.92,254,517,0.19,0.25,0.8,False
+group,-0.92,51,113,0.04,0.05,0.8,False
+cut,-0.93,200,411,0.15,0.2,0.7,False
+went wrong,-0.93,209,429,0.16,0.21,0.8,False
+session,-0.96,57,126,0.04,0.06,0.7,False
+doesn't show,-0.96,140,293,0.11,0.14,0.8,False
+went,-0.97,617,1228,0.47,0.59,0.8,False
+attempt,-0.97,52,116,0.04,0.06,0.7,False
+youtube premium,-0.99,150,314,0.11,0.15,0.7,False
+shut,-0.99,147,308,0.11,0.15,0.7,False
+far,-0.99,586,1169,0.45,0.56,0.8,False
+meaning,-0.99,66,145,0.05,0.07,0.7,False
+songs anymore,-0.99,112,238,0.09,0.11,0.8,False
+head,-1.01,58,129,0.04,0.06,0.7,False
+whats,-1.02,134,283,0.1,0.14,0.7,False
+sense,-1.02,290,592,0.22,0.28,0.8,False
+case,-1.02,121,257,0.09,0.12,0.8,False
+reply,-1.02,134,283,0.1,0.14,0.7,False
+cutting,-1.03,99,213,0.08,0.1,0.8,False
+give us,-1.03,221,456,0.17,0.22,0.8,False
+would've,-1.04,88,191,0.07,0.09,0.8,False
+hoping,-1.04,65,144,0.05,0.07,0.7,False
+good app,-1.05,1303,2562,1.0,1.23,0.8,False
+launch,-1.06,57,128,0.04,0.06,0.7,False
+member,-1.07,257,529,0.2,0.25,0.8,False
+funny,-1.07,55,124,0.04,0.06,0.7,False
+af,-1.08,89,194,0.07,0.09,0.8,False
+ek,-1.08,95,206,0.07,0.1,0.7,False
+months ago,-1.09,86,188,0.07,0.09,0.8,False
+they've,-1.11,219,455,0.17,0.22,0.8,False
+showed,-1.11,75,166,0.06,0.08,0.8,False
+certain,-1.13,584,1173,0.45,0.56,0.8,False
+fire,-1.13,65,146,0.05,0.07,0.7,False
+demand,-1.14,64,144,0.05,0.07,0.7,False
+proper,-1.16,95,208,0.07,0.1,0.7,False
+next song,-1.16,621,1247,0.47,0.6,0.8,False
+forget,-1.17,118,255,0.09,0.12,0.8,False
+nobody,-1.17,116,251,0.09,0.12,0.8,False
+quick,-1.18,84,186,0.06,0.09,0.7,False
+unnecessary,-1.18,264,547,0.2,0.26,0.8,False
+not use,-1.19,147,314,0.11,0.15,0.7,False
+ready,-1.19,103,225,0.08,0.11,0.7,False
+apk,-1.21,185,391,0.14,0.19,0.7,False
+review,-1.22,765,1532,0.58,0.73,0.8,False
+everywhere,-1.22,158,337,0.12,0.16,0.8,False
+near,-1.23,78,175,0.06,0.08,0.8,False
+listen without,-1.24,51,119,0.04,0.06,0.7,False
+horrendous,-1.25,87,194,0.07,0.09,0.8,False
+absolute trash,-1.25,60,138,0.05,0.07,0.7,False
+feel like,-1.25,258,538,0.2,0.26,0.8,False
+good songs,-1.26,57,132,0.04,0.06,0.7,False
+accept,-1.26,68,155,0.05,0.07,0.7,False
+music like,-1.27,81,182,0.06,0.09,0.7,False
+directly,-1.28,113,248,0.09,0.12,0.8,False
+fraud,-1.29,50,118,0.04,0.06,0.7,False
+tooo,-1.31,124,271,0.09,0.13,0.7,False
+st,-1.31,79,179,0.06,0.09,0.7,False
+inconvenient,-1.33,87,196,0.07,0.09,0.8,False
+gotta,-1.35,223,472,0.17,0.23,0.7,False
+something went,-1.35,196,418,0.15,0.2,0.7,False
+handle,-1.35,50,119,0.04,0.06,0.7,False
+absolutely terrible,-1.35,58,136,0.04,0.07,0.6,False
+songs no,-1.35,70,161,0.05,0.08,0.6,False
+annoying ads,-1.36,136,297,0.1,0.14,0.7,False
+consumer,-1.37,54,128,0.04,0.06,0.7,False
+not enough,-1.39,95,214,0.07,0.1,0.7,False
+can't enjoy,-1.4,80,183,0.06,0.09,0.7,False
+commercial,-1.41,154,335,0.12,0.16,0.8,False
+progress,-1.41,56,133,0.04,0.06,0.7,False
+controls,-1.41,124,274,0.09,0.13,0.7,False
+logging,-1.42,170,368,0.13,0.18,0.7,False
+complete,-1.43,217,463,0.17,0.22,0.8,False
+not cool,-1.43,52,125,0.04,0.06,0.7,False
+resolved,-1.45,67,157,0.05,0.08,0.6,False
+almost every,-1.46,167,363,0.13,0.17,0.8,False
+always says,-1.46,65,153,0.05,0.07,0.7,False
+say,-1.46,1362,2712,1.04,1.3,0.8,False
+confusing,-1.47,82,189,0.06,0.09,0.7,False
+repeated,-1.47,84,193,0.06,0.09,0.7,False
+premium account,-1.49,286,604,0.22,0.29,0.8,False
+spotify can,-1.51,64,152,0.05,0.07,0.7,False
+don't need,-1.57,173,379,0.13,0.18,0.7,False
+anyone,-1.57,406,847,0.31,0.41,0.8,False
+spotify isn't,-1.59,58,141,0.04,0.07,0.6,False
+ain't,-1.6,170,374,0.13,0.18,0.7,False
+allowed,-1.6,257,550,0.2,0.26,0.8,False
+playing songs,-1.61,328,693,0.25,0.33,0.8,False
+worse every,-1.61,55,135,0.04,0.06,0.7,False
+ever since,-1.61,167,368,0.13,0.18,0.7,False
+wanna hear,-1.61,55,135,0.04,0.06,0.7,False
+reasons,-1.61,111,253,0.08,0.12,0.7,False
+scroll,-1.61,226,488,0.17,0.23,0.7,False
+opinion,-1.62,153,340,0.12,0.16,0.8,False
+force stop,-1.62,54,133,0.04,0.06,0.7,False
+star review,-1.62,86,201,0.07,0.1,0.7,False
+force,-1.64,931,1886,0.71,0.9,0.8,False
+songs playing,-1.65,50,125,0.04,0.06,0.7,False
+mod,-1.65,179,394,0.14,0.19,0.7,False
+find another,-1.66,62,151,0.05,0.07,0.7,False
+spotify fix,-1.66,55,136,0.04,0.07,0.6,False
+what's,-1.68,984,1993,0.75,0.96,0.8,False
+consider,-1.68,177,391,0.14,0.19,0.7,False
+know what's,-1.68,58,143,0.04,0.07,0.6,False
+learn,-1.68,90,211,0.07,0.1,0.7,False
+improvement,-1.7,107,247,0.08,0.12,0.7,False
+great app,-1.7,594,1227,0.45,0.59,0.8,False
+spotify needs,-1.7,70,169,0.05,0.08,0.6,False
+spotify's,-1.72,219,478,0.17,0.23,0.7,False
+local files,-1.74,51,129,0.04,0.06,0.7,False
+replaced,-1.74,57,142,0.04,0.07,0.6,False
+every single,-1.74,563,1168,0.43,0.56,0.8,False
+thanks,-1.75,510,1063,0.39,0.51,0.8,False
+main,-1.75,280,603,0.21,0.29,0.7,False
+app sucks,-1.75,243,528,0.19,0.25,0.8,False
+useless without,-1.76,66,162,0.05,0.08,0.6,False
+app without,-1.76,185,410,0.14,0.2,0.7,False
+wasting,-1.76,89,211,0.07,0.1,0.7,False
+hopefully,-1.77,53,134,0.04,0.06,0.7,False
+stupid,-1.77,1150,2325,0.88,1.11,0.8,False
+buy spotify,-1.78,85,203,0.06,0.1,0.6,False
+randomly stops,-1.78,57,143,0.04,0.07,0.6,False
+improvements,-1.78,58,145,0.04,0.07,0.6,False
+without getting,-1.79,84,201,0.06,0.1,0.6,False
+songs don't,-1.79,101,237,0.08,0.11,0.7,False
+don't buy,-1.79,76,184,0.06,0.09,0.7,False
+premium user,-1.79,454,954,0.35,0.46,0.8,False
+what's going,-1.8,67,165,0.05,0.08,0.6,False
+lite,-1.81,79,191,0.06,0.09,0.7,False
+spotify without,-1.83,52,133,0.04,0.06,0.7,False
+free account,-1.83,84,202,0.06,0.1,0.6,False
+failed,-1.83,76,185,0.06,0.09,0.7,False
+include,-1.84,68,168,0.05,0.08,0.6,False
+complicated,-1.84,61,153,0.05,0.07,0.7,False
+apart,-1.84,56,142,0.04,0.07,0.6,False
+unfortunately,-1.84,169,380,0.13,0.18,0.7,False
+spotify account,-1.88,82,199,0.06,0.1,0.6,False
+makes no,-1.88,51,132,0.04,0.06,0.7,False
+unacceptable,-1.88,114,267,0.09,0.13,0.7,False
+touch,-1.89,102,242,0.08,0.12,0.7,False
+honest,-1.89,132,305,0.1,0.15,0.7,False
+almost,-1.9,1133,2303,0.87,1.1,0.8,False
+premium ads,-1.9,71,176,0.05,0.08,0.6,False
+paid,-1.91,1787,3583,1.36,1.72,0.8,False
+can play,-1.91,327,705,0.25,0.34,0.7,False
+regular,-1.91,148,339,0.11,0.16,0.7,False
+must,-1.92,358,768,0.27,0.37,0.7,False
+value,-1.92,113,266,0.09,0.13,0.7,False
+note,-1.95,65,164,0.05,0.08,0.6,False
+suggestion,-1.95,107,254,0.08,0.12,0.7,False
+including,-1.95,124,290,0.09,0.14,0.6,False
+starting,-1.96,373,800,0.28,0.38,0.7,False
+choose song,-1.98,91,221,0.07,0.11,0.6,False
+annoyed,-1.99,167,381,0.13,0.18,0.7,False
+costly,-1.99,50,132,0.04,0.06,0.7,False
+scrolling,-1.99,82,202,0.06,0.1,0.6,False
+can't turn,-1.99,121,285,0.09,0.14,0.6,False
+section,-2.0,148,342,0.11,0.16,0.7,False
+y'all,-2.01,351,758,0.27,0.36,0.8,False
+cause,-2.01,535,1128,0.41,0.54,0.8,False
+unfair,-2.01,145,336,0.11,0.16,0.7,False
+usage,-2.04,87,214,0.07,0.1,0.7,False
+quickly,-2.06,78,195,0.06,0.09,0.7,False
+created,-2.06,184,419,0.14,0.2,0.7,False
+songs play,-2.07,103,249,0.08,0.12,0.7,False
+mobile data,-2.09,85,211,0.06,0.1,0.6,False
+no music,-2.1,90,222,0.07,0.11,0.6,False
+you'll,-2.11,297,653,0.23,0.31,0.7,False
+not show,-2.12,51,137,0.04,0.07,0.6,False
+side,-2.13,120,287,0.09,0.14,0.6,False
+process,-2.13,80,201,0.06,0.1,0.6,False
+first time,-2.13,120,287,0.09,0.14,0.6,False
+won't load,-2.14,84,210,0.06,0.1,0.6,False
+likes,-2.15,150,351,0.11,0.17,0.6,False
+play without,-2.16,56,149,0.04,0.07,0.6,False
+anywhere,-2.16,99,243,0.08,0.12,0.7,False
+dont know,-2.18,72,185,0.05,0.09,0.6,False
+function,-2.18,341,746,0.26,0.36,0.7,False
+biggest,-2.19,129,308,0.1,0.15,0.7,False
+outrageous,-2.2,70,181,0.05,0.09,0.6,False
+contains,-2.2,65,170,0.05,0.08,0.6,False
+good experience,-2.21,103,253,0.08,0.12,0.7,False
+pay premium,-2.22,228,516,0.17,0.25,0.7,False
+date,-2.22,138,328,0.11,0.16,0.7,False
+keeps pausing,-2.22,50,137,0.04,0.07,0.6,False
+creating,-2.23,88,221,0.07,0.11,0.6,False
+paid version,-2.23,88,221,0.07,0.11,0.6,False
+timer,-2.25,60,160,0.05,0.08,0.6,False
+trouble,-2.26,100,248,0.08,0.12,0.7,False
+facebook,-2.26,55,149,0.04,0.07,0.6,False
+eventually,-2.27,62,165,0.05,0.08,0.6,False
+against,-2.27,81,207,0.06,0.1,0.6,False
+premium subscriber,-2.28,61,163,0.05,0.08,0.6,False
+turning,-2.29,276,618,0.21,0.3,0.7,False
+solution,-2.29,129,311,0.1,0.15,0.7,False
+game,-2.3,100,249,0.08,0.12,0.7,False
+can download,-2.3,77,199,0.06,0.1,0.6,False
+use,-2.3,6452,12677,4.93,6.08,0.8,False
+personally,-2.31,103,256,0.08,0.12,0.7,False
+peace,-2.32,162,382,0.12,0.18,0.7,False
+de,-2.32,91,230,0.07,0.11,0.6,False
+not give,-2.34,56,153,0.04,0.07,0.6,False
+connects,-2.35,59,160,0.05,0.08,0.6,False
+use spotify,-2.35,449,974,0.34,0.47,0.7,False
+days,-2.35,1134,2342,0.87,1.12,0.8,False
+load,-2.38,993,2065,0.76,0.99,0.8,False
+working properly,-2.38,117,288,0.09,0.14,0.6,False
+screw,-2.4,54,150,0.04,0.07,0.6,False
+google play,-2.4,62,168,0.05,0.08,0.6,False
+premium service,-2.4,90,230,0.07,0.11,0.6,False
+promote,-2.4,62,168,0.05,0.08,0.6,False
+benefits,-2.44,58,160,0.04,0.08,0.5,False
+continuous,-2.44,70,187,0.05,0.09,0.6,False
+torture,-2.44,58,160,0.04,0.08,0.5,False
+chooses,-2.45,50,142,0.04,0.07,0.6,False
+spend money,-2.45,74,196,0.06,0.09,0.7,False
+allows,-2.45,122,301,0.09,0.14,0.6,False
+rd,-2.45,109,273,0.08,0.13,0.6,False
+not getting,-2.46,97,247,0.07,0.12,0.6,False
+everyday,-2.46,154,370,0.12,0.18,0.7,False
+no sense,-2.47,56,156,0.04,0.07,0.6,False
+free user,-2.47,250,572,0.19,0.27,0.7,False
+musics,-2.47,125,308,0.1,0.15,0.7,False
+comment,-2.47,52,147,0.04,0.07,0.6,False
+blocked,-2.47,101,256,0.08,0.12,0.7,False
+liked song,-2.48,74,197,0.06,0.09,0.7,False
+music spotify,-2.48,55,154,0.04,0.07,0.6,False
+harder,-2.48,75,199,0.06,0.1,0.6,False
+free tier,-2.49,54,152,0.04,0.07,0.6,False
+skip songs,-2.49,634,1356,0.48,0.65,0.7,False
+somewhere,-2.49,58,161,0.04,0.08,0.5,False
+mess,-2.5,169,403,0.13,0.19,0.7,False
+improve,-2.5,258,590,0.2,0.28,0.7,False
+reopen,-2.5,77,204,0.06,0.1,0.6,False
+hidden,-2.52,88,229,0.07,0.11,0.6,False
+play button,-2.53,82,216,0.06,0.1,0.6,False
+repeatedly,-2.54,129,319,0.1,0.15,0.7,False
+shuffle mode,-2.54,253,581,0.19,0.28,0.7,False
+method,-2.56,66,181,0.05,0.09,0.6,False
+limitations,-2.57,143,350,0.11,0.17,0.6,False
+pissed,-2.58,61,170,0.05,0.08,0.6,False
+unlike,-2.58,72,195,0.05,0.09,0.6,False
+sing,-2.58,81,215,0.06,0.1,0.6,False
+nah,-2.58,94,244,0.07,0.12,0.6,False
+thinks,-2.6,96,249,0.07,0.12,0.6,False
+used spotify,-2.61,161,390,0.12,0.19,0.6,False
+error,-2.61,231,538,0.18,0.26,0.7,False
+practically,-2.62,114,289,0.09,0.14,0.6,False
+don't recommend,-2.62,98,254,0.07,0.12,0.6,False
+lock,-2.64,117,296,0.09,0.14,0.6,False
+great music,-2.64,101,261,0.08,0.13,0.6,False
+slowly,-2.65,131,327,0.1,0.16,0.6,False
+sec,-2.65,120,303,0.09,0.15,0.6,False
+frustration,-2.65,52,151,0.04,0.07,0.6,False
+no premium,-2.65,77,208,0.06,0.1,0.6,False
+joe rogan,-2.66,54,156,0.04,0.07,0.6,False
+smh,-2.66,54,156,0.04,0.07,0.6,False
+make sense,-2.66,61,172,0.05,0.08,0.6,False
+installed,-2.67,281,645,0.21,0.31,0.7,False
+putting,-2.68,286,656,0.22,0.31,0.7,False
+doesn't make,-2.69,69,191,0.05,0.09,0.6,False
+see lyrics,-2.69,229,537,0.17,0.26,0.7,False
+let us,-2.69,271,625,0.21,0.3,0.7,False
+focus,-2.7,76,207,0.06,0.1,0.6,False
+buttons,-2.71,101,263,0.08,0.13,0.6,False
+gotten worse,-2.73,89,237,0.07,0.11,0.6,False
+ads no,-2.8,93,248,0.07,0.12,0.6,False
+can find,-2.8,70,196,0.05,0.09,0.6,False
+share,-2.8,117,301,0.09,0.14,0.6,False
+type,-2.81,219,521,0.17,0.25,0.7,False
+songs like,-2.81,131,332,0.1,0.16,0.6,False
+not using,-2.82,95,253,0.07,0.12,0.6,False
+cuz,-2.83,265,619,0.2,0.3,0.7,False
+rogan,-2.84,66,188,0.05,0.09,0.6,False
+problems,-2.84,515,1136,0.39,0.54,0.7,False
+creators,-2.85,83,227,0.06,0.11,0.5,False
+imagine,-2.86,108,283,0.08,0.14,0.6,False
+choices,-2.86,90,243,0.07,0.12,0.6,False
+community,-2.87,57,168,0.04,0.08,0.5,False
+whether,-2.88,104,275,0.08,0.13,0.6,False
+enjoyable,-2.88,88,239,0.07,0.11,0.6,False
+ads can't,-2.88,109,286,0.08,0.14,0.6,False
+reach,-2.89,62,180,0.05,0.09,0.6,False
+deleted,-2.89,619,1351,0.47,0.65,0.7,False
+quite,-2.9,316,729,0.24,0.35,0.7,False
+band,-2.91,60,176,0.05,0.08,0.6,False
+sd card,-2.92,51,155,0.04,0.07,0.6,False
+beyond,-2.93,94,254,0.07,0.12,0.6,False
+different app,-2.94,101,270,0.08,0.13,0.6,False
+play random,-2.94,64,186,0.05,0.09,0.6,False
+school,-2.94,58,172,0.04,0.08,0.5,False
+make sure,-2.95,60,177,0.05,0.08,0.6,False
+experiencing,-2.96,66,191,0.05,0.09,0.6,False
+extremely,-2.97,400,907,0.31,0.43,0.7,False
+alot,-2.97,238,568,0.18,0.27,0.7,False
+subscribing,-2.97,68,196,0.05,0.09,0.6,False
+using premium,-2.98,55,166,0.04,0.08,0.5,False
+come back,-2.98,118,309,0.09,0.15,0.6,False
+garbage app,-2.98,74,210,0.06,0.1,0.6,False
+many add,-2.98,50,154,0.04,0.07,0.6,False
+fails,-2.98,61,180,0.05,0.09,0.6,False
+drop,-3.0,69,199,0.05,0.1,0.5,False
+hey,-3.02,130,337,0.1,0.16,0.6,False
+can no,-3.03,119,313,0.09,0.15,0.6,False
+local,-3.04,109,291,0.08,0.14,0.6,False
+galaxy,-3.04,75,214,0.06,0.1,0.6,False
+not free,-3.05,96,262,0.07,0.13,0.5,False
+different music,-3.05,59,177,0.05,0.08,0.6,False
+joe,-3.06,61,182,0.05,0.09,0.6,False
+seeing,-3.06,171,428,0.13,0.21,0.6,False
+smooth,-3.07,52,161,0.04,0.08,0.5,False
+continuously,-3.07,153,389,0.12,0.19,0.6,False
+gotta pay,-3.09,51,159,0.04,0.08,0.5,False
+like songs,-3.1,123,324,0.09,0.16,0.6,False
+banned,-3.11,69,202,0.05,0.1,0.5,False
+although,-3.12,133,347,0.1,0.17,0.6,False
+good music,-3.12,260,621,0.2,0.3,0.7,False
+manage,-3.13,56,172,0.04,0.08,0.5,False
+chance,-3.13,84,237,0.06,0.11,0.5,False
+idk,-3.13,297,700,0.23,0.34,0.7,False
+place,-3.14,260,622,0.2,0.3,0.7,False
+understand,-3.14,717,1567,0.55,0.75,0.7,False
+sure,-3.16,608,1346,0.46,0.65,0.7,False
+late,-3.17,56,173,0.04,0.08,0.5,False
+entire,-3.19,293,694,0.22,0.33,0.7,False
+lyrics without,-3.19,55,171,0.04,0.08,0.5,False
+locked,-3.21,318,748,0.24,0.36,0.7,False
+absolutely,-3.21,958,2060,0.73,0.99,0.7,False
+correctly,-3.21,56,174,0.04,0.08,0.5,False
+come,-3.22,889,1922,0.68,0.92,0.7,False
+skipping songs,-3.23,106,290,0.08,0.14,0.6,False
+mine,-3.23,84,240,0.06,0.12,0.5,False
+personal,-3.23,91,256,0.07,0.12,0.6,False
+plenty,-3.23,52,165,0.04,0.08,0.5,False
+remember,-3.24,158,406,0.12,0.19,0.6,False
+selecting,-3.25,131,347,0.1,0.17,0.6,False
+pause,-3.26,306,725,0.23,0.35,0.7,False
+via,-3.26,102,282,0.08,0.14,0.6,False
+wanting,-3.26,66,199,0.05,0.1,0.5,False
+don't listen,-3.27,57,178,0.04,0.09,0.4,False
+easier,-3.27,94,264,0.07,0.13,0.5,False
+god,-3.28,266,641,0.2,0.31,0.6,False
+join,-3.3,105,290,0.08,0.14,0.6,False
+don't know,-3.3,775,1696,0.59,0.81,0.7,False
+stream,-3.31,165,424,0.13,0.2,0.6,False
+not playing,-3.31,279,670,0.21,0.32,0.7,False
+else,-3.32,867,1885,0.66,0.9,0.7,False
+except,-3.32,246,600,0.19,0.29,0.7,False
+songs per,-3.32,82,238,0.06,0.11,0.5,False
+sd,-3.33,56,177,0.04,0.08,0.5,False
+increased,-3.33,125,336,0.1,0.16,0.6,False
+accidentally,-3.34,55,175,0.04,0.08,0.5,False
+sign,-3.34,214,532,0.16,0.26,0.6,False
+chosen,-3.35,57,180,0.04,0.09,0.4,False
+yesterday,-3.36,95,269,0.07,0.13,0.5,False
+app doesn't,-3.37,287,690,0.22,0.33,0.7,False
+behind premium,-3.38,58,183,0.04,0.09,0.4,False
+favorite songs,-3.39,186,473,0.14,0.23,0.6,False
+default,-3.41,103,289,0.08,0.14,0.6,False
+swipe,-3.42,60,189,0.05,0.09,0.6,False
+suggesting,-3.43,52,170,0.04,0.08,0.5,False
+excellent,-3.45,99,281,0.08,0.13,0.6,False
+lack,-3.47,81,240,0.06,0.12,0.5,False
+playing ads,-3.48,56,181,0.04,0.09,0.4,False
+disable,-3.48,234,581,0.18,0.28,0.6,False
+keeps saying,-3.48,80,238,0.06,0.11,0.5,False
+absolute garbage,-3.48,54,176,0.04,0.08,0.5,False
+reduce,-3.48,117,323,0.09,0.15,0.6,False
+space,-3.5,114,317,0.09,0.15,0.6,False
+doesn't load,-3.51,52,172,0.04,0.08,0.5,False
+nowhere,-3.51,83,246,0.06,0.12,0.5,False
+th,-3.52,108,304,0.08,0.15,0.5,False
+several times,-3.52,74,225,0.06,0.11,0.5,False
+plays another,-3.52,54,177,0.04,0.08,0.5,False
+amazing,-3.53,478,1100,0.37,0.53,0.7,False
+new song,-3.53,88,258,0.07,0.12,0.6,False
+limiting,-3.54,109,307,0.08,0.15,0.5,False
+music stops,-3.54,70,216,0.05,0.1,0.5,False
+face,-3.55,146,391,0.11,0.19,0.6,False
+might,-3.55,534,1218,0.41,0.58,0.7,False
+subscriptions,-3.56,150,400,0.11,0.19,0.6,False
+swear,-3.57,73,224,0.06,0.11,0.5,False
+can't pay,-3.57,51,171,0.04,0.08,0.5,False
+perfectly,-3.57,110,310,0.08,0.15,0.5,False
+period,-3.57,78,236,0.06,0.11,0.5,False
+adding songs,-3.6,96,279,0.07,0.13,0.5,False
+layout,-3.61,65,206,0.05,0.1,0.5,False
+select songs,-3.61,67,211,0.05,0.1,0.5,False
+connection,-3.61,459,1065,0.35,0.51,0.7,False
+notifications,-3.63,66,209,0.05,0.1,0.5,False
+greedy,-3.63,1606,3400,1.23,1.63,0.8,False
+purpose,-3.64,163,432,0.12,0.21,0.6,False
+waiting,-3.64,102,294,0.08,0.14,0.6,False
+decided,-3.67,244,611,0.19,0.29,0.7,False
+link,-3.67,99,288,0.08,0.14,0.6,False
+true,-3.7,99,289,0.08,0.14,0.6,False
+don't give,-3.7,61,199,0.05,0.1,0.5,False
+you've,-3.71,238,600,0.18,0.29,0.6,False
+ok,-3.72,795,1768,0.61,0.85,0.7,False
+offers,-3.73,87,262,0.07,0.13,0.5,False
+song ads,-3.74,66,212,0.05,0.1,0.5,False
+may,-3.75,293,721,0.22,0.35,0.6,False
+not letting,-3.76,140,385,0.11,0.18,0.6,False
+open spotify,-3.78,61,201,0.05,0.1,0.5,False
+navigate,-3.78,97,287,0.07,0.14,0.5,False
+app gets,-3.78,54,184,0.04,0.09,0.4,False
+switches,-3.8,53,182,0.04,0.09,0.4,False
+code,-3.8,69,221,0.05,0.11,0.5,False
+please help,-3.81,73,231,0.06,0.11,0.5,False
+app crashes,-3.81,86,262,0.07,0.13,0.5,False
+happen,-3.81,153,416,0.12,0.2,0.6,False
+software,-3.81,81,250,0.06,0.12,0.5,False
+together,-3.81,116,332,0.09,0.16,0.6,False
+control,-3.82,492,1147,0.38,0.55,0.7,False
+getting,-3.82,3233,6656,2.47,3.19,0.8,False
+pausing,-3.82,139,385,0.11,0.18,0.6,False
+songs not,-3.84,172,460,0.13,0.22,0.6,False
+songs without,-3.84,287,712,0.22,0.34,0.6,False
+music quality,-3.84,78,244,0.06,0.12,0.5,False
+happened,-3.85,467,1096,0.36,0.53,0.7,False
+ps,-3.86,50,176,0.04,0.08,0.5,False
+tap,-3.88,187,495,0.14,0.24,0.6,False
+can skip,-3.88,142,394,0.11,0.19,0.6,False
+speed,-3.89,52,182,0.04,0.09,0.4,False
+pixel,-3.89,82,255,0.06,0.12,0.5,False
+enjoying,-3.9,126,358,0.1,0.17,0.6,False
+along,-3.91,97,291,0.07,0.14,0.5,False
+every mins,-3.91,55,190,0.04,0.09,0.4,False
+can see,-3.92,90,275,0.07,0.13,0.5,False
+aren't,-3.92,475,1117,0.36,0.54,0.7,False
+preview,-3.93,52,183,0.04,0.09,0.4,False
+freely,-3.94,115,334,0.09,0.16,0.6,False
+helpful,-3.95,59,201,0.05,0.1,0.5,False
+music instead,-3.97,71,231,0.05,0.11,0.5,False
+don't understand,-3.99,150,416,0.11,0.2,0.5,False
+super annoying,-3.99,61,207,0.05,0.1,0.5,False
+download songs,-4.0,127,364,0.1,0.17,0.6,False
+night,-4.02,70,230,0.05,0.11,0.5,False
+network,-4.02,142,399,0.11,0.19,0.6,False
+app won't,-4.02,87,271,0.07,0.13,0.5,False
+finally,-4.03,204,539,0.16,0.26,0.6,False
+disappeared,-4.04,76,245,0.06,0.12,0.5,False
+like every,-4.05,64,216,0.05,0.1,0.5,False
+permission,-4.06,72,236,0.05,0.11,0.5,False
+dont like,-4.09,111,330,0.08,0.16,0.5,False
+storage,-4.09,140,397,0.11,0.19,0.6,False
+talking,-4.15,58,204,0.04,0.1,0.4,False
+closed,-4.16,94,292,0.07,0.14,0.5,False
+pro,-4.19,66,225,0.05,0.11,0.5,False
+pointless,-4.2,61,213,0.05,0.1,0.5,False
+thousands,-4.2,55,198,0.04,0.09,0.4,False
+downloading,-4.21,426,1030,0.33,0.49,0.7,False
+twice,-4.22,278,711,0.21,0.34,0.6,False
+playing random,-4.22,75,248,0.06,0.12,0.5,False
+tons,-4.24,63,219,0.05,0.11,0.5,False
+freezing,-4.25,82,266,0.06,0.13,0.5,False
+not let,-4.26,120,357,0.09,0.17,0.5,False
+rest,-4.26,112,338,0.09,0.16,0.6,False
+app isn't,-4.28,51,190,0.04,0.09,0.4,False
+didnt,-4.28,82,267,0.06,0.13,0.5,False
+easily,-4.28,137,397,0.1,0.19,0.5,False
+android auto,-4.28,110,334,0.08,0.16,0.5,False
+plus,-4.29,396,970,0.3,0.47,0.6,False
+difficult,-4.29,239,628,0.18,0.3,0.6,False
+interested,-4.29,145,416,0.11,0.2,0.5,False
+absurd,-4.29,81,265,0.06,0.13,0.5,False
+promoting,-4.3,50,188,0.04,0.09,0.4,False
+wanna play,-4.31,89,285,0.07,0.14,0.5,False
+feedback,-4.31,71,241,0.05,0.12,0.4,False
+general,-4.32,79,261,0.06,0.13,0.5,False
+vibe,-4.32,132,387,0.1,0.19,0.5,False
+english,-4.33,52,194,0.04,0.09,0.4,False
+mind,-4.34,347,867,0.27,0.42,0.6,False
+shuffles,-4.34,104,322,0.08,0.15,0.5,False
+last year,-4.35,66,230,0.05,0.11,0.5,False
+restarting,-4.35,126,374,0.1,0.18,0.6,False
+bro,-4.36,619,1448,0.47,0.69,0.7,False
+wasn't,-4.38,296,758,0.23,0.36,0.6,False
+tries,-4.39,58,211,0.04,0.1,0.4,False
+original,-4.4,112,343,0.09,0.16,0.6,False
+playlist without,-4.41,108,334,0.08,0.16,0.5,False
+absolute,-4.41,304,777,0.23,0.37,0.6,False
+listening experience,-4.43,157,449,0.12,0.22,0.5,False
+popular,-4.43,132,391,0.1,0.19,0.5,False
+performance,-4.43,92,296,0.07,0.14,0.5,False
+new phone,-4.44,52,197,0.04,0.09,0.4,False
+suggested songs,-4.44,84,277,0.06,0.13,0.5,False
+won't work,-4.44,75,255,0.06,0.12,0.5,False
+tier,-4.44,67,235,0.05,0.11,0.5,False
+sudden,-4.46,137,404,0.1,0.19,0.5,False
+nothing,-4.46,1676,3627,1.28,1.74,0.7,False
+keep playing,-4.46,51,195,0.04,0.09,0.4,False
+ux,-4.47,69,241,0.05,0.12,0.4,False
+well,-4.47,1246,2753,0.95,1.32,0.7,False
+example,-4.47,200,549,0.15,0.26,0.6,False
+anyway,-4.47,116,355,0.09,0.17,0.5,False
+connecting,-4.48,55,206,0.04,0.1,0.4,False
+keeps stopping,-4.49,80,269,0.06,0.13,0.5,False
+restart,-4.49,309,792,0.24,0.38,0.6,False
+alone,-4.49,78,264,0.06,0.13,0.5,False
+signed,-4.49,51,196,0.04,0.09,0.4,False
+unwanted,-4.5,86,284,0.07,0.14,0.5,False
+willing,-4.51,77,262,0.06,0.13,0.5,False
+basically,-4.51,567,1348,0.43,0.65,0.7,False
+terrible app,-4.52,125,378,0.1,0.18,0.6,False
+purchased,-4.54,75,258,0.06,0.12,0.5,False
+app works,-4.57,54,206,0.04,0.1,0.4,False
+talk,-4.57,54,206,0.04,0.1,0.4,False
+thats,-4.57,218,594,0.17,0.28,0.6,False
+short,-4.58,150,439,0.11,0.21,0.5,False
+know,-4.58,2068,4432,1.58,2.13,0.7,False
+not interested,-4.58,87,289,0.07,0.14,0.5,False
+clearly,-4.58,133,399,0.1,0.19,0.5,False
+anytime,-4.59,121,371,0.09,0.18,0.5,False
+morning,-4.59,60,222,0.05,0.11,0.5,False
+un,-4.59,105,333,0.08,0.16,0.5,False
+files,-4.59,91,299,0.07,0.14,0.5,False
+large,-4.6,56,212,0.04,0.1,0.4,False
+customer,-4.61,581,1384,0.44,0.66,0.7,False
+damn,-4.61,322,827,0.25,0.4,0.6,False
+obviously,-4.62,64,233,0.05,0.11,0.5,False
+wanna,-4.62,774,1791,0.59,0.86,0.7,False
+straight,-4.63,157,457,0.12,0.22,0.5,False
+weird,-4.63,127,387,0.1,0.19,0.5,False
+yt music,-4.63,328,841,0.25,0.4,0.6,False
+considering,-4.63,208,574,0.16,0.28,0.6,False
+versions,-4.65,102,328,0.08,0.16,0.5,False
+stops working,-4.65,55,211,0.04,0.1,0.4,False
+didn't work,-4.66,60,224,0.05,0.11,0.5,False
+disappear,-4.67,61,227,0.05,0.11,0.5,False
+paid subscription,-4.68,57,217,0.04,0.1,0.4,False
+hand,-4.68,66,240,0.05,0.12,0.4,False
+ridiculous,-4.69,819,1890,0.63,0.91,0.7,False
+skipped,-4.71,76,266,0.06,0.13,0.5,False
+system,-4.72,273,724,0.21,0.35,0.6,False
+stopped working,-4.73,85,289,0.06,0.14,0.4,False
+spend,-4.73,213,590,0.16,0.28,0.6,False
+letting,-4.74,260,696,0.2,0.33,0.6,False
+stopped,-4.74,417,1041,0.32,0.5,0.6,False
+not play,-4.74,303,792,0.23,0.38,0.6,False
+specific songs,-4.74,76,267,0.06,0.13,0.5,False
+weeks,-4.75,246,665,0.19,0.32,0.6,False
+coming,-4.76,426,1062,0.33,0.51,0.6,False
+lets,-4.76,81,280,0.06,0.13,0.5,False
+drive,-4.77,54,212,0.04,0.1,0.4,False
+menu,-4.77,78,273,0.06,0.13,0.5,False
+don't play,-4.77,95,315,0.07,0.15,0.5,False
+fixes,-4.77,63,235,0.05,0.11,0.5,False
+normally,-4.78,99,325,0.08,0.16,0.5,False
+moment,-4.79,130,400,0.1,0.19,0.5,False
+clicking,-4.79,96,318,0.07,0.15,0.5,False
+appreciate,-4.79,67,246,0.05,0.12,0.4,False
+searching,-4.81,181,520,0.14,0.25,0.6,False
+probably,-4.82,247,671,0.19,0.32,0.6,False
+following,-4.83,51,206,0.04,0.1,0.4,False
+stars,-4.83,1435,3174,1.1,1.52,0.7,False
+spent,-4.83,63,237,0.05,0.11,0.5,False
+play list,-4.83,165,484,0.13,0.23,0.6,False
+ultra,-4.84,54,214,0.04,0.1,0.4,False
+cash,-4.86,82,286,0.06,0.14,0.4,False
+someone,-4.86,331,860,0.25,0.41,0.6,False
+contact,-4.87,96,321,0.07,0.15,0.5,False
+fixing,-4.88,60,231,0.05,0.11,0.5,False
+lyric,-4.88,83,289,0.06,0.14,0.4,False
+bother,-4.89,106,346,0.08,0.17,0.5,False
+don't work,-4.89,58,226,0.04,0.11,0.4,False
+anything else,-4.91,52,211,0.04,0.1,0.4,False
+play another,-4.91,71,260,0.05,0.12,0.4,False
+many bugs,-4.92,55,219,0.04,0.11,0.4,False
+hasn't,-4.92,80,283,0.06,0.14,0.4,False
+sick,-4.93,137,422,0.1,0.2,0.5,False
+everything else,-4.96,53,215,0.04,0.1,0.4,False
+opens,-4.97,59,231,0.05,0.11,0.5,False
+broke,-4.99,201,574,0.15,0.28,0.5,False
+design,-5.0,75,273,0.06,0.13,0.5,False
+real,-5.01,274,741,0.21,0.36,0.6,False
+keeps getting,-5.02,104,346,0.08,0.17,0.5,False
+adding,-5.03,553,1352,0.42,0.65,0.6,False
+see,-5.05,1847,4037,1.41,1.94,0.7,False
+interface,-5.06,265,723,0.2,0.35,0.6,False
+recently,-5.06,959,2212,0.73,1.06,0.7,False
+ads not,-5.07,96,328,0.07,0.16,0.4,False
+keeps crashing,-5.08,130,411,0.1,0.2,0.5,False
+pay wall,-5.08,53,219,0.04,0.11,0.4,False
+infuriating,-5.09,75,276,0.06,0.13,0.5,False
+music anymore,-5.09,51,214,0.04,0.1,0.4,False
+every day,-5.1,118,383,0.09,0.18,0.5,False
+uses,-5.1,107,356,0.08,0.17,0.5,False
+onto,-5.11,65,251,0.05,0.12,0.4,False
+pain,-5.11,58,233,0.04,0.11,0.4,False
+seems,-5.12,599,1457,0.46,0.7,0.7,False
+bank,-5.12,53,220,0.04,0.11,0.4,False
+press play,-5.13,57,231,0.04,0.11,0.4,False
+love spotify,-5.13,466,1171,0.36,0.56,0.6,False
+want without,-5.16,59,237,0.05,0.11,0.5,False
+first,-5.18,1583,3513,1.21,1.68,0.7,False
+continue,-5.2,281,766,0.21,0.37,0.6,False
+high,-5.21,307,825,0.23,0.4,0.6,False
+song plays,-5.22,69,265,0.05,0.13,0.4,False
+please stop,-5.23,118,388,0.09,0.19,0.5,False
+sub,-5.24,50,216,0.04,0.1,0.4,False
+related,-5.24,86,309,0.07,0.15,0.5,False
+new songs,-5.24,98,339,0.07,0.16,0.4,False
+watching,-5.25,103,352,0.08,0.17,0.5,False
+media,-5.25,83,302,0.06,0.14,0.4,False
+average,-5.25,51,219,0.04,0.11,0.4,False
+reset,-5.26,107,362,0.08,0.17,0.5,False
+nothing works,-5.26,63,251,0.05,0.12,0.4,False
+subscriber,-5.26,118,389,0.09,0.19,0.5,False
+years ago,-5.26,111,372,0.08,0.18,0.4,False
+work properly,-5.27,68,264,0.05,0.13,0.4,False
+anything,-5.29,1713,3790,1.31,1.82,0.7,False
+btw,-5.31,56,234,0.04,0.11,0.4,False
+mostly,-5.32,113,379,0.09,0.18,0.5,False
+finish,-5.32,70,271,0.05,0.13,0.4,False
+don't care,-5.33,114,382,0.09,0.18,0.5,False
+downloaded music,-5.34,62,251,0.05,0.12,0.4,False
+kept,-5.34,201,590,0.15,0.28,0.5,False
+shuffle feature,-5.35,117,390,0.09,0.19,0.5,False
+free spotify,-5.35,68,267,0.05,0.13,0.4,False
+play anything,-5.36,91,326,0.07,0.16,0.4,False
+tried everything,-5.37,72,278,0.05,0.13,0.4,False
+music without,-5.37,207,605,0.16,0.29,0.6,False
+across,-5.38,57,239,0.04,0.11,0.4,False
+popping,-5.38,84,309,0.06,0.15,0.4,False
+ad's,-5.39,97,342,0.07,0.16,0.4,False
+opening,-5.4,231,662,0.18,0.32,0.6,False
+usable,-5.41,120,400,0.09,0.19,0.5,False
+hear,-5.43,1465,3296,1.12,1.58,0.7,False
+per day,-5.44,120,401,0.09,0.19,0.5,False
+report,-5.44,68,270,0.05,0.13,0.4,False
+message,-5.45,137,443,0.1,0.21,0.5,False
+fake,-5.46,77,294,0.06,0.14,0.4,False
+none,-5.46,112,382,0.09,0.18,0.5,False
+tv,-5.46,110,377,0.08,0.18,0.4,False
+disturbing,-5.47,95,340,0.07,0.16,0.4,False
+pushing,-5.47,158,494,0.12,0.24,0.5,False
+crash,-5.48,98,348,0.07,0.17,0.4,False
+subscribed,-5.48,121,405,0.09,0.19,0.5,False
+compared,-5.48,108,373,0.08,0.18,0.4,False
+bs,-5.51,182,553,0.14,0.27,0.5,False
+isnt,-5.51,69,275,0.05,0.13,0.4,False
+yt,-5.52,403,1056,0.31,0.51,0.6,False
+browser,-5.52,56,241,0.04,0.12,0.3,False
+not working,-5.52,542,1361,0.41,0.65,0.6,False
+follow,-5.54,76,294,0.06,0.14,0.4,False
+product,-5.55,99,353,0.08,0.17,0.5,False
+please add,-5.56,65,266,0.05,0.13,0.4,False
+properly,-5.57,559,1401,0.43,0.67,0.6,False
+forces,-5.58,225,657,0.17,0.32,0.5,False
+bar,-5.58,201,601,0.15,0.29,0.5,False
+mobile app,-5.59,57,246,0.04,0.12,0.3,False
+grab,-5.6,72,286,0.05,0.14,0.4,False
+sort,-5.6,119,405,0.09,0.19,0.5,False
+jam,-5.63,58,250,0.04,0.12,0.3,False
+hide,-5.67,94,345,0.07,0.17,0.4,False
+either,-5.67,519,1321,0.4,0.63,0.6,False
+outside,-5.68,54,241,0.04,0.12,0.3,False
+cuts,-5.68,57,249,0.04,0.12,0.3,False
+yeah,-5.69,157,501,0.12,0.24,0.5,False
+live,-5.69,100,361,0.08,0.17,0.5,False
+wall,-5.7,62,263,0.05,0.13,0.4,False
+good,-5.71,8684,17748,6.63,8.51,0.8,False
+speaker,-5.71,60,258,0.05,0.12,0.4,False
+songs playlist,-5.71,57,250,0.04,0.12,0.3,False
+spotify wrapped,-5.72,94,347,0.07,0.17,0.4,False
+different songs,-5.74,63,267,0.05,0.13,0.4,False
+bought,-5.74,151,489,0.12,0.23,0.5,False
+spotify keeps,-5.74,69,283,0.05,0.14,0.4,False
+alright,-5.76,83,320,0.06,0.15,0.4,False
+noticed,-5.77,74,297,0.06,0.14,0.4,False
+exactly,-5.77,51,236,0.04,0.11,0.4,False
+several,-5.78,230,678,0.18,0.33,0.5,False
+increase,-5.78,171,539,0.13,0.26,0.5,False
+notification,-5.8,109,388,0.08,0.19,0.4,False
+send,-5.81,67,280,0.05,0.13,0.4,False
+filled,-5.82,53,243,0.04,0.12,0.3,False
+random music,-5.82,50,235,0.04,0.11,0.4,False
+corporate,-5.83,51,238,0.04,0.11,0.4,False
+based,-5.83,138,461,0.11,0.22,0.5,False
+end,-5.84,441,1160,0.34,0.56,0.6,False
+mid,-5.84,124,427,0.09,0.2,0.4,False
+less ads,-5.85,57,255,0.04,0.12,0.3,False
+little,-5.85,375,1013,0.29,0.49,0.6,False
+selected,-5.85,192,592,0.15,0.28,0.5,False
+website,-5.88,69,288,0.05,0.14,0.4,False
+opened,-5.9,91,346,0.07,0.17,0.4,False
+whatever,-5.92,465,1218,0.36,0.58,0.6,False
+stick,-5.93,62,271,0.05,0.13,0.4,False
+not want,-5.93,68,287,0.05,0.14,0.4,False
+enough,-5.93,636,1593,0.49,0.76,0.6,False
+behind,-5.94,441,1166,0.34,0.56,0.6,False
+supposed,-5.97,195,605,0.15,0.29,0.5,False
+not recommend,-5.97,124,432,0.09,0.21,0.4,False
+atp,-5.99,53,249,0.04,0.12,0.3,False
+stop playing,-5.99,154,507,0.12,0.24,0.5,False
+plan,-6.0,1033,2448,0.79,1.17,0.7,False
+bit,-6.01,280,806,0.21,0.39,0.5,False
+don't mind,-6.01,65,282,0.05,0.14,0.4,False
+release,-6.02,72,301,0.05,0.14,0.4,False
+tablet,-6.03,78,317,0.06,0.15,0.4,False
+companies,-6.06,54,254,0.04,0.12,0.3,False
+ads ads,-6.08,117,419,0.09,0.2,0.4,False
+seem,-6.08,163,533,0.12,0.26,0.5,False
+put,-6.08,1191,2788,0.91,1.34,0.7,False
+push,-6.09,147,494,0.11,0.24,0.5,False
+figure,-6.09,61,274,0.05,0.13,0.4,False
+frequently,-6.09,153,509,0.12,0.24,0.5,False
+care,-6.1,368,1012,0.28,0.49,0.6,False
+found,-6.11,258,760,0.2,0.36,0.6,False
+within,-6.12,161,530,0.12,0.25,0.5,False
+customer support,-6.12,51,248,0.04,0.12,0.3,False
+paywall,-6.13,199,622,0.15,0.3,0.5,False
+streaming service,-6.13,83,334,0.06,0.16,0.4,False
+ads like,-6.15,82,332,0.06,0.16,0.4,False
+entirely,-6.15,59,271,0.05,0.13,0.4,False
+recommending,-6.16,63,282,0.05,0.14,0.4,False
+recommended,-6.17,414,1120,0.32,0.54,0.6,False
+shows,-6.17,726,1806,0.55,0.87,0.6,False
+first song,-6.18,51,250,0.04,0.12,0.3,False
+ability,-6.19,199,625,0.15,0.3,0.5,False
+avoid,-6.19,78,323,0.06,0.15,0.4,False
+without paying,-6.19,197,620,0.15,0.3,0.5,False
+restarted,-6.19,66,291,0.05,0.14,0.4,False
+added,-6.2,637,1615,0.49,0.77,0.6,False
+nearly,-6.2,90,355,0.07,0.17,0.4,False
+turns,-6.21,148,502,0.11,0.24,0.5,False
+not sure,-6.22,123,440,0.09,0.21,0.4,False
+finding,-6.22,117,425,0.09,0.2,0.4,False
+not work,-6.22,158,527,0.12,0.25,0.5,False
+something else,-6.23,140,483,0.11,0.23,0.5,False
+blank,-6.23,54,260,0.04,0.12,0.3,False
+specifically,-6.23,50,249,0.04,0.12,0.3,False
+web,-6.24,84,341,0.06,0.16,0.4,False
+can't choose,-6.24,402,1097,0.31,0.53,0.6,False
+incredibly,-6.26,88,352,0.07,0.17,0.4,False
+single time,-6.26,69,302,0.05,0.14,0.4,False
+internet,-6.26,625,1593,0.48,0.76,0.6,False
+locked behind,-6.27,87,350,0.07,0.17,0.4,False
+cost,-6.27,200,631,0.15,0.3,0.5,False
+multiple times,-6.28,177,576,0.14,0.28,0.5,False
+happening,-6.29,316,904,0.24,0.43,0.6,False
+profile,-6.3,56,268,0.04,0.13,0.3,False
+dont want,-6.3,90,359,0.07,0.17,0.4,False
+music not,-6.31,91,362,0.07,0.17,0.4,False
+deal,-6.31,129,459,0.1,0.22,0.5,False
+extra,-6.31,143,494,0.11,0.24,0.5,False
+loads,-6.34,99,384,0.08,0.18,0.4,False
+can listen,-6.34,427,1160,0.33,0.56,0.6,False
+keep getting,-6.34,106,402,0.08,0.19,0.4,False
+today,-6.35,395,1088,0.3,0.52,0.6,False
+chose,-6.37,195,624,0.15,0.3,0.5,False
+mp,-6.38,67,301,0.05,0.14,0.4,False
+don't,-6.39,9490,19494,7.25,9.35,0.8,False
+liked playlist,-6.4,73,318,0.06,0.15,0.4,False
+forever,-6.4,216,676,0.16,0.32,0.5,False
+okay,-6.41,488,1301,0.37,0.62,0.6,False
+country,-6.42,128,461,0.1,0.22,0.5,False
+frequent,-6.42,124,451,0.09,0.22,0.4,False
+daily,-6.43,244,744,0.19,0.36,0.5,False
+skips per,-6.44,259,780,0.2,0.37,0.5,False
+oh,-6.45,162,547,0.12,0.26,0.5,False
+not worth,-6.45,345,980,0.26,0.47,0.6,False
+goes,-6.45,383,1067,0.29,0.51,0.6,False
+forced,-6.45,449,1216,0.34,0.58,0.6,False
+plays songs,-6.47,75,326,0.06,0.16,0.4,False
+ruins,-6.47,135,481,0.1,0.23,0.4,False
+downhill,-6.48,76,329,0.06,0.16,0.4,False
+every two,-6.48,73,321,0.06,0.15,0.4,False
+appears,-6.49,57,278,0.04,0.13,0.3,False
+plays random,-6.49,53,267,0.04,0.13,0.3,False
+pretty good,-6.51,85,354,0.06,0.17,0.4,False
+joke,-6.51,184,604,0.14,0.29,0.5,False
+phones,-6.52,97,386,0.07,0.19,0.4,False
+language,-6.52,71,317,0.05,0.15,0.3,False
+play,-6.52,13651,27709,10.43,13.29,0.8,False
+recommendation,-6.54,80,342,0.06,0.16,0.4,False
+feels like,-6.55,249,762,0.19,0.37,0.5,False
+currently,-6.56,234,727,0.18,0.35,0.5,False
+google,-6.56,356,1012,0.27,0.49,0.6,False
+start playing,-6.57,109,419,0.08,0.2,0.4,False
+unbearable,-6.57,102,401,0.08,0.19,0.4,False
+appear,-6.58,103,404,0.08,0.19,0.4,False
+samsung,-6.6,115,436,0.09,0.21,0.4,False
+stops playing,-6.61,187,616,0.14,0.3,0.5,False
+can choose,-6.63,69,316,0.05,0.15,0.3,False
+pops,-6.64,97,391,0.07,0.19,0.4,False
+six,-6.64,116,440,0.09,0.21,0.4,False
+can't find,-6.65,100,399,0.08,0.19,0.4,False
+glitching,-6.65,64,303,0.05,0.15,0.3,False
+apparently,-6.67,80,347,0.06,0.17,0.4,False
+crashing,-6.67,330,958,0.25,0.46,0.5,False
+run,-6.68,234,733,0.18,0.35,0.5,False
+show,-6.69,898,2219,0.69,1.06,0.7,False
+yes,-6.7,214,686,0.16,0.33,0.5,False
+auto play,-6.71,58,289,0.04,0.14,0.3,False
+background,-6.71,280,844,0.21,0.4,0.5,False
+accounts,-6.72,103,410,0.08,0.2,0.4,False
+sleep,-6.73,81,352,0.06,0.17,0.4,False
+not bad,-6.74,73,331,0.06,0.16,0.4,False
+checked,-6.74,54,279,0.04,0.13,0.3,False
+ended,-6.76,66,313,0.05,0.15,0.3,False
+started,-6.77,836,2092,0.64,1.0,0.6,False
+home page,-6.77,51,272,0.04,0.13,0.3,False
+radio,-6.78,334,974,0.26,0.47,0.6,False
+sounds,-6.78,65,311,0.05,0.15,0.3,False
+clear,-6.8,193,640,0.15,0.31,0.5,False
+per hour,-6.8,343,996,0.26,0.48,0.5,False
+spotify free,-6.83,64,310,0.05,0.15,0.3,False
+puts,-6.84,54,283,0.04,0.14,0.3,False
+download music,-6.85,63,308,0.05,0.15,0.3,False
+stay,-6.85,135,498,0.1,0.24,0.4,False
+comes,-6.85,386,1098,0.29,0.53,0.5,False
+variety,-6.86,73,336,0.06,0.16,0.4,False
+recommended songs,-6.86,89,379,0.07,0.18,0.4,False
+email,-6.87,215,697,0.16,0.33,0.5,False
+listen,-6.87,11104,22797,8.48,10.93,0.8,False
+save,-6.89,136,502,0.1,0.24,0.4,False
+lower,-6.9,84,367,0.06,0.18,0.3,False
+address,-6.9,50,274,0.04,0.13,0.3,False
+immediately,-6.91,186,628,0.14,0.3,0.5,False
+driving,-6.91,125,475,0.1,0.23,0.4,False
+use youtube,-6.92,154,549,0.12,0.26,0.5,False
+select,-6.93,868,2175,0.66,1.04,0.6,False
+random song,-6.94,232,742,0.18,0.36,0.5,False
+lists,-6.95,64,315,0.05,0.15,0.3,False
+laptop,-6.96,52,282,0.04,0.14,0.3,False
+didn't,-6.96,1303,3110,1.0,1.49,0.7,False
+specific song,-6.99,231,742,0.18,0.36,0.5,False
+tab,-6.99,70,333,0.05,0.16,0.3,False
+tho,-7.01,142,523,0.11,0.25,0.4,False
+app keeps,-7.01,221,719,0.17,0.34,0.5,False
+ones,-7.02,264,823,0.2,0.39,0.5,False
+taste,-7.02,84,372,0.06,0.18,0.3,False
+asked,-7.03,165,582,0.13,0.28,0.5,False
+usually,-7.04,138,514,0.11,0.25,0.4,False
+ad every,-7.04,53,288,0.04,0.14,0.3,False
+won't play,-7.06,220,719,0.17,0.34,0.5,False
+offer,-7.07,148,541,0.11,0.26,0.4,False
+gets worse,-7.07,78,358,0.06,0.17,0.4,False
+soundcloud,-7.08,133,503,0.1,0.24,0.4,False
+freezes,-7.09,130,496,0.1,0.24,0.4,False
+lot,-7.09,1241,2991,0.95,1.43,0.7,False
+computer,-7.09,74,348,0.06,0.17,0.4,False
+dislike,-7.1,129,494,0.1,0.24,0.4,False
+frustrating,-7.12,1005,2488,0.77,1.19,0.6,False
+home screen,-7.13,61,314,0.05,0.15,0.3,False
+battery,-7.14,63,320,0.05,0.15,0.3,False
+can't download,-7.15,83,375,0.06,0.18,0.3,False
+unskippable,-7.17,54,296,0.04,0.14,0.3,False
+play music,-7.17,591,1584,0.45,0.76,0.6,False
+searched,-7.19,97,414,0.07,0.2,0.4,False
+fixed,-7.24,483,1345,0.37,0.64,0.6,False
+wont,-7.25,220,729,0.17,0.35,0.5,False
+audio quality,-7.27,59,314,0.05,0.15,0.3,False
+ends,-7.28,106,442,0.08,0.21,0.4,False
+recommend,-7.29,808,2074,0.62,0.99,0.6,False
+it'll,-7.3,179,630,0.14,0.3,0.5,False
+tomorrow,-7.3,157,575,0.12,0.28,0.4,False
+choosing,-7.31,218,727,0.17,0.35,0.5,False
+access,-7.32,615,1649,0.47,0.79,0.6,False
+easy,-7.34,246,797,0.19,0.38,0.5,False
+choose songs,-7.35,142,539,0.11,0.26,0.4,False
+playing music,-7.38,231,763,0.18,0.37,0.5,False
+tell,-7.41,398,1161,0.3,0.56,0.5,False
+setting,-7.43,150,563,0.11,0.27,0.4,False
+limits,-7.43,157,581,0.12,0.28,0.4,False
+telling,-7.46,247,806,0.19,0.39,0.5,False
+don't want,-7.46,878,2241,0.67,1.07,0.6,False
+stopping,-7.48,261,841,0.2,0.4,0.5,False
+long ads,-7.49,56,315,0.04,0.15,0.3,False
+doesn't let,-7.49,174,627,0.13,0.3,0.4,False
+everytime,-7.5,537,1486,0.41,0.71,0.6,False
+awful,-7.52,535,1483,0.41,0.71,0.6,False
+refuses,-7.58,50,302,0.04,0.14,0.3,False
+subscription,-7.59,3393,7529,2.59,3.61,0.7,False
+higher,-7.59,62,336,0.05,0.16,0.3,False
+wanna listen,-7.6,165,610,0.13,0.29,0.4,False
+downloaded songs,-7.63,89,412,0.07,0.2,0.4,False
+manually,-7.64,113,477,0.09,0.23,0.4,False
+start,-7.66,972,2464,0.74,1.18,0.6,False
+starts playing,-7.68,153,583,0.12,0.28,0.4,False
+scam,-7.68,139,547,0.11,0.26,0.4,False
+glitchy,-7.69,105,458,0.08,0.22,0.4,False
+id,-7.69,91,420,0.07,0.2,0.4,False
+pauses,-7.7,65,349,0.05,0.17,0.3,False
+loud,-7.71,51,310,0.04,0.15,0.3,False
+not,-7.72,17925,36461,13.69,17.48,0.8,False
+suggested,-7.72,180,654,0.14,0.31,0.5,False
+sound quality,-7.74,115,487,0.09,0.23,0.4,False
+four,-7.75,71,368,0.05,0.18,0.3,False
+ago,-7.75,435,1269,0.33,0.61,0.5,False
+view,-7.77,157,598,0.12,0.29,0.4,False
+genres,-7.77,50,310,0.04,0.15,0.3,False
+completely different,-7.77,66,355,0.05,0.17,0.3,False
+block,-7.81,103,458,0.08,0.22,0.4,False
+running,-7.82,207,727,0.16,0.35,0.5,False
+autoplay,-7.82,91,426,0.07,0.2,0.4,False
+somehow,-7.84,83,405,0.06,0.19,0.3,False
+told,-7.84,113,486,0.09,0.23,0.4,False
+lagging,-7.86,55,328,0.04,0.16,0.2,False
+gotten,-7.89,253,845,0.19,0.41,0.5,False
+makes,-7.9,997,2541,0.76,1.22,0.6,False
+set,-7.93,313,993,0.24,0.48,0.5,False
+theres,-7.94,85,415,0.06,0.2,0.3,False
+mobile,-7.97,643,1761,0.49,0.84,0.6,False
+shouldn't,-7.99,222,774,0.17,0.37,0.5,False
+tells,-8.02,109,484,0.08,0.23,0.3,False
+no longer,-8.05,430,1278,0.33,0.61,0.5,False
+bottom,-8.07,56,340,0.04,0.16,0.2,False
+settings,-8.08,340,1067,0.26,0.51,0.5,False
+wouldn't,-8.13,241,829,0.18,0.4,0.4,False
+keeps playing,-8.14,87,430,0.07,0.21,0.3,False
+full,-8.14,826,2185,0.63,1.05,0.6,False
+glitch,-8.15,128,541,0.1,0.26,0.4,False
+please fix,-8.17,955,2473,0.73,1.19,0.6,False
+tracks,-8.17,211,756,0.16,0.36,0.4,False
+bunch,-8.19,99,465,0.08,0.22,0.4,False
+volume,-8.2,129,546,0.1,0.26,0.4,False
+desktop,-8.2,94,452,0.07,0.22,0.3,False
+yall,-8.22,135,563,0.1,0.27,0.4,False
+wanted,-8.23,604,1692,0.46,0.81,0.6,False
+cool,-8.23,204,742,0.16,0.36,0.4,False
+cleared,-8.24,88,437,0.07,0.21,0.3,False
+kinda,-8.24,180,681,0.14,0.33,0.4,False
+advertisements,-8.24,328,1048,0.25,0.5,0.5,False
+saved,-8.25,131,554,0.1,0.27,0.4,False
+duo,-8.26,55,346,0.04,0.17,0.2,False
+new music,-8.27,155,618,0.12,0.3,0.4,False
+doesn't play,-8.28,209,757,0.16,0.36,0.4,False
+bc,-8.31,95,460,0.07,0.22,0.3,False
+single song,-8.32,273,919,0.21,0.44,0.5,False
+year,-8.34,697,1912,0.53,0.92,0.6,False
+connect,-8.34,227,806,0.17,0.39,0.4,False
+discover,-8.37,66,382,0.05,0.18,0.3,False
+canceling,-8.37,62,371,0.05,0.18,0.3,False
+looking,-8.37,328,1056,0.25,0.51,0.5,False
+happens,-8.38,227,808,0.17,0.39,0.4,False
+advertising,-8.4,217,784,0.17,0.38,0.4,False
+hard,-8.4,428,1297,0.33,0.62,0.5,False
+similar,-8.41,159,636,0.12,0.3,0.4,False
+downloads,-8.43,161,642,0.12,0.31,0.4,False
+closing,-8.46,86,442,0.07,0.21,0.3,False
+maybe,-8.46,328,1062,0.25,0.51,0.5,False
+clicked,-8.48,57,362,0.04,0.17,0.2,False
+week,-8.5,263,905,0.2,0.43,0.5,False
+next,-8.52,1697,4116,1.3,1.97,0.7,False
+love,-8.53,2207,5199,1.69,2.49,0.7,False
+customer service,-8.53,104,495,0.08,0.24,0.3,False
+reinstalling,-8.55,162,651,0.12,0.31,0.4,False
+individual,-8.55,79,427,0.06,0.2,0.3,False
+hearing,-8.58,172,679,0.13,0.33,0.4,False
+breaks,-8.58,67,395,0.05,0.19,0.3,False
+feels,-8.59,381,1198,0.29,0.57,0.5,False
+company,-8.6,696,1931,0.53,0.93,0.6,False
+no reason,-8.61,213,786,0.16,0.38,0.4,False
+loading,-8.61,250,879,0.19,0.42,0.5,False
+lags,-8.62,52,355,0.04,0.17,0.2,False
+clearing,-8.64,56,367,0.04,0.18,0.2,False
+point,-8.64,1400,3490,1.07,1.67,0.6,False
+every month,-8.66,62,385,0.05,0.18,0.3,False
+played,-8.67,855,2295,0.65,1.1,0.6,False
+mix,-8.67,57,371,0.04,0.18,0.2,False
+without ads,-8.7,66,398,0.05,0.19,0.3,False
+exact,-8.71,68,404,0.05,0.19,0.3,False
+completely,-8.71,891,2379,0.68,1.14,0.6,False
+response,-8.72,77,430,0.06,0.21,0.3,False
+doesnt,-8.72,186,723,0.14,0.35,0.4,False
+heard,-8.74,178,703,0.14,0.34,0.4,False
+worth,-8.75,712,1980,0.54,0.95,0.6,False
+online,-8.77,215,800,0.16,0.38,0.4,False
+advertisement,-8.78,539,1584,0.41,0.76,0.5,False
+black,-8.81,105,512,0.08,0.25,0.3,False
+book,-8.83,72,421,0.05,0.2,0.2,False
+worked,-8.85,160,662,0.12,0.32,0.4,False
+honestly,-8.86,470,1428,0.36,0.68,0.5,False
+bluetooth,-8.89,251,898,0.19,0.43,0.4,False
+increasing,-8.91,78,442,0.06,0.21,0.3,False
+interrupted,-8.91,53,372,0.04,0.18,0.2,False
+time,-8.94,5785,12642,4.42,6.06,0.7,False
+rid,-8.96,196,762,0.15,0.37,0.4,False
+another song,-8.98,242,881,0.18,0.42,0.4,False
+adverts,-8.99,72,429,0.05,0.21,0.2,False
+around,-9.01,201,778,0.15,0.37,0.4,False
+cancelling,-9.02,52,375,0.04,0.18,0.2,False
+look,-9.03,569,1673,0.43,0.8,0.5,False
+connected,-9.03,196,766,0.15,0.37,0.4,False
+actual,-9.11,136,612,0.1,0.29,0.3,False
+haven't,-9.17,216,826,0.16,0.4,0.4,False
+every minutes,-9.17,84,472,0.06,0.23,0.3,False
+nice,-9.19,1088,2863,0.83,1.37,0.6,False
+many times,-9.24,191,765,0.15,0.37,0.4,False
+lately,-9.27,324,1104,0.25,0.53,0.5,False
+card,-9.27,128,599,0.1,0.29,0.3,False
+glitches,-9.27,163,693,0.12,0.33,0.4,False
+crashes,-9.28,351,1171,0.27,0.56,0.5,False
+want,-9.3,8478,18165,6.47,8.71,0.7,False
+student,-9.31,172,719,0.13,0.34,0.4,False
+offline mode,-9.33,135,621,0.1,0.3,0.3,False
+suddenly,-9.34,353,1180,0.27,0.57,0.5,False
+can,-9.34,6450,14075,4.93,6.75,0.7,False
+wifi,-9.35,287,1017,0.22,0.49,0.4,False
+turn,-9.35,865,2378,0.66,1.14,0.6,False
+matter,-9.35,313,1082,0.24,0.52,0.5,False
+couple,-9.39,183,753,0.14,0.36,0.4,False
+decent,-9.43,110,558,0.08,0.27,0.3,False
+crazy,-9.49,188,772,0.14,0.37,0.4,False
+charged,-9.51,78,473,0.06,0.23,0.3,False
+super,-9.51,269,982,0.21,0.47,0.4,False
+create,-9.53,186,769,0.14,0.37,0.4,False
+reinstalled,-9.62,208,832,0.16,0.4,0.4,False
+episode,-9.63,119,594,0.09,0.28,0.3,False
+getting ads,-9.66,84,498,0.06,0.24,0.2,False
+terrible,-9.68,1138,3022,0.87,1.45,0.6,False
+suggestions,-9.68,121,602,0.09,0.29,0.3,False
+mention,-9.69,103,553,0.08,0.27,0.3,False
+problem,-9.73,1617,4082,1.23,1.96,0.6,False
+apple music,-9.75,207,837,0.16,0.4,0.4,False
+albums,-9.76,239,921,0.18,0.44,0.4,False
+unlimited,-9.78,136,649,0.1,0.31,0.3,False
+already,-9.79,1030,2792,0.79,1.34,0.6,False
+close,-9.8,352,1209,0.27,0.58,0.5,False
+mode,-9.81,743,2140,0.57,1.03,0.6,False
+five,-9.84,130,636,0.1,0.3,0.3,False
+family plan,-9.86,65,456,0.05,0.22,0.2,False
+garbage,-9.86,646,1919,0.49,0.92,0.5,False
+another,-9.89,1970,4865,1.5,2.33,0.6,False
+issues,-9.92,701,2052,0.54,0.98,0.6,False
+wait,-9.92,267,1003,0.2,0.48,0.4,False
+pc,-9.95,114,598,0.09,0.29,0.3,False
+hit,-9.95,150,697,0.11,0.33,0.3,False
+overall,-9.97,334,1176,0.26,0.56,0.5,False
+no way,-10.02,213,869,0.16,0.42,0.4,False
+starts,-10.05,432,1423,0.33,0.68,0.5,False
+dont,-10.09,1112,3006,0.85,1.44,0.6,False
+automatically,-10.16,438,1446,0.33,0.69,0.5,False
+ive,-10.18,110,600,0.08,0.29,0.3,False
+trial,-10.2,94,556,0.07,0.27,0.3,False
+press,-10.21,188,815,0.14,0.39,0.4,False
+lie,-10.21,60,462,0.05,0.22,0.2,False
+half,-10.22,411,1384,0.31,0.66,0.5,False
+widget,-10.24,54,448,0.04,0.21,0.2,False
+devices,-10.32,226,922,0.17,0.44,0.4,False
+page,-10.34,174,785,0.13,0.38,0.3,False
+never,-10.34,1904,4779,1.45,2.29,0.6,False
+trying,-10.37,1078,2957,0.82,1.42,0.6,False
+no matter,-10.38,166,766,0.13,0.37,0.4,False
+tired,-10.39,133,676,0.1,0.32,0.3,False
+later,-10.4,277,1060,0.21,0.51,0.4,False
+not paying,-10.45,86,548,0.07,0.26,0.3,False
+cancelled,-10.45,74,515,0.06,0.25,0.2,False
+limited skips,-10.46,84,543,0.06,0.26,0.2,False
+selection,-10.48,138,695,0.11,0.33,0.3,False
+despite,-10.48,189,834,0.14,0.4,0.4,False
+impossible,-10.5,176,800,0.13,0.38,0.3,False
+list,-10.57,666,2026,0.51,0.97,0.5,False
+apple,-10.57,259,1025,0.2,0.49,0.4,False
+stuck,-10.6,178,812,0.14,0.39,0.4,False
+reinstall,-10.67,255,1021,0.19,0.49,0.4,False
+free music,-10.68,261,1037,0.2,0.5,0.4,False
+buggy,-10.68,225,943,0.17,0.45,0.4,False
+smart shuffle,-10.69,714,2149,0.55,1.03,0.5,False
+video,-10.7,214,915,0.16,0.44,0.4,False
+album,-10.71,495,1627,0.38,0.78,0.5,False
+device,-10.71,429,1465,0.33,0.7,0.5,False
+pretty,-10.73,413,1427,0.32,0.68,0.5,False
+break,-10.75,103,614,0.08,0.29,0.3,False
+two songs,-10.76,134,701,0.1,0.34,0.3,False
+won't let,-10.77,277,1085,0.21,0.52,0.4,False
+videos,-10.78,131,694,0.1,0.33,0.3,False
+genuinely,-10.8,83,561,0.06,0.27,0.2,False
+commercials,-10.81,110,637,0.08,0.31,0.3,False
+liked,-10.81,1330,3570,1.02,1.71,0.6,False
+listening,-10.85,4327,9996,3.3,4.79,0.7,False
+laggy,-10.87,75,543,0.06,0.26,0.2,False
+uninterrupted music,-10.91,53,487,0.04,0.23,0.2,False
+wrapped,-10.91,196,880,0.15,0.42,0.4,False
+working,-10.93,1223,3342,0.93,1.6,0.6,False
+fine,-10.98,837,2463,0.64,1.18,0.5,False
+saying,-11.06,507,1684,0.39,0.81,0.5,False
+smart,-11.09,815,2422,0.62,1.16,0.5,False
+pandora,-11.1,134,722,0.1,0.35,0.3,False
+broken,-11.11,186,866,0.14,0.42,0.3,False
+top,-11.14,369,1347,0.28,0.65,0.4,False
+longer,-11.14,513,1705,0.39,0.82,0.5,False
+insane,-11.14,111,660,0.08,0.32,0.2,False
+android,-11.16,421,1479,0.32,0.71,0.5,False
+help,-11.18,405,1441,0.31,0.69,0.4,False
+isn't,-11.28,764,2320,0.58,1.11,0.5,False
+data,-11.31,521,1739,0.4,0.83,0.5,False
+free listening,-11.32,76,574,0.06,0.28,0.2,False
+watch,-11.32,261,1081,0.2,0.52,0.4,False
+no ads,-11.34,131,729,0.1,0.35,0.3,False
+multiple,-11.34,382,1395,0.29,0.67,0.4,False
+don't pay,-11.35,90,615,0.07,0.29,0.2,False
+row,-11.39,221,979,0.17,0.47,0.4,False
+bugs,-11.4,335,1279,0.26,0.61,0.4,False
+many adds,-11.41,410,1471,0.31,0.71,0.4,False
+less,-11.44,639,2036,0.49,0.98,0.5,False
+auto,-11.48,380,1400,0.29,0.67,0.4,False
+hungry,-11.49,389,1424,0.3,0.68,0.4,False
+genre,-11.49,81,599,0.06,0.29,0.2,False
+second,-11.57,348,1325,0.27,0.64,0.4,False
+whenever,-11.66,466,1631,0.36,0.78,0.5,False
+stuff,-11.66,375,1401,0.29,0.67,0.4,False
+books,-11.67,66,571,0.05,0.27,0.2,False
+ui,-11.7,371,1394,0.28,0.67,0.4,False
+random songs,-11.73,383,1427,0.29,0.68,0.4,False
+long,-11.76,1065,3069,0.81,1.47,0.6,False
+especially,-11.85,285,1182,0.22,0.57,0.4,False
+family,-11.85,243,1070,0.19,0.51,0.4,False
+different song,-11.91,152,825,0.12,0.4,0.3,False
+reason,-11.97,1090,3148,0.83,1.51,0.5,False
+per,-12.0,758,2372,0.58,1.14,0.5,False
+audiobooks,-12.06,85,648,0.06,0.31,0.2,False
+youtube music,-12.06,692,2219,0.53,1.06,0.5,False
+gets,-12.12,504,1763,0.38,0.85,0.4,False
+free version,-12.14,998,2952,0.76,1.42,0.5,False
+barely,-12.33,147,840,0.11,0.4,0.3,False
+quality,-12.38,855,2640,0.65,1.27,0.5,False
+account,-12.4,1424,3962,1.09,1.9,0.6,False
+randomly,-12.44,638,2122,0.49,1.02,0.5,False
+something,-12.44,1348,3793,1.03,1.82,0.6,False
+however,-12.45,293,1247,0.22,0.6,0.4,False
+no,-12.48,7032,15938,5.37,7.64,0.7,False
+annoying,-12.49,3078,7621,2.35,3.65,0.6,False
+listened,-12.52,226,1072,0.17,0.51,0.3,False
+instead,-12.56,1212,3494,0.93,1.68,0.6,False
+seconds,-12.58,399,1535,0.3,0.74,0.4,False
+great,-12.6,2039,5366,1.56,2.57,0.6,False
+way,-12.64,2369,6101,1.81,2.93,0.6,False
+always,-12.68,1955,5191,1.49,2.49,0.6,False
+every songs,-12.74,321,1344,0.25,0.64,0.4,False
+takes,-12.79,353,1432,0.27,0.69,0.4,False
+doesn't work,-12.81,407,1574,0.31,0.75,0.4,False
+car,-12.81,289,1264,0.22,0.61,0.4,False
+home,-12.81,214,1060,0.16,0.51,0.3,False
+liked songs,-12.82,584,2023,0.45,0.97,0.5,False
+every song,-12.87,726,2377,0.55,1.14,0.5,False
+stops,-12.95,599,2072,0.46,0.99,0.5,False
+uninterrupted listening,-12.98,59,653,0.05,0.31,0.2,False
+unless,-13.0,696,2316,0.53,1.11,0.5,False
+content,-13.15,197,1038,0.15,0.5,0.3,False
+pop,-13.18,234,1143,0.18,0.55,0.3,False
+least,-13.22,548,1968,0.42,0.94,0.4,False
+min,-13.23,247,1182,0.19,0.57,0.3,False
+months,-13.34,645,2222,0.49,1.07,0.5,False
+gives,-13.35,316,1378,0.24,0.66,0.4,False
+cache,-13.37,181,1010,0.14,0.48,0.3,False
+enjoy,-13.42,931,2926,0.71,1.4,0.5,False
+spotify premium,-13.45,756,2506,0.58,1.2,0.5,False
+without,-13.47,4500,10834,3.44,5.19,0.7,False
+fact,-13.6,299,1353,0.23,0.65,0.4,False
+hour,-13.6,826,2691,0.63,1.29,0.5,False
+payment,-13.69,246,1215,0.19,0.58,0.3,False
+said,-13.73,243,1210,0.19,0.58,0.3,False
+service,-13.73,1266,3751,0.97,1.8,0.5,False
+sound,-13.75,354,1512,0.27,0.72,0.4,False
+edit,-13.82,429,1716,0.33,0.82,0.4,False
+bug,-13.82,326,1443,0.25,0.69,0.4,False
+often,-13.89,325,1446,0.25,0.69,0.4,False
+minute,-14.0,244,1234,0.19,0.59,0.3,False
+dj,-14.01,126,906,0.1,0.43,0.2,False
+though,-14.02,683,2381,0.52,1.14,0.5,False
+recommendations,-14.15,194,1107,0.15,0.53,0.3,False
+money hungry,-14.23,240,1242,0.18,0.6,0.3,False
+constant,-14.26,173,1057,0.13,0.51,0.3,False
+three,-14.46,216,1194,0.16,0.57,0.3,False
+episodes,-14.65,141,999,0.11,0.48,0.2,False
+won't,-14.67,1627,4705,1.24,2.26,0.5,False
+library,-14.72,219,1223,0.17,0.59,0.3,False
+playing,-14.86,3824,9631,2.92,4.62,0.6,False
+downloaded,-15.06,726,2592,0.55,1.24,0.4,False
+add,-15.17,2583,6947,1.97,3.33,0.6,False
+issue,-15.22,996,3276,0.76,1.57,0.5,False
+try,-15.33,1359,4161,1.04,2.0,0.5,False
+hours,-15.44,270,1427,0.21,0.68,0.3,False
+youtube,-15.55,1659,4894,1.27,2.35,0.5,False
+yet,-15.62,279,1468,0.21,0.7,0.3,False
+find,-15.66,971,3264,0.74,1.57,0.5,False
+ads every,-15.66,180,1194,0.14,0.57,0.2,False
+works,-15.69,593,2316,0.45,1.11,0.4,False
+artist,-15.7,347,1663,0.27,0.8,0.3,False
+screen,-15.71,450,1942,0.34,0.93,0.4,False
+mins,-15.79,268,1452,0.2,0.7,0.3,False
+keep,-15.82,1350,4200,1.03,2.01,0.5,False
+prices,-15.84,67,941,0.05,0.45,0.1,False
+algorithm,-15.93,174,1202,0.13,0.58,0.2,False
+search,-16.38,713,2696,0.54,1.29,0.4,False
+cancel,-16.43,208,1342,0.16,0.64,0.2,False
+two,-16.66,582,2385,0.44,1.14,0.4,False
+actually,-16.75,683,2657,0.52,1.27,0.4,False
+says,-16.76,869,3133,0.66,1.5,0.4,False
+fix,-16.84,2695,7460,2.06,3.58,0.6,False
+phone,-16.86,1796,5391,1.37,2.58,0.5,False
+click,-16.89,523,2252,0.4,1.08,0.4,False
+tried,-16.97,812,3012,0.62,1.44,0.4,False
+monthly,-17.09,124,1180,0.09,0.57,0.2,False
+audio,-17.16,425,2015,0.32,0.97,0.3,False
+open,-17.16,1024,3568,0.78,1.71,0.5,False
+choose,-17.49,1993,5943,1.52,2.85,0.5,False
+every,-17.49,5688,14185,4.34,6.8,0.6,False
+unusable,-17.52,504,2265,0.38,1.09,0.3,False
+free,-17.53,6183,15263,4.72,7.32,0.6,False
+every time,-17.59,608,2551,0.46,1.22,0.4,False
+times,-17.9,1487,4796,1.14,2.3,0.5,False
+constantly,-17.91,451,2162,0.34,1.04,0.3,False
+podcast,-18.0,670,2759,0.51,1.32,0.4,False
+slow,-18.2,240,1604,0.18,0.77,0.2,False
+stop,-18.23,1818,5636,1.39,2.7,0.5,False
+limited,-18.3,589,2577,0.45,1.24,0.4,False
+doesn't,-18.34,3094,8615,2.36,4.13,0.6,False
+different,-18.46,928,3481,0.71,1.67,0.4,False
+amount,-18.69,341,1938,0.26,0.93,0.3,False
+sometimes,-18.97,700,2948,0.53,1.41,0.4,False
+uninterrupted,-19.05,144,1443,0.11,0.69,0.2,False
+ad free,-19.2,219,1652,0.17,0.79,0.2,False
+random,-19.2,1126,4075,0.86,1.95,0.4,False
+support,-19.73,363,2112,0.28,1.01,0.3,False
+work,-19.84,1648,5458,1.26,2.62,0.5,False
+let,-19.89,1630,5421,1.24,2.6,0.5,False
+expensive,-19.9,240,1788,0.18,0.86,0.2,False
+adds,-20.97,2081,6679,1.59,3.2,0.5,False
+podcasts,-22.64,867,3850,0.66,1.85,0.4,False
+skips,-22.68,914,3982,0.7,1.91,0.4,False
+keeps,-22.75,1304,5015,1.0,2.4,0.4,False
+offline,-23.05,687,3415,0.52,1.64,0.3,False
+pick,-23.1,278,2287,0.21,1.1,0.2,False
+limit,-23.21,457,2796,0.35,1.34,0.3,False
+price,-23.35,291,2355,0.22,1.13,0.2,False
+many,-23.47,5581,15265,4.26,7.32,0.6,False
+month,-25.07,633,3541,0.48,1.7,0.3,False
+songs,-25.12,16031,38429,12.24,18.43,0.7,False
+playlist,-25.27,5032,14420,3.84,6.91,0.6,False
+artists,-26.04,444,3152,0.34,1.51,0.2,False
+playlists,-26.05,1378,5709,1.05,2.74,0.4,False
+paying,-26.38,1007,4766,0.77,2.29,0.3,False
+ai,-26.85,95,2951,0.07,1.41,0.0,False
+many ads,-28.41,1984,7690,1.52,3.69,0.4,False
+plays,-29.16,1219,5791,0.93,2.78,0.3,False
+pay,-30.97,4220,13783,3.22,6.61,0.5,False
+minutes,-33.33,648,4943,0.49,2.37,0.2,False
+ad,-35.46,2028,9172,1.55,4.4,0.4,False
+ads,-59.52,10350,37811,7.9,18.13,0.4,False

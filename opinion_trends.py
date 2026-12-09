@@ -1,6 +1,6 @@
 """wspolne ustawienia narzedzia (zrodlo danych, definicja opinii negatywnej) oraz okresy
 wzmozonej reakcji: liczba opinii negatywnych na miesiac i szacowanie miesiecy,
-w ktorych pojawily sie aktualizacje aplikacji (rys. 4.1, tab. 4.1).
+w ktorych pojawily sie aktualizacje aplikacji.
 
 Aktualizacje szacowane sa na podstawie tekstu recenzji: liczymy odsetek opinii
 wspominajacych o aktualizacji (UPDATE_PATTERN) w kazdym miesiacu i oznaczamy
@@ -170,8 +170,6 @@ def major_version_releases(df: pd.DataFrame) -> pd.DataFrame:
     weekly = v.groupby(["major", pd.Grouper(key="date", freq="W")]).size()
     weekly = weekly[weekly >= MIN_VERSION_WEEKLY].reset_index()
     first = weekly.groupby("major")["date"].min().sort_values()
-    # licza sie tylko wersje nowsze od kazdej wczesniej widzianej - starsze buildy
-    # (np. 8.5-8.7 w 10.2023) przekraczaja prog tylko przy fali recenzji, nie przy wydaniu
     as_tuple = lambda s: tuple(map(int, s.split(".")))
     newest, keep = None, []
     for major, date in first.items():
@@ -184,10 +182,9 @@ def major_version_releases(df: pd.DataFrame) -> pd.DataFrame:
     return first.rename("first_seen").reset_index()
 
 
-def plot_monthly(t: pd.DataFrame, updates: pd.DataFrame, versions: pd.DataFrame,
-                 partial: set, out: Path) -> None:
+def plot_monthly(t: pd.DataFrame, updates: pd.DataFrame, partial: set, out: Path) -> None:
     """Gora: liczba opinii negatywnych w miesiacu. Dol: odsetek opinii o aktualizacji, poziom
-    bazowy i wykryte miesiace. Linie pionowe: szacowane daty aktualizacji i wersje glowne.
+    bazowy i wykryte miesiace. Linie pionowe: szacowane daty aktualizacji.
     Daty szczegolowo podaje tabela w pracy (aktualizacje_szacowane.csv)."""
     from matplotlib.lines import Line2D
     from matplotlib.patches import Patch
@@ -213,12 +210,8 @@ def plot_monthly(t: pd.DataFrame, updates: pd.DataFrame, versions: pd.DataFrame,
         for ax in (ax1, ax2):
             for d in updates["estimated_date"]:
                 ax.axvline(d, color="black", linewidth=0.6, zorder=1)
-            for d in versions["first_seen"]:
-                ax.axvline(d, color="black", linewidth=0.8, linestyle=":", zorder=1)
             ax.spines[["top", "right"]].set_visible(False)
             ax.grid(axis="y", **THESIS_GRID)
-        for _, row in versions.iterrows():
-            ax1.text(row["first_seen"], ax1.get_ylim()[1], f" v{row['major']}", va="top", ha="left")
 
         fig.legend(handles=[
             Patch(facecolor=THESIS_BAR_COLOR, edgecolor="black", linewidth=0.5, label="miesiąc pełny"),
@@ -229,9 +222,7 @@ def plot_monthly(t: pd.DataFrame, updates: pd.DataFrame, versions: pd.DataFrame,
                    label=f"poziom bazowy (mediana z {BASELINE_WINDOW} mies.)"),
             Line2D([], [], color="black", marker="o", linestyle="", markersize=5,
                    label="okres wzmożonej reakcji"),
-            Line2D([], [], color="black", linewidth=0.6, label="szacowana data aktualizacji"),
-            Line2D([], [], color="black", linewidth=0.8, linestyle=":",
-                   label="pojawienie się wersji głównej")],
+            Line2D([], [], color="black", linewidth=0.6, label="szacowana data aktualizacji")],
             loc="upper left", bbox_to_anchor=(0.0, 0.03), ncol=2)
 
         ax2.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[1, 4, 7, 10]))
@@ -273,7 +264,7 @@ def main():
     versions = major_version_releases(df)
     m.to_csv(TABLE_DIR / "opinie_miesiecznie.csv", encoding="utf-8")
     updates.to_csv(TABLE_DIR / "aktualizacje_szacowane.csv", index=False, encoding="utf-8")
-    plot_monthly(m, updates, versions, partial_periods(df, "month"), FIG_DIR / "okresy_wzmozonej_reakcji")
+    plot_monthly(m, updates, partial_periods(df, "month"), FIG_DIR / "okresy_wzmozonej_reakcji")
 
     print("\nOszacowane aktualizacje (wzmianki w tekscie):")
     print(updates.to_string(index=False) if not updates.empty else "  brak")

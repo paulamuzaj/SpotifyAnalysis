@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\caption{Tematy wykryte metodą NMF w~opiniach negatywnych i~odpowiadające im kategorie problemów}
+\label{tab:tematy_nmf}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.2cm}r>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+\textbf{Grupa tematów} & \textbf{Udział} & \textbf{Charakterystyczne słowa} & \textbf{Kategoria} \\
+\midrule
+Ograniczenia wersji bezpłatnej & 35,9\% & \textit{play order, choice, free version, basic features, forcing buy} & \texttt{free\_v} \\
+Ogólna ocena bez wskazania problemu & 12,8\% & \textit{worst, bad, good, experience} & \texttt{other} \\
+Reklamy & 11,3\% & \textit{ads, annoying, 30 minutes, ad free} & \texttt{ads} \\
+Aktualizacje & 11,2\% & \textit{new update, ruined, getting worse} & okresy wzmożonej reakcji \\
+Niedziałające funkcje & 10,4\% & \textit{not working, not able, fix, keeps} & \texttt{bugs} \\
+Playlisty i losowe odtwarzanie & 7,4\% & \textit{playlist, shuffle, smart shuffle, random} & \texttt{shuffle\_issues} \\
+Temat mieszany & 4,7\% & \textit{subscription, download, waste, youtube} & kilka kategorii \\
+Chciwość, cena & 3,3\% & \textit{money hungry, greedy, asking money} & \texttt{premium\_v} \\
+Teksty utworów & 2,7\% & \textit{lyrics, not showing, premium lyrics, limit} & \texttt{lyrics\_problems} \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Źródło: opracowanie własne; 25 tematów NMF na losowej próbie 80~000 opinii negatywnych (co najmniej 6 słów), udział = odsetek opinii, w~których temat jest dominujący.
+\end{table}

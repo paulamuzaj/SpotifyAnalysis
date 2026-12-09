@@ -38,12 +38,12 @@ Wspólne ustawienia (źródło danych, definicja opinii negatywnej) są w `opini
 | `topic_discovery.py` | tematy NMF w opiniach negatywnych (TF-IDF + NMF) | `tematy_nmf_25.csv` |
 | `nmf_table.py` | tematy NMF pogrupowane i przypisane do kategorii | `tabela_nmf.tex` |
 | `problem_categories.py` | słownik kategorii; przypisanie, udziały kwartalne, walidacja | `kategorie_problemow_kwartalnie.png`, `walidacja_*_wyniki.csv` |
-| `stratified_sampling.py` | próby warstwowe (kwartał × ocena) do ręcznej weryfikacji | `walidacja_kategorie.csv`, `walidacja_kategorie_test.csv` |
+| `stratified_sampling.py` | próby warstwowe (warstwy = kwartały) do ręcznej weryfikacji | `walidacja_kategorie.csv`, `walidacja_kategorie_test.csv` |
 | `pareto.py` | liczba przypisań do kategorii i udział skumulowany | `pareto_kategorie.png` |
 | `categories_over_time.py` | udział kategorii w kolejnych miesiącach | `kategorie_w_czasie.png` |
 | `wave_terms.py` | frazy nadreprezentowane w fali (funkcje używane przez `wave_topics.py`) | `fala_*_frazy.csv` |
 | `wave_topics.py` | tematy opinii negatywnych w okresach wzmożonej reakcji | `fala_tematy.tex` |
-| `plan_users.py` | rozpoznanie deklaracji planu (`classify`, `mentions`) | `plan_kategorie.csv`, `plan_kwartalnie.csv` |
+| `plan_users.py` | reguły rozpoznawania deklaracji planu (`classify`, `mentions`), używane przez `plan_comparison.py` | – |
 | `plan_comparison.py` | rozpoznanie planu (deklaracja + opis funkcji), profil skarg obu grup | `wersje_profil_skarg.png`, `wersje_uslugi.csv` |
 
 Wykresy trafiają do `figures/`, tabele do `data/processed/`.
